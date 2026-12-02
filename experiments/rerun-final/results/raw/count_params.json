@@ -1,0 +1,411 @@
+{
+ "1": {
+  "parameters": 3053055,
+  "state_dict_elements": 3073909,
+  "buffer_elements": 20854,
+  "bn_layers": 134,
+  "nc_dependent": {}
+ },
+ "2": {
+  "parameters": 3053510,
+  "state_dict_elements": 3074364,
+  "buffer_elements": 20854,
+  "bn_layers": 134,
+  "nc_dependent": {}
+ },
+ "80": {
+  "parameters": 3126280,
+  "state_dict_elements": 3147710,
+  "buffer_elements": 21430,
+  "bn_layers": 134,
+  "nc_dependent": {
+   "model.23.cv3.0.0.1.conv.weight": [
+    80,
+    64,
+    1,
+    1
+   ],
+   "model.23.cv3.0.0.1.bn.weight": [
+    80
+   ],
+   "model.23.cv3.0.0.1.bn.bias": [
+    80
+   ],
+   "model.23.cv3.0.0.1.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.0.0.1.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.0.1.0.conv.weight": [
+    80,
+    1,
+    3,
+    3
+   ],
+   "model.23.cv3.0.1.0.bn.weight": [
+    80
+   ],
+   "model.23.cv3.0.1.0.bn.bias": [
+    80
+   ],
+   "model.23.cv3.0.1.0.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.0.1.0.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.0.1.1.conv.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.cv3.0.1.1.bn.weight": [
+    80
+   ],
+   "model.23.cv3.0.1.1.bn.bias": [
+    80
+   ],
+   "model.23.cv3.0.1.1.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.0.1.1.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.0.2.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.cv3.0.2.bias": [
+    80
+   ],
+   "model.23.cv3.1.0.1.conv.weight": [
+    80,
+    128,
+    1,
+    1
+   ],
+   "model.23.cv3.1.0.1.bn.weight": [
+    80
+   ],
+   "model.23.cv3.1.0.1.bn.bias": [
+    80
+   ],
+   "model.23.cv3.1.0.1.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.1.0.1.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.1.1.0.conv.weight": [
+    80,
+    1,
+    3,
+    3
+   ],
+   "model.23.cv3.1.1.0.bn.weight": [
+    80
+   ],
+   "model.23.cv3.1.1.0.bn.bias": [
+    80
+   ],
+   "model.23.cv3.1.1.0.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.1.1.0.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.1.1.1.conv.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.cv3.1.1.1.bn.weight": [
+    80
+   ],
+   "model.23.cv3.1.1.1.bn.bias": [
+    80
+   ],
+   "model.23.cv3.1.1.1.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.1.1.1.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.1.2.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.cv3.1.2.bias": [
+    80
+   ],
+   "model.23.cv3.2.0.1.conv.weight": [
+    80,
+    256,
+    1,
+    1
+   ],
+   "model.23.cv3.2.0.1.bn.weight": [
+    80
+   ],
+   "model.23.cv3.2.0.1.bn.bias": [
+    80
+   ],
+   "model.23.cv3.2.0.1.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.2.0.1.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.2.1.0.conv.weight": [
+    80,
+    1,
+    3,
+    3
+   ],
+   "model.23.cv3.2.1.0.bn.weight": [
+    80
+   ],
+   "model.23.cv3.2.1.0.bn.bias": [
+    80
+   ],
+   "model.23.cv3.2.1.0.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.2.1.0.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.2.1.1.conv.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.cv3.2.1.1.bn.weight": [
+    80
+   ],
+   "model.23.cv3.2.1.1.bn.bias": [
+    80
+   ],
+   "model.23.cv3.2.1.1.bn.running_mean": [
+    80
+   ],
+   "model.23.cv3.2.1.1.bn.running_var": [
+    80
+   ],
+   "model.23.cv3.2.2.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.cv3.2.2.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.0.0.1.conv.weight": [
+    80,
+    64,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.0.0.1.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.0.0.1.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.0.0.1.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.0.0.1.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.0.conv.weight": [
+    80,
+    1,
+    3,
+    3
+   ],
+   "model.23.one2one_cv3.0.1.0.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.0.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.0.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.0.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.1.conv.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.0.1.1.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.1.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.1.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.0.1.1.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.0.2.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.0.2.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.1.0.1.conv.weight": [
+    80,
+    128,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.1.0.1.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.1.0.1.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.1.0.1.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.1.0.1.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.0.conv.weight": [
+    80,
+    1,
+    3,
+    3
+   ],
+   "model.23.one2one_cv3.1.1.0.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.0.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.0.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.0.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.1.conv.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.1.1.1.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.1.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.1.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.1.1.1.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.1.2.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.1.2.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.2.0.1.conv.weight": [
+    80,
+    256,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.2.0.1.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.2.0.1.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.2.0.1.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.2.0.1.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.0.conv.weight": [
+    80,
+    1,
+    3,
+    3
+   ],
+   "model.23.one2one_cv3.2.1.0.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.0.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.0.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.0.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.1.conv.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.2.1.1.bn.weight": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.1.bn.bias": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.1.bn.running_mean": [
+    80
+   ],
+   "model.23.one2one_cv3.2.1.1.bn.running_var": [
+    80
+   ],
+   "model.23.one2one_cv3.2.2.weight": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "model.23.one2one_cv3.2.2.bias": [
+    80
+   ],
+   "model.23.proto.semseg.2.weight": [
+    80,
+    64,
+    1,
+    1
+   ],
+   "model.23.proto.semseg.2.bias": [
+    80
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+cpu dense_600+1x3_160 seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cpu window_600+1x3_320 seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cpu dense_300+2x5_rect seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cpu mixed_random seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cpu plain_noncancel seed0 amp=False tier=normal: final_equal=True r5_equal=True
+SUMMARY {"ultralytics": "8.4.220", "torch": "2.14.1+cu130", "device": "cpu", "gpu": null, "patch_sha256_16": "d0a500d3ec1223e2", "r5_tal_sha256_16": "555c700eb0336cea", "runs": 15, "final_mismatch": 0, "r5_mismatch": 0, "r5_mismatch_by_tier": {"normal": 0}, "seconds": 6.6}

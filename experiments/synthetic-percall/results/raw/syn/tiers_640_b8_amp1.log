@@ -1,0 +1,4 @@
+large   b8 640 t25 amp1 bool eq OK | original:43.8ms,1420M fix27435:25.4ms,779M final:17.3ms,551M
+large   b8 640 t23 amp1 bool eq OK | original:43.9ms,1420M fix27435:25.5ms,779M final:17.3ms,547M
+huge    b8 640 t25 amp1 bool eq OK | original:2.0ms,65M fix27435:1.5ms,50M final:1.7ms,50M
+huge    b8 640 t23 amp1 bool eq OK | original:2.0ms,65M fix27435:1.5ms,50M final:1.7ms,50M

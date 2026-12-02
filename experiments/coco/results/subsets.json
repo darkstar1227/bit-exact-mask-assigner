@@ -1,0 +1,31 @@
+{
+ "train": {
+  "images": 4000,
+  "first": "000000000139.jpg",
+  "last": "000000463037.jpg",
+  "images_with_labels": 3963,
+  "instances": 29123
+ },
+ "val": {
+  "images": 1000,
+  "first": "000000463174.jpg",
+  "last": "000000581781.jpg",
+  "images_with_labels": 989,
+  "instances": 7212
+ },
+ "pc_train": {
+  "images": 256,
+  "first": "000000000139.jpg",
+  "last": "000000026564.jpg",
+  "images_with_labels": 255,
+  "instances": 1814
+ },
+ "pc_val": {
+  "images": 64,
+  "first": "000000463174.jpg",
+  "last": "000000469192.jpg",
+  "images_with_labels": 64,
+  "instances": 545
+ },
+ "total_val2017_images": 5000
+}

@@ -1,0 +1,17 @@
+model,imgsz,batch,amp,dumped_calls,routes,ms_original,ms_fix27435,ms_patch,peak_mib_original,peak_mib_fix27435,peak_mib_patch,speedup_vs_original,speedup_vs_27435,replay_bit_identical
+yolo26n-seg,640,8,1,6,dense-rowblock; window,18.42,10.91,6.05,1157.0,343.2,241.9,3.05,1.81,True
+yolo26n-seg,640,8,0,6,dense-plain; window,20.81,13.25,10.43,1159.6,528.1,511.7,2.0,1.27,True
+yolo26n-seg,640,16,1,6,window,28.76,17.1,8.09,1391.0,535.4,393.0,3.56,2.11,True
+yolo26n-seg,640,16,0,6,window,32.15,20.56,10.2,1370.7,694.2,727.8,3.15,2.02,True
+yolo26n-seg,1280,8,1,6,window,51.65,31.21,12.66,1358.7,720.0,536.0,4.08,2.47,True
+yolo26n-seg,1280,8,0,6,window,60.15,39.72,19.34,1360.3,947.4,1007.6,3.11,2.05,True
+yolo26n-seg,1280,16,1,6,window,98.37,59.58,23.67,1472.0,795.4,611.5,4.16,2.52,True
+yolo26s-seg,640,8,1,6,dense-rowblock; window,18.64,11.08,5.96,1158.6,343.7,241.3,3.13,1.86,True
+yolo26s-seg,640,8,0,6,dense-plain; window,20.93,13.35,10.36,1158.0,527.3,510.8,2.02,1.29,True
+yolo26s-seg,640,16,1,6,window,29.13,17.41,7.94,1375.0,534.9,389.3,3.67,2.19,True
+yolo26s-seg,640,16,0,6,window,32.68,20.93,10.19,1392.8,705.1,733.8,3.21,2.05,True
+yolo26m-seg,640,8,1,6,dense-rowblock; window,18.23,10.79,6.0,1130.0,337.5,236.7,3.04,1.8,True
+yolo26m-seg,640,8,0,6,dense-plain; window,20.92,13.32,10.41,1160.6,528.5,512.2,2.01,1.28,True
+yolo26m-seg,640,16,1,6,window,28.86,17.16,8.14,1374.3,534.1,392.5,3.54,2.11,True
+yolo26m-seg,640,16,0,6,window,32.56,20.85,10.24,1378.0,698.5,732.3,3.18,2.04,True
+yolo26m-seg,1280,8,1,6,window,52.08,31.38,12.98,1406.2,732.2,546.1,4.01,2.42,True

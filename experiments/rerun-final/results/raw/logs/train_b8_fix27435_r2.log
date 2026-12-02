@@ -1,0 +1,7 @@
+ultralytics 8.4.220 tal.py sha256 24b72bb41ff05778 pair_overlaps from ultralytics.utils.tal
+Overriding model.yaml nc=80 with nc=1
+loaded weights sha256 361fbfabab285c32
+<W>/probe.py:139: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  loss=float(loss.sum()), loss_items=[float(x) for x in loss.detach().float().reshape(-1)]))
+RUN fix27435 b8 640 amp1 s/it=0.205 step_median=0.163 reserved it0=2.65 it30=3.21 last=3.21 peak max=2.74 loss_last=126.025101 dumped=0

@@ -1,0 +1,53 @@
+cuda dense_600+1x3_160 seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cuda dense_600+1x3_160 seed0 amp=False tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda dense_600+1x3_160 seed0 amp=False tier=b25: final_equal=True r5_equal=False (r5: 2 elements differ)
+cuda dense_600+1x3_160 seed0 amp=True tier=normal: final_equal=True r5_equal=True
+cuda dense_600+1x3_160 seed0 amp=True tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda dense_600+1x3_160 seed0 amp=True tier=b25: final_equal=True r5_equal=False (r5: 2 elements differ)
+cuda dense_600+1x3_160 seed1 amp=False tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda dense_600+1x3_160 seed1 amp=False tier=b25: final_equal=True r5_equal=False (r5: 2 elements differ)
+cuda dense_600+1x3_160 seed1 amp=True tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda dense_600+1x3_160 seed1 amp=True tier=b25: final_equal=True r5_equal=False (r5: 2 elements differ)
+cuda dense_600+1x3_160 seed2 amp=False tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda dense_600+1x3_160 seed2 amp=False tier=b25: final_equal=True r5_equal=False (r5: 2 elements differ)
+cuda dense_600+1x3_160 seed2 amp=True tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda dense_600+1x3_160 seed2 amp=True tier=b25: final_equal=True r5_equal=False (r5: 2 elements differ)
+cuda window_600+1x3_320 seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cuda window_600+1x3_320 seed0 amp=False tier=b23: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda window_600+1x3_320 seed0 amp=False tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda window_600+1x3_320 seed0 amp=True tier=normal: final_equal=True r5_equal=True
+cuda window_600+1x3_320 seed0 amp=True tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda window_600+1x3_320 seed0 amp=True tier=b25: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda window_600+1x3_320 seed1 amp=False tier=b23: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda window_600+1x3_320 seed1 amp=False tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda window_600+1x3_320 seed1 amp=True tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda window_600+1x3_320 seed1 amp=True tier=b25: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda window_600+1x3_320 seed2 amp=False tier=b23: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda window_600+1x3_320 seed2 amp=False tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda window_600+1x3_320 seed2 amp=True tier=b23: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda window_600+1x3_320 seed2 amp=True tier=b25: final_equal=True r5_equal=False (r5: 3 elements differ)
+cuda dense_300+2x5_rect seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cuda dense_300+2x5_rect seed0 amp=False tier=b23: final_equal=True r5_equal=False (r5: 7 elements differ)
+cuda dense_300+2x5_rect seed0 amp=False tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda dense_300+2x5_rect seed0 amp=True tier=normal: final_equal=True r5_equal=True
+cuda dense_300+2x5_rect seed0 amp=True tier=b23: final_equal=True r5_equal=True
+cuda dense_300+2x5_rect seed0 amp=True tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda dense_300+2x5_rect seed1 amp=False tier=b23: final_equal=True r5_equal=False (r5: 7 elements differ)
+cuda dense_300+2x5_rect seed1 amp=False tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda dense_300+2x5_rect seed1 amp=True tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda dense_300+2x5_rect seed2 amp=False tier=b23: final_equal=True r5_equal=False (r5: 7 elements differ)
+cuda dense_300+2x5_rect seed2 amp=False tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda dense_300+2x5_rect seed2 amp=True tier=b25: final_equal=True r5_equal=False (r5: 1 elements differ)
+cuda mixed_random seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cuda mixed_random seed0 amp=False tier=b23: final_equal=True r5_equal=True
+cuda mixed_random seed0 amp=False tier=b25: final_equal=True r5_equal=True
+cuda mixed_random seed0 amp=True tier=normal: final_equal=True r5_equal=True
+cuda mixed_random seed0 amp=True tier=b23: final_equal=True r5_equal=True
+cuda mixed_random seed0 amp=True tier=b25: final_equal=True r5_equal=True
+cuda plain_noncancel seed0 amp=False tier=normal: final_equal=True r5_equal=True
+cuda plain_noncancel seed0 amp=False tier=b23: final_equal=True r5_equal=True
+cuda plain_noncancel seed0 amp=False tier=b25: final_equal=True r5_equal=True
+cuda plain_noncancel seed0 amp=True tier=normal: final_equal=True r5_equal=True
+cuda plain_noncancel seed0 amp=True tier=b23: final_equal=True r5_equal=True
+cuda plain_noncancel seed0 amp=True tier=b25: final_equal=True r5_equal=True
+SUMMARY {"ultralytics": "8.4.220", "torch": "2.14.1+cu130", "device": "cuda", "gpu": "NVIDIA GB10", "patch_sha256_16": "d0a500d3ec1223e2", "r5_tal_sha256_16": "555c700eb0336cea", "runs": 90, "final_mismatch": 0, "r5_mismatch": 33, "r5_mismatch_by_tier": {"normal": 0, "b23": 15, "b25": 18}, "seconds": 6.8}

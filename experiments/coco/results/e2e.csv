@@ -1,0 +1,7 @@
+run,arm,overlap_mask,results_csv_max_abs_diff_vs_base,final_val_equal,box_map50,box_map50_95,mask_map50,mask_map50_95,last_pt_tensor_sha256,best_pt_tensor_sha256,weights_equal_base,n_params,s_per_it_median,reserved_first_mib,reserved_last_mib,train_min
+base_ov1,original,1,0.0,True,0.536816,0.382913,0.50988,0.320986,f04a9621249b9ddb,17ff18b7829d7d54,True,3147710,0.1195,2860,10644,6.0
+baserep_ov1,original (rerun),1,0.0,True,0.536816,0.382913,0.50988,0.320986,f04a9621249b9ddb,17ff18b7829d7d54,True,3147710,0.119,2860,10644,5.9
+fix_ov1,#27435,1,0.0,True,0.536816,0.382913,0.50988,0.320986,f04a9621249b9ddb,17ff18b7829d7d54,True,3147710,0.1067,2006,3812,5.6
+patch_ov1,patch,1,0.0,True,0.536816,0.382913,0.50988,0.320986,f04a9621249b9ddb,17ff18b7829d7d54,True,3147710,0.0998,2010,3740,5.4
+base_ov0,original,0,0.0,True,0.533467,0.384136,0.50619,0.320231,9545776e6db14974,d512aca7b4c9b051,True,3147710,0.1203,2854,10636,6.1
+patch_ov0,patch,0,0.0,True,0.533467,0.384136,0.50619,0.320231,9545776e6db14974,d512aca7b4c9b051,True,3147710,0.1009,2020,3748,5.5

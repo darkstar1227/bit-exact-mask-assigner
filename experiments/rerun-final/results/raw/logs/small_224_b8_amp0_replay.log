@@ -1,0 +1,6 @@
+call0000.pt dense-plain pairs 16600 original: 3.62/3.65ms 177MiB eq=True fix27435: 2.51/2.53ms 82MiB eq=True patch: 2.66/2.68ms 82MiB eq=True
+call0001.pt dense-plain pairs 16600 original: 3.05/3.08ms 143MiB eq=True fix27435: 2.13/2.15ms 66MiB eq=True patch: 2.28/2.30ms 66MiB eq=True
+call0002.pt dense-plain pairs 21590 original: 3.24/3.27ms 152MiB eq=True fix27435: 2.26/2.28ms 70MiB eq=True patch: 2.43/2.44ms 70MiB eq=True
+call0003.pt dense-plain pairs 21590 original: 2.64/2.65ms 121MiB eq=True fix27435: 1.83/1.85ms 55MiB eq=True patch: 2.00/2.01ms 55MiB eq=True
+call0004.pt dense-plain pairs 25551 original: 3.72/3.73ms 184MiB eq=True fix27435: 2.55/2.57ms 84MiB eq=True patch: 2.71/2.73ms 84MiB eq=True
+call0005.pt dense-plain pairs 25551 original: 3.09/3.10ms 145MiB eq=True fix27435: 2.14/2.16ms 66MiB eq=True patch: 2.30/2.32ms 66MiB eq=True

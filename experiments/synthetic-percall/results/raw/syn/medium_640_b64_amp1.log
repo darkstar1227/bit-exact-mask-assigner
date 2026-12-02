@@ -1,0 +1,2 @@
+medium  b64 640 t27 amp1 bool eq OK | original:42.1ms,1427M fix27435:25.7ms,778M final:18.4ms,645M
+huge    b64 640 t27 amp1 bool eq OK | original:12.3ms,523M fix27435:9.0ms,397M final:9.1ms,397M

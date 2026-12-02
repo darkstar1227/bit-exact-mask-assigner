@@ -1,0 +1,7 @@
+downloaded_at,url,bytes,sha256
+2026-12-01T11:23:21+08:00,http://images.cocodataset.org/zips/val2017.zip,815585330,4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05
+2026-12-01T11:23:33+08:00,https://github.com/ultralytics/assets/releases/download/v0.0.0/coco2017labels-segments.zip,176694178,039d39b6548fa9dbcc1bb84e722953d25ebc04935772805e5d5c7badefcb349b
+2026-12-01T11:23:35+08:00,https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt,6719965,361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f
+2026-12-01T11:23:36+08:00,https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-seg.pt,23467933,3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4
+2026-12-01T11:23:39+08:00,https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-seg.pt,54750385,16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5
+2026-12-01T11:23:40+08:00,https://github.com/ultralytics/assets/releases/download/v0.0.0/Arial.ttf,773236,525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9

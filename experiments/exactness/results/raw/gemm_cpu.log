@@ -1,0 +1,6 @@
+{"equal": true, "elements_differ": 0, "bits_differ": 0, "elements": 25600, "m": 1, "amp": false, "dtype": "torch.float32", "sign_flips": 0}
+{"equal": true, "elements_differ": 0, "bits_differ": 0, "elements": 51200, "m": 2, "amp": false, "dtype": "torch.float32", "sign_flips": 0}
+{"equal": true, "elements_differ": 0, "bits_differ": 0, "elements": 179200, "m": 7, "amp": false, "dtype": "torch.float32", "sign_flips": 0}
+{"equal": true, "elements_differ": 0, "bits_differ": 0, "elements": 409600, "m": 16, "amp": false, "dtype": "torch.float32", "sign_flips": 0}
+{"equal": true, "elements_differ": 0, "bits_differ": 0, "elements": 435200, "m": 17, "amp": false, "dtype": "torch.float32", "sign_flips": 0}
+{"equal": true, "elements_differ": 0, "bits_differ": 0, "elements": 2048000, "m": 80, "amp": false, "dtype": "torch.float32", "sign_flips": 0}

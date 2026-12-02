@@ -1,0 +1,6 @@
+Overriding model.yaml nc=80 with nc=1
+1 {'parameters': 3053055, 'state_dict_elements': 3073909, 'buffer_elements': 20854, 'bn_layers': 134}
+Overriding model.yaml nc=80 with nc=2
+2 {'parameters': 3053510, 'state_dict_elements': 3074364, 'buffer_elements': 20854, 'bn_layers': 134}
+80 {'parameters': 3126280, 'state_dict_elements': 3147710, 'buffer_elements': 21430, 'bn_layers': 134}
+state_dict nc=2 minus nc=1: 455

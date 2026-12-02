@@ -1,0 +1,50 @@
+== START 2026-12-02T12:02:51+08:00 patch sha256 d0a500d3ec1223e2
+large_640_b8_amp1 rc=0
+large   b8 640 t27 amp1 bool eq OK | original:43.9ms,1420M fix27435:25.5ms,779M final:18.4ms,575M
+large_640_b16_amp1 rc=0
+large   b16 640 t27 amp1 bool eq OK | original:80.5ms,1461M fix27435:46.6ms,797M final:32.7ms,593M
+large_1280_b8_amp1 rc=0
+large   b8 1280 t27 amp1 bool eq OK | original:155.0ms,1879M fix27435:91.4ms,1016M final:67.6ms,803M
+large_1280_b16_amp1 rc=0
+large   b16 1280 t27 amp1 bool eq OK | original:279.4ms,1942M fix27435:163.8ms,1079M final:128.1ms,931M
+small_1280_b16_amp1 rc=0
+small   b16 1280 t27 amp1 bool eq OK | original:222.8ms,1458M fix27435:132.2ms,791M final:26.8ms,573M
+mix_640_b8_amp1 rc=0
+small   b8 640 t27 amp1 bool eq OK | original:33.1ms,1313M fix27435:19.4ms,604M final:6.0ms,423M
+medium  b8 640 t27 amp1 bool eq OK | original:7.0ms,393M fix27435:4.5ms,111M final:3.4ms,110M
+mixed   b8 640 t27 amp1 bool eq OK | original:51.8ms,1286M fix27435:30.1ms,714M final:13.7ms,521M
+huge    b8 640 t27 amp1 bool eq OK | original:2.0ms,66M fix27435:1.5ms,50M final:1.7ms,50M
+tiny    b8 640 t27 amp1 bool eq OK | original:303.5ms,2438M fix27435:179.2ms,1431M final:40.2ms,926M
+tiers_640_b8_amp1 rc=0
+large   b8 640 t25 amp1 bool eq OK | original:43.8ms,1420M fix27435:25.4ms,779M final:17.3ms,551M
+large   b8 640 t23 amp1 bool eq OK | original:43.9ms,1420M fix27435:25.5ms,779M final:17.3ms,547M
+huge    b8 640 t25 amp1 bool eq OK | original:2.0ms,65M fix27435:1.5ms,50M final:1.7ms,50M
+huge    b8 640 t23 amp1 bool eq OK | original:2.0ms,65M fix27435:1.5ms,50M final:1.7ms,50M
+large_640_b8_amp0 rc=0
+large   b8 640 t27 amp0 bool eq OK | original:48.9ms,1419M fix27435:30.5ms,1030M final:30.6ms,1031M
+large_640_b16_amp0 rc=0
+large   b16 640 t27 amp0 bool eq OK | original:88.9ms,1461M fix27435:55.6ms,1051M final:55.7ms,1052M
+large_1280_b8_amp0 rc=0
+large   b8 1280 t27 amp0 bool eq OK | original:176.9ms,1879M fix27435:110.2ms,1314M final:81.0ms,1424M
+large_1280_b16_amp0 rc=0
+large   b16 1280 t27 amp0 bool eq OK | original:314.1ms,1942M fix27435:197.7ms,1378M final:151.2ms,1551M
+small_1280_b16_amp0 rc=0
+small   b16 1280 t27 amp0 bool eq OK | original:250.7ms,1458M fix27435:160.0ms,1021M final:44.3ms,1031M
+mix_640_b8_amp0 rc=0
+small   b8 640 t27 amp0 bool eq OK | original:37.0ms,1313M fix27435:23.1ms,757M final:7.9ms,804M
+medium  b8 640 t27 amp0 bool eq OK | original:7.7ms,392M fix27435:5.1ms,178M final:5.3ms,178M
+mixed   b8 640 t27 amp0 bool eq OK | original:57.9ms,1287M fix27435:36.0ms,943M final:16.8ms,975M
+huge    b8 640 t27 amp0 bool eq OK | original:2.0ms,66M fix27435:1.6ms,49M final:1.8ms,49M
+tiny    b8 640 t27 amp0 bool eq OK | original:328.3ms,2436M fix27435:212.9ms,1832M final:59.2ms,1730M
+tiers_640_b8_amp0 rc=0
+large   b8 640 t25 amp0 bool eq OK | original:48.9ms,1419M fix27435:30.4ms,1030M final:30.6ms,1031M
+large   b8 640 t23 amp0 bool eq OK | original:48.9ms,1419M fix27435:30.5ms,1030M final:30.7ms,1031M
+huge    b8 640 t25 amp0 bool eq OK | original:2.0ms,65M fix27435:1.6ms,49M final:1.7ms,49M
+huge    b8 640 t23 amp0 bool eq OK | original:2.0ms,65M fix27435:1.5ms,49M final:1.7ms,49M
+medium_640_b32_amp1 rc=0
+medium  b32 640 t27 amp1 bool eq OK | original:24.1ms,1419M fix27435:14.7ms,422M final:10.3ms,399M
+huge    b32 640 t27 amp1 bool eq OK | original:6.5ms,261M fix27435:4.8ms,198M final:5.0ms,198M
+medium_640_b64_amp1 rc=0
+medium  b64 640 t27 amp1 bool eq OK | original:42.1ms,1427M fix27435:25.7ms,778M final:18.4ms,645M
+huge    b64 640 t27 amp1 bool eq OK | original:12.3ms,523M fix27435:9.0ms,397M final:9.1ms,397M
+== SYN_DONE 2026-12-02T12:04:55+08:00
