@@ -1,0 +1,40 @@
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '<HOME>/bench5080-pr27495/pass2/bench5080/work/cfg/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+{
+ "gpu": "NVIDIA GeForce RTX 5080",
+ "compute_capability": "12.0",
+ "gpu_total_memory_gib": 15.6,
+ "driver": "615.71.09",
+ "cuda_driver": "",
+ "gpu_clocks_max": "3090 MHz, 15001 MHz",
+ "power_limit": "360.00 W",
+ "pstate": "P8",
+ "cuda_torch": "12.8",
+ "cudnn": 90701,
+ "torch": "2.7.1+cu128",
+ "ultralytics": "8.4.225",
+ "python": "3.11.18",
+ "numpy": "2.4.6",
+ "os": "Ubuntu 26.04.1 LTS",
+ "kernel": "7.0.0-44-generic",
+ "machine": "x86_64",
+ "cpu": "Intel(R) Core(TM) i7-14700",
+ "cpu_count": 28,
+ "ram_gib": 30.4,
+ "env": {
+  "TORCH_DISABLE_NATIVE_JIT": "1",
+  "CUBLAS_WORKSPACE_CONFIG": null,
+  "ALLOW_BUSY": null,
+  "CUDA_VISIBLE_DEVICES": null,
+  "YOLO_OFFLINE": "1",
+  "YOLO_AUTOINSTALL": "0"
+ },
+ "bundle": {
+  "main": "d0a5f04158006b156333ad9b94eff3dcd4aa19cf",
+  "pr": "e50a0adc9d1333ee6cd108397b75f2f3b9a5eebe",
+  "rec_base": "a49c25ce7 (sync-study prototype tal_var.py is the PR file at a49c25ce7 plus switchable variants; a49c25ce7 differs from the PR head only in the torch<2.4 autocast fallback of _exact_domain, not reached with CUDA torch>=2.4)",
+  "v3": "47ff300511c9a3e1eb5c5cab4a2e2dfd68df85fe"
+ },
+ "executable": "<VENV>/bin/python"
+}

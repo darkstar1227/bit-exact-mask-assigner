@@ -1,0 +1,60 @@
+{
+ "created_utc": "2026-12-03T05:07:59+00:00",
+ "commits": {
+  "main": "d0a5f04158006b156333ad9b94eff3dcd4aa19cf",
+  "pr": "e50a0adc9d1333ee6cd108397b75f2f3b9a5eebe",
+  "rec_base": "a49c25ce7 (sync-study prototype tal_var.py is the PR file at a49c25ce7 plus switchable variants; a49c25ce7 differs from the PR head only in the torch<2.4 autocast fallback of _exact_domain, not reached with CUDA torch>=2.4)"
+ },
+ "tal_sha256": {
+  "tal_main": "24b72bb41ff05778257542abd13a1a889550b88c1a85df14bf2b6f2381bcbf6d",
+  "tal_pr": "fb004eddf47f32cc0ac12a6cd499a2d00fe4c80d3d698b3d06d785425540508f",
+  "tal_pr_routes": "384874519c5320a1e928e569215b143ca6a6f205b437bac99a145254099295b5",
+  "tal_rec": "8fb7adb08e7915f436d8135b86a52a52c25f2620ea8dc2482ccd591606ee4b9b",
+  "tal_var": "65ef01aa8996a2d7097ef88fc41c848470a4480e572f02be31fbf27d015d9b17"
+ },
+ "tree_tal_sha256": {
+  "main": "24b72bb41ff05778257542abd13a1a889550b88c1a85df14bf2b6f2381bcbf6d",
+  "pr": "fb004eddf47f32cc0ac12a6cd499a2d00fe4c80d3d698b3d06d785425540508f",
+  "pr_routes": "384874519c5320a1e928e569215b143ca6a6f205b437bac99a145254099295b5",
+  "rec": "8fb7adb08e7915f436d8135b86a52a52c25f2620ea8dc2482ccd591606ee4b9b"
+ },
+ "ultralytics_version": {
+  "main": "8.4.225",
+  "pr": "8.4.225",
+  "pr_routes": "8.4.225",
+  "rec": "8.4.225"
+ },
+ "assets": {
+  "coco128-seg.zip": {
+   "sha256": "8219f78b7d5ec2a164b2f8bca873918c34d275bc94e3bd87cf01b15d97fe1cad",
+   "bytes": 7119623
+  },
+  "yolo26n-seg.pt": {
+   "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+   "bytes": 6719965
+  }
+ },
+ "asset_urls": [
+  "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+  "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128-seg.zip"
+ ],
+ "scripts_sha256": {
+  "capture.py": "5c72bbac765f510a9886af75e5df0c91b585628ee321bc43a228a355b9fa3600",
+  "check_route_tal.py": "2788ee73f344bc3649fd2c612cdc1ef01be142f4973c610856b11c2eb52e82e1",
+  "common.py": "93d142ee97ab02fcb757ec98b0eb443af3624b9c76dcf4375f115015068d3767",
+  "env_info.py": "e7693330988f74e546a38a9f83d894fd54168fce8a40e294f343822ef1031d8d",
+  "gpu_idle.py": "a3617276d33c2c7761e9ef8fd407773242a544e5aff0681a9d6105cbf9add6c7",
+  "make_rec_tal.py": "259580b71de061a0958cff449c3765e0b6b372d84302430d668a0d7bd3c64734",
+  "make_route_tal.py": "389dabe463e51b27e78d065bd7b7f43aaba7d90856d0e0c0952b2f61cb77bf95",
+  "percall_replay.py": "2c340113bd8c213e63f81ce2c0dfc5d3aad44533ef5f4ca36b9ad00af9b4cb40",
+  "prep_data.py": "c104904152c42a8191d36d9aaeb1fa059ec4a29ba1024d5a04a1333fe1868cdb",
+  "profile_calls.py": "2d4b8cd735d91a029fddf9db84cdf55a91680446c1e5a000e16bbbf17ae0c4fb",
+  "run_all.sh": "45c688fad9bb555aee4ece34fb39d7415560510d8ed2be93ddb0504543a3d498",
+  "run_long.sh": "1821d7959ecb5c905873abf2df83e61c181ce6b8ff2ed75353b3f77666b5c9f6",
+  "sanitize.py": "57c98536bca6d5f0659144af02b15a7f5b2a77594837ac7b1fd69c408730ab44",
+  "summarize.py": "41f6a5cd3934f93fc97f058991980aaf9de86f40eac9ace149f5aed0b531e221",
+  "synth.py": "3cbbec827eb4162f64921c39fd2a8153480538b5501bccfeeae22c7c66da5e37",
+  "train_ab.py": "24c83a3f3b636ada513512abddf9847e86e7419ef490b6f2c702bb9b86a374c5",
+  "train_worker.py": "0ecdfdba2645beccdbacd65d01643da24ec4f0b11ea66a14212acaef809f8d88"
+ }
+}

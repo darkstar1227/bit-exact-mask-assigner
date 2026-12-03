@@ -1,0 +1,1 @@
+GPU_IDLE {"time": "2026-12-03T05:32:05", "tag": "replay_amp1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 48.0, "power_w": 63.44, "sm_mhz": 2895.0}, "allow_busy": false}

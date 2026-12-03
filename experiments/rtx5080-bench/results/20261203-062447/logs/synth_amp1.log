@@ -1,0 +1,10 @@
+small,640,8    amp1 K=6810 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:6.050/6.067 orig:9.847/9.878 pr:3.418/3.481 rec:2.194/2.227 v3:2.175/2.207
+mixed,640,8    amp1 K=12480 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:8.964/8.977 orig:14.969/14.994 pr:5.542/5.637 rec:3.404/3.427 v3:3.375/3.404
+tiny,640,8     amp1 K=66000 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:56.783/56.828 orig:88.918/88.987 pr:18.542/18.868 rec:7.391/7.428 v3:7.364/7.396
+few,640,8      amp1 K=480 rounds=30 r_orig=dense r_pr=rowblock r_rec=rowblock_hoist2 r_v3=rowblock | main:1.095/1.109 orig:1.400/1.410 pr:1.612/1.622 rec:1.025/1.038 v3:1.040/1.054
+medium,640,8   amp1 K=1080 rounds=30 r_orig=dense r_pr=rowblock r_rec=rowblock_hoist2 r_v3=rowblock | main:1.497/1.516 orig:2.185/2.194 pr:1.811/1.828 rec:1.262/1.271 v3:1.260/1.271
+large,640,8    amp1 K=9000 rounds=30 r_orig=dense r_pr=rowblock r_rec=rowblock_hoist2/rowblock_hoist2/rowblock_hoist2 r_v3=rowblock | main:7.779/7.792 orig:12.792/12.818 pr:5.867/5.897 rec:5.581/5.603 v3:5.589/5.607
+huge,640,8     amp1 K=240 rounds=30 r_orig=dense r_pr=dense r_rec=dense r_v3=dense | main:1.075/1.089 orig:1.072/1.094 pr:1.284/1.298 rec:1.090/1.103 v3:1.084/1.101
+small,640,16   amp1 K=12840 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:10.382/10.396 orig:17.284/17.322 pr:5.070/5.150 rec:2.977/3.006 v3:2.959/2.985
+large,640,16   amp1 K=16170 rounds=30 r_orig=dense r_pr=rowblock r_rec=rowblock_hoist2/rowblock_hoist2/rowblock_hoist2/rowblock_hoist2 r_v3=rowblock | main:13.587/13.610 orig:22.834/22.852 pr:9.825/9.849 rec:9.312/9.333 v3:9.323/9.338
+SYNTH {'main': (True, 0, {'dense': 9}), 'orig': (True, 0, {'dense': 9}), 'pr': (True, 0, {'crop': 4, 'rowblock': 4, 'dense': 1}), 'rec': (True, 0, {'crop': 4, 'rowblock_hoist2': 2, 'rowblock_hoist2/rowblock_hoist2/rowblock_hoist2': 1, 'dense': 1, 'rowblock_hoist2/rowblock_hoist2/rowblock_hoist2/rowblock_hoist2': 1}), 'v3': (True, 0, {'crop': 4, 'rowblock': 4, 'dense': 1})} total_s=16.1

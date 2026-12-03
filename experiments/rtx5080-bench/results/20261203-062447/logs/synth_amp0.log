@@ -1,0 +1,10 @@
+small,640,8    amp0 K=6810 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:7.142/7.159 orig:10.947/10.968 pr:4.083/4.141 rec:2.848/2.872 v3:2.829/2.854
+mixed,640,8    amp0 K=12480 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:10.727/10.744 orig:16.728/16.759 pr:6.551/6.636 rec:4.426/4.448 v3:4.407/4.429
+tiny,640,8     amp0 K=66000 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:64.346/64.384 orig:96.477/96.536 pr:22.336/22.606 rec:11.131/11.167 v3:11.129/11.153
+few,640,8      amp0 K=480 rounds=30 r_orig=dense r_pr=dense r_rec=dense r_v3=dense | main:1.204/1.215 orig:1.528/1.538 pr:1.394/1.407 rec:1.215/1.224 v3:1.217/1.228
+medium,640,8   amp0 K=1080 rounds=30 r_orig=dense r_pr=dense r_rec=dense r_v3=dense | main:1.711/1.726 orig:2.403/2.414 pr:1.903/1.918 rec:1.720/1.740 v3:1.719/1.736
+large,640,8    amp0 K=9000 rounds=30 r_orig=dense r_pr=dense r_rec=dense/dense/dense r_v3=dense | main:9.283/9.306 orig:14.297/14.329 pr:9.474/9.506 rec:9.422/9.445 v3:9.421/9.444
+huge,640,8     amp0 K=240 rounds=30 r_orig=dense r_pr=dense r_rec=dense r_v3=dense | main:1.072/1.100 orig:1.086/1.102 pr:1.289/1.308 rec:1.088/1.112 v3:1.083/1.109
+small,640,16   amp0 K=12840 rounds=30 r_orig=dense r_pr=crop r_rec=crop r_v3=crop | main:12.306/12.324 orig:19.212/19.240 pr:6.188/6.299 rec:4.112/4.142 v3:4.097/4.115
+large,640,16   amp0 K=16170 rounds=30 r_orig=dense r_pr=dense r_rec=dense/dense/dense/dense r_v3=dense | main:16.219/16.232 orig:25.454/25.479 pr:16.405/16.427 rec:16.350/16.376 v3:16.361/16.374
+SYNTH {'main': (True, 0, {'dense': 9}), 'orig': (True, 0, {'dense': 9}), 'pr': (True, 0, {'crop': 4, 'dense': 5}), 'rec': (True, 0, {'crop': 4, 'dense': 3, 'dense/dense/dense': 1, 'dense/dense/dense/dense': 1}), 'v3': (True, 0, {'crop': 4, 'dense': 5})} total_s=19.1

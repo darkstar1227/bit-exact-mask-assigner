@@ -1,0 +1,1 @@
+DATA {"yaml": "coco128-seg.yaml", "train_images": 128}

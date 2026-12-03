@@ -1,0 +1,19 @@
+<VENV>/lib/python3.11/site-packages/torch/cuda/__init__.py:1150: UserWarning: Synchronization debug mode is a prototype feature and does not yet detect all synchronizing operations (Triggered internally at /pytorch/torch/csrc/cuda/Module.cpp:978.)
+  torch._C._cuda_set_sync_debug_mode(debug_mode)
+cap000 main: syncs 5 dbg 5 wait 0.03 cpu 85.51 gpu 1.96 ms pr: syncs 14 dbg 14 wait 0.49 cpu 4.19 gpu 1.31 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.47 gpu 1.26 ms
+cap001 main: syncs 5 dbg 5 wait 0.01 cpu 2.84 gpu 1.38 ms pr: syncs 14 dbg 14 wait 0.32 cpu 3.78 gpu 1.04 ms rec: syncs 5 dbg 5 wait 0.01 cpu 3.00 gpu 0.99 ms
+cap002 main: syncs 5 dbg 5 wait 0.01 cpu 3.11 gpu 2.32 ms pr: syncs 14 dbg 14 wait 0.67 cpu 3.67 gpu 1.45 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.44 gpu 1.39 ms
+cap003 main: syncs 5 dbg 5 wait 0.01 cpu 2.33 gpu 1.62 ms pr: syncs 14 dbg 14 wait 0.39 cpu 2.96 gpu 1.15 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.18 gpu 1.09 ms
+cap004 main: syncs 5 dbg 5 wait 0.01 cpu 3.40 gpu 4.29 ms pr: syncs 14 dbg 14 wait 1.37 cpu 3.38 gpu 2.34 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.85 gpu 2.33 ms
+cap005 main: syncs 5 dbg 5 wait 0.01 cpu 2.35 gpu 3.20 ms pr: syncs 14 dbg 14 wait 1.10 cpu 2.98 gpu 2.00 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.23 gpu 1.96 ms
+cap006 main: syncs 5 dbg 5 wait 0.01 cpu 2.31 gpu 2.41 ms pr: syncs 14 dbg 14 wait 0.74 cpu 2.96 gpu 1.55 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.28 gpu 1.50 ms
+cap007 main: syncs 5 dbg 5 wait 0.01 cpu 2.35 gpu 1.78 ms pr: syncs 14 dbg 14 wait 0.47 cpu 2.98 gpu 1.26 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.18 gpu 1.21 ms
+cap008 main: syncs 5 dbg 5 wait 0.01 cpu 2.31 gpu 1.31 ms pr: syncs 14 dbg 14 wait 0.29 cpu 2.96 gpu 1.04 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.29 gpu 0.98 ms
+cap009 main: syncs 5 dbg 5 wait 0.01 cpu 2.34 gpu 1.02 ms pr: syncs 14 dbg 14 wait 0.20 cpu 2.97 gpu 0.86 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.18 gpu 0.80 ms
+cap010 main: syncs 5 dbg 5 wait 0.01 cpu 2.33 gpu 2.00 ms pr: syncs 14 dbg 14 wait 0.58 cpu 2.96 gpu 1.45 ms rec: syncs 5 dbg 5 wait 0.01 cpu 3.04 gpu 1.44 ms
+cap011 main: syncs 5 dbg 5 wait 0.01 cpu 2.60 gpu 1.86 ms pr: syncs 14 dbg 14 wait 0.50 cpu 3.00 gpu 1.38 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.25 gpu 1.37 ms
+cap012 main: syncs 5 dbg 5 wait 0.01 cpu 2.33 gpu 1.13 ms pr: syncs 14 dbg 14 wait 0.24 cpu 2.95 gpu 0.95 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.17 gpu 0.89 ms
+cap013 main: syncs 5 dbg 5 wait 0.01 cpu 2.50 gpu 0.93 ms pr: syncs 14 dbg 14 wait 0.17 cpu 2.98 gpu 0.80 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.18 gpu 0.75 ms
+cap014 main: syncs 5 dbg 5 wait 0.01 cpu 2.37 gpu 2.14 ms pr: syncs 14 dbg 14 wait 0.56 cpu 2.97 gpu 1.37 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.24 gpu 1.32 ms
+cap015 main: syncs 5 dbg 5 wait 0.01 cpu 2.30 gpu 1.69 ms pr: syncs 14 dbg 14 wait 0.40 cpu 3.04 gpu 1.18 ms rec: syncs 5 dbg 5 wait 0.01 cpu 2.21 gpu 1.13 ms
+PROFILE {'main': {'syncs': 5.0, 'sync_debug': 5.0, 'sync_wait_ms': 0.01, 'cpu_side_ms': 2.348, 'gpu_kernel_ms': 1.819, 'aten': 752.0, 'launches': 192.0}, 'pr': {'syncs': 14.0, 'sync_debug': 14.0, 'sync_wait_ms': 0.482, 'cpu_side_ms': 2.979, 'gpu_kernel_ms': 1.287, 'aten': 987.0, 'launches': 236.0}, 'rec': {'syncs': 5.0, 'sync_debug': 5.0, 'sync_wait_ms': 0.011, 'cpu_side_ms': 2.245, 'gpu_kernel_ms': 1.235, 'aten': 575.0, 'launches': 185.0}}

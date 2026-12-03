@@ -1,0 +1,39 @@
+== START bundle 859990d6c1048772 steps: env data capture routes replay profile train 2026-12-03T05:30:52+00:00
+== idle_start 2026-12-03T05:30:52+00:00
+   rc=0 GPU_IDLE {"time": "2026-12-03T05:30:53", "tag": "start", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 45.0, "power_w": 3.27, "sm_mhz": 180.0}, "allow_busy": false}
+== env_info 2026-12-03T05:30:53+00:00
+   rc=0 
+== data 2026-12-03T05:30:54+00:00
+   rc=0 DATA {"yaml": "coco128-seg.yaml", "train_images": 128}
+== idle_capture_amp1 2026-12-03T05:30:55+00:00
+   rc=0 GPU_IDLE {"time": "2026-12-03T05:30:56", "tag": "capture_amp1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 45.0, "power_w": 5.52, "sm_mhz": 180.0}, "allow_busy": false}
+== capture_amp1 2026-12-03T05:30:56+00:00
+   rc=0 CAPTURED {"captured": 32, "autocast": "{True}", "gt_dtypes": "{'torch.bool'}", "steps": 16, "ultralytics_file": "<HOME>/bench5080-pr27495/bench5080/trees/main/ultralytics/__init__.py"}
+== idle_capture_amp0 2026-12-03T05:31:22+00:00
+   rc=0 GPU_IDLE {"time": "2026-12-03T05:31:22", "tag": "capture_amp0", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 47.0, "power_w": 38.24, "sm_mhz": 2610.0}, "allow_busy": false}
+== capture_amp0 2026-12-03T05:31:23+00:00
+   rc=0 CAPTURED {"captured": 32, "autocast": "{False}", "gt_dtypes": "{'torch.bool'}", "steps": 16, "ultralytics_file": "<HOME>/bench5080-pr27495/bench5080/trees/main/ultralytics/__init__.py"}
+== route_check 2026-12-03T05:31:46+00:00
+   rc=0 ROUTE_CHECK {'strip_ok': True, 'cases': 80, 'routes_equal_pr': True, 'pr_equal_main': True, 'rec_equal_main': True, 'routes': {'rowblock': 35, 'mixed': 1, 'dense': 38, 'crop': 6}, 'torch': '2.7.1+cu128', 'device': 'cuda'}
+== idle_replay_amp1 2026-12-03T05:32:05+00:00
+   rc=0 GPU_IDLE {"time": "2026-12-03T05:32:05", "tag": "replay_amp1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 48.0, "power_w": 63.44, "sm_mhz": 2895.0}, "allow_busy": false}
+== replay_amp1 2026-12-03T05:32:06+00:00
+   rc=0 REPLAY {'main': (2.383, True, {'dense': 32}), 'pr': (2.258, True, {'rowblock': 31, 'mixed': 1}), 'rec': (1.751, True, {'rowblock_hoist2': 30, 'rowblock_hoist2/rowblock_hoist2': 1, 'rowblock_hoist2/dense': 1})}
+== idle_replay_amp0 2026-12-03T05:32:16+00:00
+   rc=0 GPU_IDLE {"time": "2026-12-03T05:32:17", "tag": "replay_amp0", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 50.0, "power_w": 66.54, "sm_mhz": 2895.0}, "allow_busy": false}
+== replay_amp0 2026-12-03T05:32:17+00:00
+   rc=0 REPLAY {'main': (2.699, True, {'dense': 32}), 'pr': (2.887, True, {'dense': 32}), 'rec': (2.709, True, {'dense': 30, 'dense/dense': 2})}
+== idle_profile_amp1 2026-12-03T05:32:30+00:00
+   rc=0 GPU_IDLE {"time": "2026-12-03T05:32:31", "tag": "profile_amp1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 52.0, "power_w": 65.01, "sm_mhz": 2887.0}, "allow_busy": false}
+== profile_amp1 2026-12-03T05:32:31+00:00
+   rc=0 PROFILE {'main': {'syncs': 5.0, 'sync_debug': 5.0, 'sync_wait_ms': 0.01, 'cpu_side_ms': 2.348, 'gpu_kernel_ms': 1.819, 'aten': 752.0, 'launches': 192.0}, 'pr': {'syncs': 14.0, 'sync_debug': 14.0, 'sync_wait_ms': 0.482, 'cpu_side_ms': 2.979, 'gpu_kernel_ms': 1.287, 'aten': 987.0, 'launches': 236.0}, 'rec': {'syncs': 5.0, 'sync_debug': 5.0, 'sync_wait_ms': 0.011, 'cpu_side_ms': 2.245, 'gpu_kernel_ms
+== idle_profile_amp0 2026-12-03T05:32:35+00:00
+   rc=0 GPU_IDLE {"time": "2026-12-03T05:32:36", "tag": "profile_amp0", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 50.0, "power_w": 42.34, "sm_mhz": 2610.0}, "allow_busy": false}
+== profile_amp0 2026-12-03T05:32:36+00:00
+   rc=0 PROFILE {'main': {'syncs': 5.0, 'sync_debug': 5.0, 'sync_wait_ms': 0.01, 'cpu_side_ms': 2.452, 'gpu_kernel_ms': 2.099, 'aten': 747.0, 'launches': 192.0}, 'pr': {'syncs': 6.0, 'sync_debug': 6.0, 'sync_wait_ms': 0.014, 'cpu_side_ms': 2.76, 'gpu_kernel_ms': 2.133, 'aten': 831.0, 'launches': 215.0}, 'rec': {'syncs': 5.0, 'sync_debug': 5.0, 'sync_wait_ms': 0.011, 'cpu_side_ms': 2.427, 'gpu_kernel_ms': 
+== train_ab 2026-12-03T05:32:40+00:00
+   rc=0 TRAIN_AB_DONE fails=0
+== summarize 2026-12-03T05:42:25+00:00
+   rc=0 
+SANITIZED 46 files
+== DONE results in <HOME>/bench5080-pr27495/bench5080/results/20261203-053052 (tables: <HOME>/bench5080-pr27495/bench5080/results/20261203-053052/tables.md); failed steps: none 2026-12-03T05:42:27+00:00

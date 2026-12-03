@@ -1,0 +1,10 @@
+small,640,8    amp1 K=6810 rounds=30 r_pr=crop r_rec=crop r_v3=crop | main:6.059/6.077 pr:3.429/3.507 rec:2.208/2.239 v3:2.190/2.218
+mixed,640,8    amp1 K=12480 rounds=30 r_pr=crop r_rec=crop r_v3=crop | main:8.961/8.979 pr:5.518/5.601 rec:3.405/3.429 v3:3.380/3.408
+tiny,640,8     amp1 K=66000 rounds=30 r_pr=crop r_rec=crop r_v3=crop | main:56.768/56.809 pr:18.617/18.804 rec:7.377/7.407 v3:7.358/7.387
+few,640,8      amp1 K=480 rounds=30 r_pr=rowblock r_rec=rowblock_hoist2 r_v3=rowblock | main:1.104/1.122 pr:1.624/1.639 rec:1.032/1.051 v3:1.048/1.060
+medium,640,8   amp1 K=1080 rounds=30 r_pr=rowblock r_rec=rowblock_hoist2 r_v3=rowblock | main:1.507/1.514 pr:1.815/1.834 rec:1.263/1.275 v3:1.264/1.275
+large,640,8    amp1 K=9000 rounds=30 r_pr=rowblock r_rec=rowblock_hoist2/rowblock_hoist2/rowblock_hoist2 r_v3=rowblock | main:7.777/7.797 pr:5.875/5.898 rec:5.596/5.611 v3:5.590/5.608
+huge,640,8     amp1 K=240 rounds=30 r_pr=dense r_rec=dense r_v3=dense | main:1.082/1.095 pr:1.290/1.299 rec:1.080/1.107 v3:1.090/1.103
+small,640,16   amp1 K=12840 rounds=30 r_pr=crop r_rec=crop r_v3=crop | main:10.371/10.397 pr:5.073/5.171 rec:2.987/3.010 v3:2.968/2.987
+large,640,16   amp1 K=16170 rounds=30 r_pr=rowblock r_rec=rowblock_hoist2/rowblock_hoist2/rowblock_hoist2/rowblock_hoist2 r_v3=rowblock | main:13.591/13.607 pr:9.827/9.856 rec:9.318/9.335 v3:9.319/9.338
+SYNTH {'main': (True, 0, {'dense': 9}), 'pr': (True, 0, {'crop': 4, 'rowblock': 4, 'dense': 1}), 'rec': (True, 0, {'crop': 4, 'rowblock_hoist2': 2, 'rowblock_hoist2/rowblock_hoist2/rowblock_hoist2': 1, 'dense': 1, 'rowblock_hoist2/rowblock_hoist2/rowblock_hoist2/rowblock_hoist2': 1}), 'v3': (True, 0, {'crop': 4, 'rowblock': 4, 'dense': 1})} total_s=10.2

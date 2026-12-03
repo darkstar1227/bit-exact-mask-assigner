@@ -1,0 +1,71 @@
+{
+ "created_utc": "2026-12-03T06:20:10+00:00",
+ "commits": {
+  "main": "d0a5f04158006b156333ad9b94eff3dcd4aa19cf",
+  "pr": "e50a0adc9d1333ee6cd108397b75f2f3b9a5eebe",
+  "rec_base": "a49c25ce7 (sync-study prototype tal_var.py is the PR file at a49c25ce7 plus switchable variants; a49c25ce7 differs from the PR head only in the torch<2.4 autocast fallback of _exact_domain, not reached with CUDA torch>=2.4)",
+  "v3": "47ff300511c9a3e1eb5c5cab4a2e2dfd68df85fe",
+  "orig": "abbb1d5f6c107d562bd0b78a9b49967a074597a1",
+  "orig_note": "parent of the #27435 merge 8d8ed2fb0 (ultralytics 8.4.223); its tal.py equals v8.4.220's (paper 'original' arm, f4a1d6ef...); trees/orig = trees/main with this tal.py"
+ },
+ "tal_sha256": {
+  "tal_main": "24b72bb41ff05778257542abd13a1a889550b88c1a85df14bf2b6f2381bcbf6d",
+  "tal_orig": "f4a1d6efc1220db304b144da0e8e481e7499935033388923e2eeffffaa93dd09",
+  "tal_pr": "fb004eddf47f32cc0ac12a6cd499a2d00fe4c80d3d698b3d06d785425540508f",
+  "tal_pr_routes": "384874519c5320a1e928e569215b143ca6a6f205b437bac99a145254099295b5",
+  "tal_rec": "8fb7adb08e7915f436d8135b86a52a52c25f2620ea8dc2482ccd591606ee4b9b",
+  "tal_v3": "24844d82745b9690ea733ced3d76c01e8c4ff6a034699619a42b50b83da6a7e8",
+  "tal_v3_routes": "f2ecfe9f7d7be0e7a2654441a436c0d7debe4bf9191692d7fa8e5dccebff4377",
+  "tal_var": "65ef01aa8996a2d7097ef88fc41c848470a4480e572f02be31fbf27d015d9b17"
+ },
+ "tree_tal_sha256": {
+  "main": "24b72bb41ff05778257542abd13a1a889550b88c1a85df14bf2b6f2381bcbf6d",
+  "orig": "f4a1d6efc1220db304b144da0e8e481e7499935033388923e2eeffffaa93dd09",
+  "pr": "fb004eddf47f32cc0ac12a6cd499a2d00fe4c80d3d698b3d06d785425540508f",
+  "pr_routes": "384874519c5320a1e928e569215b143ca6a6f205b437bac99a145254099295b5",
+  "rec": "8fb7adb08e7915f436d8135b86a52a52c25f2620ea8dc2482ccd591606ee4b9b",
+  "v3": "24844d82745b9690ea733ced3d76c01e8c4ff6a034699619a42b50b83da6a7e8"
+ },
+ "ultralytics_version": {
+  "main": "8.4.225",
+  "orig": "8.4.225",
+  "pr": "8.4.225",
+  "pr_routes": "8.4.225",
+  "rec": "8.4.225",
+  "v3": "8.4.225"
+ },
+ "assets": {
+  "coco128-seg.zip": {
+   "sha256": "8219f78b7d5ec2a164b2f8bca873918c34d275bc94e3bd87cf01b15d97fe1cad",
+   "bytes": 7119623
+  },
+  "yolo26n-seg.pt": {
+   "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+   "bytes": 6719965
+  }
+ },
+ "asset_urls": [
+  "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+  "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128-seg.zip"
+ ],
+ "scripts_sha256": {
+  "capture.py": "5c72bbac765f510a9886af75e5df0c91b585628ee321bc43a228a355b9fa3600",
+  "check_route_tal.py": "c38a9dd683fa0116c11abdb91609db33bf4afe823c5546be4bc6b725dc0b2d8b",
+  "common.py": "694b6b8907e327ee1c028a1f135cab2d2e4a67d424e90bed2a8973f419f267e8",
+  "env_info.py": "e7693330988f74e546a38a9f83d894fd54168fce8a40e294f343822ef1031d8d",
+  "gpu_idle.py": "a3617276d33c2c7761e9ef8fd407773242a544e5aff0681a9d6105cbf9add6c7",
+  "make_rec_tal.py": "259580b71de061a0958cff449c3765e0b6b372d84302430d668a0d7bd3c64734",
+  "make_route_tal.py": "c317608d2f6dcaed6b1d970458d7bedd9885afe5b0ddf37f9954d2417e9739d3",
+  "percall_replay.py": "710aac245369feefecdbfb66468be02bae68a79f61c29a17438aa4addd06e9e5",
+  "prep_data.py": "c104904152c42a8191d36d9aaeb1fa059ec4a29ba1024d5a04a1333fe1868cdb",
+  "profile_calls.py": "bf4a4c2dcdbf21d55f946255e26f9e042e53980dfb77ead7616f169bf75bacdf",
+  "run_all.sh": "6d59dab19e9307415f16f34d5a57e3871c480481b1c6e3657568e0c2ff85f9b5",
+  "run_long.sh": "1821d7959ecb5c905873abf2df83e61c181ce6b8ff2ed75353b3f77666b5c9f6",
+  "sanitize.py": "57c98536bca6d5f0659144af02b15a7f5b2a77594837ac7b1fd69c408730ab44",
+  "summarize.py": "79c082dbf2bf725380ba8c1bd1af46f639f772f0fe2dc523f1d7c8d3f32769b7",
+  "synth.py": "3cbbec827eb4162f64921c39fd2a8153480538b5501bccfeeae22c7c66da5e37",
+  "synth_percall.py": "6cd9582585878fccc3aabb20dff8723f5e287796bd8b422da30410fb014cf019",
+  "train_ab.py": "24c83a3f3b636ada513512abddf9847e86e7419ef490b6f2c702bb9b86a374c5",
+  "train_worker.py": "0ecdfdba2645beccdbacd65d01643da24ec4f0b11ea66a14212acaef809f8d88"
+ }
+}
