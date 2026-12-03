@@ -34,6 +34,7 @@ all measurements of the final file come from one GPU model.
 | `experiments/synthetic-percall/` | Per-call time and peak memory on synthetic workloads |
 | `experiments/rerun-final/` | 100-iteration training and small-problem timing |
 | `experiments/coco/` | COCO val2017: per-call equality, timing, training speed, end-to-end equality |
+| `experiments/rtx5080-bench/` | RTX 5080 measurements for ultralytics PR #27495: routes, host syncs, per-call replay, training A/B (work in progress) |
 
 Each experiment directory holds its scripts, raw results and tables. Only public data (COCO 2017, Ultralytics labels and
 weights) and synthetic data are used.
