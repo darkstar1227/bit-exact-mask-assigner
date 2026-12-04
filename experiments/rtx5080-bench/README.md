@@ -32,6 +32,7 @@ Only `ultralytics/utils/tal.py` differs between arms. The rest of the tree is `m
 | `results/20261203-062447/` | pass 3: adds the pre-#27435 arm, training A/B (orig, main, v3) |
 | `results/pass8-coco-20261203-163809/` | pass 8, current head: route check, per-call replay, sync profile, synthetic workloads, training A/B (main, v3) |
 | `results/pass9-20261203-174213/` | pass 9, current head: per-call peak memory and route of every training and validation-loss call in one epoch (`peak_amp0.json`, `peak_amp1.json`) |
+| `results/pass11-20261204-115146/` | pass 11, current head: pass 9 rerun with the image file names of each call's batch (`files` in every row of `peak_amp0.json`, `peak_amp1.json`); same peaks as pass 9 (FP32 `main` 658.6 MiB, AMP 531.9 MiB, validation batch 3); `run11.sh` is the run script |
 | `results/sn7-tiles512-20261203-164550/` | SpaceNet 7 buildings, 512 px tiles, batch 4, current head: same steps as pass 8 |
 
 Each folder has a `tables.md` summary, the raw JSON, `env.json` and logs. Training runs keep their `args.yaml` and
@@ -53,7 +54,8 @@ steps with `STEPS` and arms with `ARMS`. The arm files are the `tal.py` of the c
 - `train_ab.py` and `train_worker.py`: the training A/B.
 - `summarize.py`: builds `tables.md`.
 - `peak_in_training.py`: pass 9. Runs one epoch with the validation-loss calls; in every call it runs each arm on the
-  same inputs and records the peak extra memory, the route and the batch. Example:
+  same inputs and records the peak extra memory, the route and the batch, with the image file names of the batch
+  (pass 11; validation batches are fixed, so a peak call can be matched across machines). Example:
   `PYTHONPATH=<main tree>:scripts python scripts/peak_in_training.py --data coco128-seg.yaml --weights yolo26n-seg.pt --amp 0 --arms main,v3 --out peak_amp0.json`
   (arm files: `arms/tal_main.py`, `arms/tal_v3.py`, and `arms/tal_v3_routes.py` from `make_route_tal.py`, used only for the route labels).
 - `sn7_convert.py`, `sn7_stats.py`: build the SpaceNet 7 YOLO dataset and its label statistics (`sn7/`; see `SETTINGS.md`).

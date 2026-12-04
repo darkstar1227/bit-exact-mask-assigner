@@ -6,7 +6,8 @@ budget the PR derives from it, are the real ones), in alternating order, and ret
 main's training. Per arm and call: peak extra memory = max_memory_allocated during the call - memory_allocated
 before it (torch.cuda.reset_peak_memory_stats before each arm). Route labels come from the route-logging copy
 (arms/tal_<arm>_routes.py), run after the timed arms; it is never used for memory. `bits` = the PR's
-_index_bits(device) at that call (log2 of the index buffer budget, 23..27).
+_index_bits(device) at that call (log2 of the index buffer budget, 23..27). `files` = the image file names of the
+batch (from the batch dict passed to the model's loss), so a peak call can be matched across machines by its inputs.
 
 usage: python peak_in_training.py --data D.yaml --weights W.pt --amp 0 --arms main,v3 --out peak_amp0.json
        [--epochs 1] [--imgsz 640] [--batch 8] [--workers 4] [--device 0]
@@ -15,6 +16,7 @@ usage: python peak_in_training.py --data D.yaml --weights W.pt --amp 0 --arms ma
 import argparse
 import json
 import time
+from pathlib import Path
 
 import torch
 
@@ -34,6 +36,7 @@ ap.add_argument("--project", default="runs_peak")
 a = ap.parse_args()
 
 from ultralytics import YOLO  # noqa: E402
+from ultralytics.nn import tasks  # noqa: E402
 from ultralytics.utils import tal  # noqa: E402
 
 names = a.arms.split(",")
@@ -42,7 +45,17 @@ main = Arm("main", ARMS_DIR / "tal_main.py")
 arms = {"main": main, **{n: Arm(n, ARMS_DIR / f"tal_{n}.py", main.mod) for n in names[1:]}}
 routes = {n: Arm(f"{n}_routes", ARMS_DIR / f"tal_{n}_routes.py", main.mod) for n in names[1:]}
 orig = tal.SegTaskAlignedAssigner.pair_overlaps
-rows, st = [], {"phase": "train", "it": -1, "vit": -1}
+rows, st = [], {"phase": "train", "it": -1, "vit": -1, "files": []}
+_model_loss = tasks.BaseModel.loss
+
+
+def loss_with_files(self, batch, preds=None):
+    """Record the image files of the batch whose loss (and so whose assigner calls) follows; training and validation."""
+    st["files"] = [Path(f).name for f in batch.get("im_file", [])]
+    return _model_loss(self, batch, preds)
+
+
+tasks.BaseModel.loss = loss_with_files
 
 
 def peak_of(arm, A, xs, dev):
@@ -63,7 +76,7 @@ def hook(*args, **kwargs):
     for n in order:
         outs[n], peaks[n] = peak_of(arms[n], arms[n].make(state), xs, dev)
     rec = dict(phase=st["phase"], it=st["it"] if st["phase"] == "train" else st["vit"], bs=state["bs"],
-               n_max_boxes=state["n_max_boxes"], grid=list(xs[7].shape[-2:]),
+               n_max_boxes=state["n_max_boxes"], grid=list(xs[7].shape[-2:]), files=list(st["files"]),
                autocast=torch.is_autocast_enabled("cuda"), peak_mib=peaks,
                equal={n: same_bits(outs["main"], outs[n]) for n in names[1:]}, route={}, route_record={}, bits={})
     for n, ra in routes.items():
@@ -94,7 +107,7 @@ summary = {}
 for n in names:
     top = max(rows, key=lambda r: r["peak_mib"][n])
     summary[n] = dict(max_peak_mib=round(top["peak_mib"][n], 2), at=dict(phase=top["phase"], it=top["it"],
-                      bs=top["bs"]), same_call_mib={m: round(top["peak_mib"][m], 2) for m in names},
+                      bs=top["bs"], files=top["files"]), same_call_mib={m: round(top["peak_mib"][m], 2) for m in names},
                       route_at_peak={m: top["route"].get(m, "dense") for m in names[1:]})
 for n in names[1:]:
     w = max(rows, key=lambda r: r["peak_mib"][n] - r["peak_mib"]["main"])
