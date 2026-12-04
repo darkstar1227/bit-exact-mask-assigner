@@ -1,0 +1,1 @@
+{"data": "<HOME>/bench5080-pr27495/datasets/sn7/yolo/sn7_tiles512.yaml", "weights": "<HOME>/bench5080-pr27495/pass5/bench5080/work-sn7-t512/yolo26n-seg.pt", "imgsz": 512, "batch": 4}

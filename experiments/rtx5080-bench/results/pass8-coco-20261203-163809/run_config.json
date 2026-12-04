@@ -1,0 +1,1 @@
+{"data": "<HOME>/bench5080-pr27495/pass8/bench5080/work/data/coco128-seg.yaml", "weights": "<HOME>/bench5080-pr27495/pass8/bench5080/work/yolo26n-seg.pt", "imgsz": 640, "batch": 8}

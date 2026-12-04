@@ -16,7 +16,7 @@
 #     DEVICE=0  FRACTION=1.0
 #     dataset knobs (defaults = today's coco128-seg run): DATA=<dataset yaml> (default $WORK/data/coco128-seg.yaml; when set,
 #       the 'data' step is skipped), WEIGHTS=<.pt> (default $WORK/yolo26n-seg.pt), IMGSZ=640, BATCH=8
-#       (other datasets: work in progress)
+#       (SpaceNet 7 variants: see SETTINGS.md section 'SpaceNet 7')
 set -u
 B=$(cd "$(dirname "$0")/.." && pwd)
 PY=${PY:?set PY to the python interpreter of the torch venv}

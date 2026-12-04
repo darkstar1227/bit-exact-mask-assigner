@@ -1,0 +1,4 @@
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '<HOME>/bench5080-pr27495/pass9/bench5080/work/cfg/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+DATA {"yaml": "coco128-seg.yaml", "train_images": 128}

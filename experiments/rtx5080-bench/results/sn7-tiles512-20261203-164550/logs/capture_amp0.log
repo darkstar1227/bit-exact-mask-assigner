@@ -1,0 +1,264 @@
+Ultralytics 8.4.225 🚀 Python-3.11.18 torch-2.7.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080, 15933MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=False, angle=1.0, augment=False, auto_augment=randaugment, batch=4, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=<HOME>/bench5080-pr27495/datasets/sn7/yolo/sn7_tiles512.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=4, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=512, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=<HOME>/bench5080-pr27495/pass5/bench5080/work-sn7-t512/yolo26n-seg.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=cap_amp0, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=100, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=<HOME>/bench5080-pr27495/pass8/bench5080/work-sn7-t512/runs_capture, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=<HOME>/bench5080-pr27495/pass8/bench5080/work-sn7-t512/runs_capture/cap_amp0, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=segment, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=False, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=4, workspace=None
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      6640  ultralytics.nn.modules.block.C3k2            [32, 64, 1, False, 0.25]      
+  3                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+  4                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  5                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  6                  -1  1     87040  ultralytics.nn.modules.block.C3k2            [128, 128, 1, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5, 3, True]        
+ 10                  -1  1    249728  ultralytics.nn.modules.block.C2PSA           [256, 256, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    119808  ultralytics.nn.modules.block.C3k2            [384, 128, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1     34304  ultralytics.nn.modules.block.C3k2            [256, 64, 1, True]            
+ 17                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1     95232  ultralytics.nn.modules.block.C3k2            [192, 128, 1, True]           
+ 20                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1    463104  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1    790431  ultralytics.nn.modules.head.Segment26        [1, 32, 64, 1, True, [64, 128, 256]]
+YOLO26n-seg summary: 309 layers, 3,053,055 parameters, 3,053,055 gradients, 10.3 GFLOPs
+
+Transferred 830/844 items from pretrained weights
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 519.7±159.5 MB/s, size: 415.0 KB)
+
+[K[34m[1mtrain: [0mScanning <HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/labels/train.cache... 384 images, 4 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 384/384 115.0Mit/s 0.0s
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0331E-1257N_1327_3160_13__2019_07_r1c1.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0357E-1223N_1429_3296_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0357E-1223N_1429_3296_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2018_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2018_07_r1c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2019_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2019_07_r1c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0434E-1218N_1736_3318_13__2019_07_r1c1.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0566E-1185N_2265_3451_13__2018_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0566E-1185N_2265_3451_13__2019_06_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2018_06_r1c1.png: 7 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2019_07_r1c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2019_07_r1c1.png: 8 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0614E-0946N_2459_4406_13__2018_07_r1c0.png: 7 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0614E-0946N_2459_4406_13__2019_07_r1c0.png: 7 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0632E-0892N_2528_4620_13__2018_06_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0632E-0892N_2528_4620_13__2019_07_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r0c0.png: 30 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r0c1.png: 24 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r1c0.png: 57 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r1c1.png: 33 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r0c0.png: 30 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r0c1.png: 24 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r1c0.png: 58 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r1c1.png: 34 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2018_06_r0c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r0c1.png: 15 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r1c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2018_06_r0c0.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2018_06_r1c0.png: 6 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2019_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2019_07_r1c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1172E-1306N_4688_2967_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2018_02_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r0c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r1c0.png: 9 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r1c1.png: 12 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1276E-1107N_5105_3761_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1276E-1107N_5105_3761_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1389E-1284N_5557_3054_13__2019_07_r0c1.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2018_02_r1c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2018_02_r1c1.png: 14 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2019_03_r1c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2019_03_r1c1.png: 15 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2018_02_r0c1.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2018_02_r1c1.png: 6 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r0c0.png: 304 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r0c1.png: 114 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r1c0.png: 144 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r1c1.png: 92 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2018_06_r0c0.png: 9 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2018_06_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2018_06_r1c0.png: 6 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2019_07_r1c0.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1690E-1211N_6763_3346_13__2019_03_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1690E-1211N_6763_3346_13__2019_03_r0c1.png: 21 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1690E-1211N_6763_3346_13__2019_03_r1c0.png: 14 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1691E-1211N_6764_3347_13__2018_02_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1691E-1211N_6764_3347_13__2018_02_r0c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1691E-1211N_6764_3347_13__2019_03_r0c1.png: 5 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1709E-1112N_6838_3742_13__2018_06_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1709E-1112N_6838_3742_13__2019_04_r0c1.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1848E-0793N_7394_5018_13__2018_10_r1c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1848E-0793N_7394_5018_13__2019_03_r1c1.png: 4 duplicate labels removed
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, method='weighted_average', num_output_channels=3), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3400.0±4422.9 MB/s, size: 401.4 KB)
+
+[K[34m[1mval: [0mScanning <HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/labels/val.cache... 96 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 96/96 23.7Mit/s 0.0s
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-0457E-1135N_1831_3648_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1200E-0847N_4802_4803_13__2018_07_r0c0.png: 4 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1200E-0847N_4802_4803_13__2019_07_r0c0.png: 3 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1481E-1119N_5927_3715_13__2018_06_r0c1.png: 7 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1481E-1119N_5927_3715_13__2019_07_r0c1.png: 2 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1615E-1206N_6460_3366_13__2018_02_r1c0.png: 1 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1615E-1206N_6460_3366_13__2019_03_r1c0.png: 1 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1669E-1160N_6678_3548_13__2018_02_r1c1.png: 2 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1669E-1160N_6678_3548_13__2019_03_r1c1.png: 2 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1748E-1247N_6993_3202_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.002, momentum=0.9) with parameter groups 134 weight(decay=0.0), 154 weight(decay=0.0005), 154 bias(decay=0.0)
+WARNING ⚠️ Dataset images contain up to 12110 objects (train=12110, val=8265), but max_det=300. This mismatch can cap recall and produce invalid validation metrics. Raising it may increase validation cost but cannot increase model or export capacity, which may cap recall. Setting max_det=12110 to match the observed maximum.
+Using 384 train, 96 val images for fraction=1.0 at imgsz=512
+Using 4 dataloader workers
+Logging results to [1m<HOME>/bench5080-pr27495/pass8/bench5080/work-sn7-t512/runs_capture/cap_amp0[0m
+Starting training for 4 epochs...
+Closing dataloader mosaic
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, method='weighted_average', num_output_channels=3), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+
+[K        1/4      3.71G      6.367      5.311      4.446    0.01257      6.333       5509        512: 0% ──────────── 0/96  15.4s
+[K        1/4      3.73G        5.3      5.834      4.711    0.01289      5.711        722        512: 2% ──────────── 2/96 3.3it/s 15.6s<28.3s
+[K        1/4       5.4G      5.618      5.883      4.625    0.01294      5.641       5897        512: 3% ──────────── 3/96 3.0it/s 16.1s<31.4s
+[K        1/4       5.4G       5.39      5.937      4.628    0.01272        5.6       1080        512: 4% ──────────── 4/96 4.6it/s 16.2s<20.2s
+[K        1/4       5.4G      5.471      5.957      4.623      0.013      5.516       4461        512: 5% ╸─────────── 5/96 3.9it/s 16.7s<23.6s
+[K        1/4       5.4G      5.484      5.947      4.607    0.01328      5.444       1571        512: 6% ╸─────────── 6/96 4.1it/s 16.9s<22.1s
+[K        1/4       5.4G       5.57      5.953        4.6    0.01334      5.497       1404        512: 7% ╸─────────── 7/96 3.9it/s 17.2s<23.1s
+[K        1/4       5.4G      5.472      5.922      4.564     0.0134      5.511       1747        512: 8% ━─────────── 8/96 4.7it/s 17.3s<18.8s
+[K        1/4       5.4G      5.433      5.886      4.545    0.01331       5.52       1264        512: 9% ━─────────── 9/96 5.0it/s 17.5s<17.6s
+[K        1/4       5.4G      5.548      5.819      4.596    0.01332      5.502        718        512: 10% ━─────────── 10/96 6.1it/s 17.6s<14.2s
+[K        1/4       5.4G      5.485      5.765      4.577     0.0134      5.521       1537        512: 11% ━─────────── 11/96 5.2it/s 17.9s<16.3s
+[K        1/4       5.4G      5.564      5.776      4.611    0.01341      5.512        819        512: 12% ━─────────── 12/96 4.9it/s 18.2s<17.1s
+[K        1/4      5.41G      5.504      5.765      4.585    0.01329      5.499       1207        512: 13% ━╸────────── 13/96 4.4it/s 18.5s<18.7s
+[K        1/4      5.41G       5.56      5.754      4.557    0.01339      5.473       4506        512: 14% ━╸────────── 14/96 3.6it/s 19.1s<22.7s
+[K        1/4      5.41G      5.528      5.742      4.524    0.01322      5.478       3923        512: 15% ━╸────────── 15/96 3.5it/s 19.4s<23.3s
+[K        1/4      5.41G      5.593      5.691      4.497    0.01334      5.442       6017        512: 16% ━━────────── 16/96 4.6it/s 19.5s<17.3s
+[K        1/4      5.41G      5.636      5.647      4.506    0.01339      5.423       1530        512: 17% ━━────────── 17/96 4.2it/s 19.9s<18.9s
+[K        1/4      5.41G      5.666      5.615      4.482    0.01334      5.478       3430        512: 18% ━━────────── 18/96 5.8it/s 20.0s<13.5s
+[K        1/4      5.41G      5.646      5.592      4.468    0.01328      5.456       2103        512: 19% ━━────────── 19/96 5.7it/s 20.1s<13.4s
+[K        1/4      5.41G      5.681      5.567      4.441    0.01336      5.447       2630        512: 20% ━━────────── 20/96 6.2it/s 20.3s<12.3s
+[K        1/4      5.41G      5.691      5.554      4.421    0.01335       5.44       2042        512: 21% ━━╸───────── 21/96 6.5it/s 20.4s<11.6s
+[K        1/4      5.41G      5.696      5.533      4.399    0.01334      5.426       3325        512: 22% ━━╸───────── 22/96 6.5it/s 20.6s<11.3s
+[K        1/4      5.41G      5.696      5.515      4.379    0.01328      5.422       2626        512: 23% ━━╸───────── 23/96 6.0it/s 20.8s<12.3s
+[K        1/4      5.41G      5.687      5.473      4.364     0.0132      5.414       1379        512: 25% ━━━───────── 24/96 6.2it/s 20.9s<11.7s
+[K        1/4      5.41G      5.682      5.456      4.346    0.01315      5.408       3258        512: 26% ━━━───────── 25/96 5.9it/s 21.1s<12.1s
+[K        1/4      5.41G      5.697      5.445      4.334    0.01317      5.392       2412        512: 27% ━━━───────── 26/96 6.2it/s 21.3s<11.3s
+[K        1/4      5.41G      5.673      5.413      4.321     0.0131      5.375       1624        512: 28% ━━━───────── 27/96 6.7it/s 21.4s<10.3s
+[K        1/4      5.41G      5.691      5.392      4.311    0.01312      5.364       2317        512: 29% ━━━───────── 28/96 6.1it/s 21.6s<11.1s
+[K        1/4      5.41G      5.691      5.371        4.3    0.01307      5.354       1037        512: 30% ━━━╸──────── 29/96 7.3it/s 21.7s<9.2s
+[K        1/4      5.41G      5.718       5.36      4.289    0.01317      5.336       3244        512: 31% ━━━╸──────── 30/96 6.2it/s 22.0s<10.6s
+[K        1/4      5.41G      5.704      5.361      4.278    0.01316      5.329       3130        512: 32% ━━━╸──────── 31/96 5.6it/s 22.2s<11.7s
+[K        1/4      5.41G       5.69      5.361      4.271    0.01313      5.309       2664        512: 33% ━━━━──────── 32/96 6.2it/s 22.3s<10.3s
+[K        1/4      5.41G      5.715      5.361      4.261    0.01324      5.294       3756        512: 34% ━━━━──────── 33/96 5.7it/s 22.6s<11.0s
+[K        1/4      5.41G      5.709      5.347      4.249    0.01314      5.283       2428        512: 35% ━━━━──────── 34/96 5.4it/s 22.8s<11.6s
+[K        1/4      5.41G       5.73      5.333      4.238    0.01315      5.262       3720        512: 36% ━━━━──────── 35/96 6.0it/s 22.9s<10.2s
+[K        1/4      5.41G      5.716      5.333      4.227    0.01311      5.246       2551        512: 37% ━━━━──────── 36/96 6.9it/s 23.0s<8.7s
+[K        1/4      5.41G      5.684      5.302      4.201    0.01297      5.208       1257        512: 39% ━━━━╸─────── 38/96 8.1it/s 23.2s<7.1s
+[K        1/4      5.41G      5.685      5.303      4.196    0.01299      5.194       1947        512: 40% ━━━━╸─────── 39/96 8.2it/s 23.3s<7.0s
+[K        1/4      5.41G      5.698       5.28      4.184    0.01297      5.175       3256        512: 41% ━━━━━─────── 40/96 8.3it/s 23.5s<6.7s
+[K        1/4      5.41G       5.68      5.277      4.179    0.01294      5.167       2268        512: 42% ━━━━━─────── 41/96 8.6it/s 23.6s<6.4s
+[K        1/4      5.41G      5.683      5.273      4.166    0.01291      5.149       4543        512: 43% ━━━━━─────── 42/96 7.2it/s 23.8s<7.5s
+[K        1/4      5.41G      5.695      5.265      4.155     0.0129      5.136       1996        512: 44% ━━━━━─────── 43/96 6.1it/s 24.1s<8.7s
+[K        1/4      5.41G      5.703      5.248      4.144    0.01287      5.119       1904        512: 45% ━━━━━─────── 44/96 6.0it/s 24.3s<8.6s
+[K        1/4      6.09G      5.713      5.228      4.134    0.01284      5.112       5269        512: 46% ━━━━━╸────── 45/96 5.3it/s 24.5s<9.5s
+[K        1/4      6.09G      5.714      5.218      4.126    0.01281        5.1       4410        512: 47% ━━━━━╸────── 46/96 5.3it/s 24.7s<9.3s
+[K        1/4      6.97G      5.726      5.206      4.116    0.01281      5.093       6025        512: 48% ━━━━━╸────── 47/96 4.1it/s 25.6s<12.0s
+[K        1/4      6.97G        5.7        5.2      4.107    0.01274      5.076       1844        512: 50% ━━━━━━────── 48/96 5.8it/s 25.7s<8.3s
+[K        1/4      6.97G      5.692      5.194      4.095     0.0127      5.066       3048        512: 51% ━━━━━━────── 49/96 5.7it/s 25.9s<8.2s
+[K        1/4      6.97G      5.661      5.186      4.084    0.01259      5.043       4087        512: 53% ━━━━━━────── 51/96 4.5it/s 27.1s<10.0s
+[K        1/4      6.97G      5.667      5.181      4.073    0.01257      5.033       3930        512: 54% ━━━━━━────── 52/96 4.3it/s 27.4s<10.3s
+[K        1/4      6.97G      5.674      5.167      4.063    0.01253      5.017       2623        512: 55% ━━━━━━╸───── 53/96 5.1it/s 27.5s<8.4s
+[K        1/4      6.97G      5.666      5.157      4.052    0.01248      5.001       4122        512: 56% ━━━━━━╸───── 54/96 5.0it/s 27.8s<8.4s
+[K        1/4      6.97G       5.65      5.153       4.04    0.01239       4.99        604        512: 57% ━━━━━━╸───── 55/96 5.2it/s 27.9s<7.9s
+[K        1/4      6.97G      5.643      5.149      4.028    0.01235      4.981       3759        512: 58% ━━━━━━━───── 56/96 4.1it/s 28.6s<9.8s
+[K        1/4      6.97G      5.649      5.145      4.018    0.01233       4.97       2260        512: 59% ━━━━━━━───── 57/96 4.2it/s 28.8s<9.3s
+[K        1/4      6.97G       5.64      5.135      4.008     0.0123      4.959       3188        512: 60% ━━━━━━━───── 58/96 4.7it/s 29.0s<8.1s
+[K        1/4      6.97G      5.633      5.128      3.994    0.01224      4.944       2244        512: 61% ━━━━━━━───── 59/96 5.8it/s 29.1s<6.4s
+[K        1/4      6.97G      5.621      5.124      3.983    0.01218       4.93       1433        512: 62% ━━━━━━━───── 60/96 4.7it/s 29.6s<7.7s
+[K        1/4      6.97G      5.619      5.122      3.972    0.01217      4.922       3209        512: 63% ━━━━━━━╸──── 61/96 4.8it/s 29.8s<7.3s
+[K        1/4      6.97G       5.62      5.115      3.961    0.01213      4.909       1436        512: 64% ━━━━━━━╸──── 62/96 5.9it/s 29.9s<5.7s
+[K        1/4      6.97G      5.595       5.11      3.949    0.01208      4.898       1409        512: 65% ━━━━━━━╸──── 63/96 6.9it/s 30.0s<4.8s
+[K        1/4      6.97G      5.594      5.106      3.939    0.01207      4.895       4909        512: 66% ━━━━━━━━──── 64/96 5.1it/s 31.3s<6.3s
+[K        1/4      6.97G      5.583      5.101      3.928    0.01203      4.886       4298        512: 67% ━━━━━━━━──── 65/96 4.8it/s 31.5s<6.5s
+[K        1/4      6.97G      5.581      5.089      3.916    0.01199      4.873       4212        512: 68% ━━━━━━━━──── 66/96 5.0it/s 31.7s<6.0s
+[K        1/4      6.97G      5.582      5.085      3.902    0.01194       4.86       1186        512: 69% ━━━━━━━━──── 67/96 5.6it/s 31.8s<5.2s
+[K        1/4      9.91G      5.596      5.075      3.892    0.01195      4.861  1.579e+04        512: 70% ━━━━━━━━──── 68/96 4.0it/s 35.3s<7.0s
+[K        1/4      9.91G      5.574      5.065      3.868     0.0118      4.842       1517        512: 72% ━━━━━━━━╸─── 70/96 5.3it/s 35.5s<4.9s
+[K        1/4      9.91G      5.573      5.058      3.854    0.01176      4.833       1720        512: 73% ━━━━━━━━╸─── 71/96 5.0it/s 35.7s<5.0s
+[K        1/4      9.91G      5.572      5.051       3.84    0.01171      4.817       2388        512: 75% ━━━━━━━━━─── 72/96 4.6it/s 36.0s<5.3s
+[K        1/4      9.91G      5.573      5.036      3.825    0.01167      4.807       2936        512: 76% ━━━━━━━━━─── 73/96 4.7it/s 36.2s<4.9s
+[K        1/4      9.91G      5.568      5.029      3.814    0.01165      4.796       2472        512: 77% ━━━━━━━━━─── 74/96 4.6it/s 36.5s<4.8s
+[K        1/4      9.91G      5.568      5.029      3.805    0.01162      4.788       1553        512: 78% ━━━━━━━━━─── 75/96 4.9it/s 36.6s<4.3s
+[K        1/4      9.91G      5.575      5.014       3.79     0.0116      4.775       4186        512: 79% ━━━━━━━━━─── 76/96 3.7it/s 37.6s<5.4s
+[K        1/4      9.91G      5.584      5.002      3.778    0.01158      4.767       1371        512: 80% ━━━━━━━━━╸── 77/96 4.5it/s 37.8s<4.3s
+[K        1/4      9.91G      5.568      4.994      3.755    0.01149       4.75       3902        512: 82% ━━━━━━━━━╸── 79/96 5.0it/s 38.1s<3.4s
+[K        1/4      9.91G      5.576      4.979      3.743    0.01149      4.741       3521        512: 83% ━━━━━━━━━━── 80/96 3.8it/s 39.1s<4.3s
+[K        1/4      9.91G      5.573      4.978       3.73    0.01144      4.731       1582        512: 84% ━━━━━━━━━━── 81/96 5.4it/s 39.2s<2.8s
+[K        1/4      9.91G      5.558      4.993      3.715    0.01139      4.722       1702        512: 85% ━━━━━━━━━━── 82/96 6.1it/s 39.4s<2.3s
+[K        1/4      9.91G      5.553      4.992        3.7    0.01134      4.709       2095        512: 86% ━━━━━━━━━━── 83/96 5.6it/s 39.6s<2.3s
+[K        1/4      9.91G      5.536      4.982      3.692    0.01129      4.697        518        512: 87% ━━━━━━━━━━── 84/96 4.8it/s 39.9s<2.5s
+[K        1/4      9.91G      5.539      4.982      3.682    0.01127      4.689       3174        512: 88% ━━━━━━━━━━╸─ 85/96 5.1it/s 40.1s<2.1s
+[K        1/4      9.91G      5.532      4.975      3.666    0.01122       4.68       2484        512: 89% ━━━━━━━━━━╸─ 86/96 6.5it/s 40.2s<1.5s
+[K        1/4      9.91G      5.533      4.968      3.652    0.01119      4.666       3639        512: 90% ━━━━━━━━━━╸─ 87/96 5.8it/s 40.4s<1.5s
+[K        1/4      9.91G      5.529      4.965      3.636    0.01114      4.656       3153        512: 91% ━━━━━━━━━━━─ 88/96 5.3it/s 40.7s<1.5s
+[K        1/4      9.91G      5.529      4.962      3.623    0.01111      4.651       3558        512: 92% ━━━━━━━━━━━─ 89/96 5.1it/s 40.9s<1.4s
+[K        1/4      9.91G       5.53      4.949      3.599    0.01104      4.629       1341        512: 94% ━━━━━━━━━━━─ 91/96 6.5it/s 41.1s<0.8s
+[K        1/4      9.91G      5.533      4.949      3.588    0.01103      4.629       6161        512: 95% ━━━━━━━━━━━─ 92/96 4.8it/s 42.4s<0.8s
+[K        1/4      9.91G      5.539      4.945      3.574      0.011       4.62       4544        512: 96% ━━━━━━━━━━━╸ 93/96 5.0it/s 42.6s<0.6s
+[K        1/4      9.91G      5.532      4.943       3.56    0.01097      4.612       1068        512: 97% ━━━━━━━━━━━╸ 94/96 5.8it/s 42.8s<0.3s
+[K        1/4      9.91G       5.53       4.94      3.546    0.01093      4.605       1443        512: 98% ━━━━━━━━━━━╸ 95/96 6.4it/s 42.9s<0.2s
+[K        1/4      9.91G       5.53       4.94      3.546    0.01093      4.605       1443        512: 100% ━━━━━━━━━━━━ 96/96 2.2it/s 42.9s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 11.6s/it 3.5s<2:07
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 10.5s/it 12.2s<1:45WARNING ⚠️ CUDA out of memory in TaskAlignedAssigner with batch_size=8 and max_num_obj=8265; retrying assignment one image at a time on GPU. Model forward batch size is unchanged.
+WARNING ⚠️ CUDA out of memory in TaskAlignedAssigner with batch_size=8 and max_num_obj=8265; retrying assignment one image at a time on GPU. Model forward batch size is unchanged.
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 5.2s/it 14.6s<47.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 2.6s/it 15.8s<21.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 1.0s/it 16.2s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 1.0it/s 17.1s<5.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 1.0it/s 18.1s<4.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 8/12 3.4it/s 18.2s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 3.2it/s 18.5s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 3.2it/s 18.8s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 2.8it/s 19.5s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.6s/it 19.5s
+                   all         96     158523      0.046     0.0263    0.00671    0.00321     0.0967     0.0866     0.0225     0.0105
+
+1 epochs completed in 0.018 hours.
+Optimizer stripped from <HOME>/bench5080-pr27495/pass8/bench5080/work-sn7-t512/runs_capture/cap_amp0/weights/last.pt, 6.6MB
+Optimizer stripped from <HOME>/bench5080-pr27495/pass8/bench5080/work-sn7-t512/runs_capture/cap_amp0/weights/best.pt, 6.6MB
+
+Validating <HOME>/bench5080-pr27495/pass8/bench5080/work-sn7-t512/runs_capture/cap_amp0/weights/best.pt...
+Ultralytics 8.4.225 🚀 Python-3.11.18 torch-2.7.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080, 15933MiB)
+YOLO26n-seg summary (fused): 137 layers, 2,703,783 parameters, 0 gradients, 9.1 GFLOPs
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 1.7it/s 0.2s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 1.4it/s 1.5s<7.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 1.1it/s 3.6s<7.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 1.1it/s 4.6s<7.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 2.4it/s 4.7s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 2.1it/s 5.4s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 2.0it/s 6.0s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 3.2it/s 6.4s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 3.7it/s 6.6s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 3.2it/s 7.0s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.7it/s 7.1s
+                   all         96     158523      0.046     0.0263     0.0067    0.00321     0.0967     0.0864     0.0225     0.0105
+Speed: 1.7ms preprocess, 1.1ms inference, 0.0ms loss, 3.0ms postprocess per image
+CAPTURED {"captured": 32, "autocast": "{False}", "gt_dtypes": "{'torch.bool'}", "steps": 16, "ultralytics_file": "<HOME>/bench5080-pr27495/pass8/bench5080/trees/main/ultralytics/__init__.py"}

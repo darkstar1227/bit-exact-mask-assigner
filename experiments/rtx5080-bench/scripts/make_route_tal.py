@@ -47,7 +47,33 @@ ANCHORS_V3 = [ANCHORS_PR[0], ANCHORS_PR[1],
      '_rt.update(route="dense", reason="not_exact_domain" if not fast else "K*npx<=2^25" if not windows else '
      '"K*npx<=2^25+4*work")', 4),
     *ANCHORS_PR[4:]]
-ANCHOR_SETS = {"pr": ANCHORS_PR, "v3": ANCHORS_V3}
+# PR v3 final (0a18589e8 / 67ccdab02): constants named, window offsets ride on the one host transfer (`wpix`); the
+# record is written after `coef` is allocated, where counts and wpix are host values.
+ANCHORS_V3F = [ANCHORS_PR[0], ANCHORS_PR[1],
+    ("coef = pd_coef.new_zeros(self.bs, counts[0], pd_coef.shape[-1])",
+     "_rt.update(K=K, N=N, npx=npx, work=int(wpix), fast=bool(fast), windows=bool(windows), m0=int(counts[0]), "
+     "bs=int(self.bs), G=int(gt_masks.shape[1]))", 0),
+    ("if not windows or K * npx <= _DENSE_PIXELS + 4 * wpix:  # little to skip: dense decode is faster",
+     '_rt.update(route="dense", reason="not_exact_domain" if not fast else "K*npx<=2^25" if not windows else '
+     '"K*npx<=2^25+4*work")', 4),
+    ANCHORS_PR[4],
+    ("if fast and L.dtype == torch.half and m * npx >= _ROW_BLOCK_MIN and mw <= 2048 and npx < 1 << 24:",
+     '_rt["chunks"].append("rowblock")', 4),
+    *ANCHORS_PR[6:]]
+# PR v3g (b78aa7e99): the dense decision drops the 2**25 term and row blocks are gated by `rows_ok` (also G <= 64);
+# v4 (the FP32 row-block head and later): the same with FP16 or FP32 logits for row blocks.
+_DENSE_V3G = ("if not windows or K * npx <= 4 * wpix:  # little to skip: dense decode is faster",
+              '_rt.update(route="dense", reason="not_exact_domain" if not fast else "K*npx<=dense_limit" if not windows else '
+              '"K*npx<=4*work")', 4)
+_CROP_V3G = ("else:  # gather only the pixels inside each anchor's box, row by row, from the same logits",
+             '_rt.update(route="crop", reason="K*npx>4*work")', 4)
+ANCHORS_V3G = [*ANCHORS_V3F[:3], _DENSE_V3G, ANCHORS_PR[4],
+               ("if fast and L.dtype == torch.half and rows_ok:", '_rt["chunks"].append("rowblock")', 4),
+               ANCHORS_PR[6], _CROP_V3G, ANCHORS_PR[8]]
+ANCHORS_V4 = [*ANCHORS_V3G[:5],
+              ("if fast and L.dtype in (torch.half, torch.float) and rows_ok:", '_rt["chunks"].append("rowblock")', 4),
+              *ANCHORS_V3G[6:]]
+ANCHOR_SETS = {"pr": ANCHORS_PR, "v3": ANCHORS_V3, "v3f": ANCHORS_V3F, "v3g": ANCHORS_V3G, "v4": ANCHORS_V4}
 
 
 def strip(text):

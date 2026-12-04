@@ -1,0 +1,15 @@
+{
+ "time": "2026-12-03T16:45:51",
+ "tag": "start",
+ "idle": true,
+ "shared": false,
+ "other_apps": [],
+ "gpu": {
+  "util_pct": 0.0,
+  "mem_used_mib": 2.0,
+  "temp_c": 47.0,
+  "power_w": 28.23,
+  "sm_mhz": 577.0
+ },
+ "allow_busy": false
+}

@@ -1,0 +1,37 @@
+GPU_IDLE {"time": "2026-12-03T16:40:04", "tag": "main_amp1_r1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 52.0, "power_w": 50.22, "sm_mhz": 2887.0}, "allow_busy": false}
+== main_amp1_r1 start
+   rc=0 TRAIN_RESULT {"arm": "main", "amp": 1, "s_per_it_median": 0.04558949003694579, "torch_max_alloc_mib": 2368.341796875, "torch_max_reserved_mib": 3454.0, "smi_own_peak_mib": 3872.0, "call_ms_median_train": 2.7396159172058105, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:40:33", "tag": "v3_amp1_r1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 48.0, "power_w": 38.13, "sm_mhz": 2610.0}, "allow_busy": false}
+== v3_amp1_r1 start
+   rc=0 TRAIN_RESULT {"arm": "v3", "amp": 1, "s_per_it_median": 0.04359137098072097, "torch_max_alloc_mib": 2292.70166015625, "torch_max_reserved_mib": 3456.0, "smi_own_peak_mib": 3876.0, "call_ms_median_train": 2.232736110687256, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:41:02", "tag": "main_amp0_r1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 48.0, "power_w": 38.16, "sm_mhz": 2610.0}, "allow_busy": false}
+== main_amp0_r1 start
+   rc=0 TRAIN_RESULT {"arm": "main", "amp": 0, "s_per_it_median": 0.05455207696650177, "torch_max_alloc_mib": 3862.4384765625, "torch_max_reserved_mib": 6796.0, "smi_own_peak_mib": 7212.0, "call_ms_median_train": 3.084575891494751, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:41:32", "tag": "v3_amp0_r1", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 49.0, "power_w": 48.72, "sm_mhz": 2895.0}, "allow_busy": false}
+== v3_amp0_r1 start
+   rc=0 TRAIN_RESULT {"arm": "v3", "amp": 0, "s_per_it_median": 0.05292922502849251, "torch_max_alloc_mib": 3740.4130859375, "torch_max_reserved_mib": 6740.0, "smi_own_peak_mib": 5078.0, "call_ms_median_train": 2.6460158824920654, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:42:01", "tag": "v3_amp0_r2", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 49.0, "power_w": 48.9, "sm_mhz": 2895.0}, "allow_busy": false}
+== v3_amp0_r2 start
+   rc=0 TRAIN_RESULT {"arm": "v3", "amp": 0, "s_per_it_median": 0.05323906702687964, "torch_max_alloc_mib": 3769.72021484375, "torch_max_reserved_mib": 6794.0, "smi_own_peak_mib": 7210.0, "call_ms_median_train": 2.6649599075317383, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:42:30", "tag": "main_amp0_r2", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 50.0, "power_w": 48.94, "sm_mhz": 2895.0}, "allow_busy": false}
+== main_amp0_r2 start
+   rc=0 TRAIN_RESULT {"arm": "main", "amp": 0, "s_per_it_median": 0.05429814103990793, "torch_max_alloc_mib": 3862.4384765625, "torch_max_reserved_mib": 6796.0, "smi_own_peak_mib": 7210.0, "call_ms_median_train": 3.102400064468384, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:42:53", "tag": "v3_amp1_r2", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 50.0, "power_w": 49.42, "sm_mhz": 2895.0}, "allow_busy": false}
+== v3_amp1_r2 start
+   rc=0 TRAIN_RESULT {"arm": "v3", "amp": 1, "s_per_it_median": 0.04318283498287201, "torch_max_alloc_mib": 2292.70166015625, "torch_max_reserved_mib": 3456.0, "smi_own_peak_mib": 3878.0, "call_ms_median_train": 2.210495948791504, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:43:22", "tag": "main_amp1_r2", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 49.0, "power_w": 38.14, "sm_mhz": 2610.0}, "allow_busy": false}
+== main_amp1_r2 start
+   rc=0 TRAIN_RESULT {"arm": "main", "amp": 1, "s_per_it_median": 0.04520722996676341, "torch_max_alloc_mib": 2368.341796875, "torch_max_reserved_mib": 3454.0, "smi_own_peak_mib": 2998.0, "call_ms_median_train": 2.746367931365967, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:43:52", "tag": "main_amp1_r3", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 49.0, "power_w": 38.17, "sm_mhz": 2610.0}, "allow_busy": false}
+== main_amp1_r3 start
+   rc=0 TRAIN_RESULT {"arm": "main", "amp": 1, "s_per_it_median": 0.04500572202960029, "torch_max_alloc_mib": 2368.341796875, "torch_max_reserved_mib": 3454.0, "smi_own_peak_mib": 3872.0, "call_ms_median_train": 2.7535359859466553, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:44:21", "tag": "v3_amp1_r3", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 48.0, "power_w": 38.16, "sm_mhz": 2610.0}, "allow_busy": false}
+== v3_amp1_r3 start
+   rc=0 TRAIN_RESULT {"arm": "v3", "amp": 1, "s_per_it_median": 0.0430930019938387, "torch_max_alloc_mib": 2292.70166015625, "torch_max_reserved_mib": 3456.0, "smi_own_peak_mib": 3876.0, "call_ms_median_train": 2.2029759883880615, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:44:50", "tag": "main_amp0_r3", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 48.0, "power_w": 38.05, "sm_mhz": 2610.0}, "allow_busy": false}
+== main_amp0_r3 start
+   rc=0 TRAIN_RESULT {"arm": "main", "amp": 0, "s_per_it_median": 0.05469935300061479, "torch_max_alloc_mib": 3862.4384765625, "torch_max_reserved_mib": 6796.0, "smi_own_peak_mib": 7212.0, "call_ms_median_train": 3.107232093811035, "gpu_shared": false}
+GPU_IDLE {"time": "2026-12-03T16:45:19", "tag": "v3_amp0_r3", "idle": true, "shared": false, "other_apps": [], "gpu": {"util_pct": 0.0, "mem_used_mib": 2.0, "temp_c": 49.0, "power_w": 48.82, "sm_mhz": 2895.0}, "allow_busy": false}
+== v3_amp0_r3 start
+   rc=0 TRAIN_RESULT {"arm": "v3", "amp": 0, "s_per_it_median": 0.05325622501550242, "torch_max_alloc_mib": 3769.72021484375, "torch_max_reserved_mib": 6794.0, "smi_own_peak_mib": 7212.0, "call_ms_median_train": 2.6568639278411865, "gpu_shared": false}
+TRAIN_AB_DONE fails=0

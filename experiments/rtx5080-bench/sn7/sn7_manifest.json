@@ -1,0 +1,1546 @@
+{
+ "seed": 0,
+ "val_frac": 0.2,
+ "months_per_aoi": 2,
+ "max_cloud": 0.05,
+ "tile": 512,
+ "aois": {
+  "train": [
+   "L15-0331E-1257N_1327_3160_13",
+   "L15-0357E-1223N_1429_3296_13",
+   "L15-0358E-1220N_1433_3310_13",
+   "L15-0361E-1300N_1446_2989_13",
+   "L15-0368E-1245N_1474_3210_13",
+   "L15-0434E-1218N_1736_3318_13",
+   "L15-0487E-1246N_1950_3207_13",
+   "L15-0506E-1204N_2027_3374_13",
+   "L15-0544E-1228N_2176_3279_13",
+   "L15-0566E-1185N_2265_3451_13",
+   "L15-0577E-1243N_2309_3217_13",
+   "L15-0586E-1127N_2345_3680_13",
+   "L15-0595E-1278N_2383_3079_13",
+   "L15-0614E-0946N_2459_4406_13",
+   "L15-0632E-0892N_2528_4620_13",
+   "L15-0683E-1006N_2732_4164_13",
+   "L15-0760E-0887N_3041_4643_13",
+   "L15-0924E-1108N_3699_3757_13",
+   "L15-0977E-1187N_3911_3441_13",
+   "L15-1014E-1375N_4056_2688_13",
+   "L15-1015E-1062N_4061_3941_13",
+   "L15-1025E-1366N_4102_2726_13",
+   "L15-1049E-1370N_4196_2710_13",
+   "L15-1138E-1216N_4553_3325_13",
+   "L15-1172E-1306N_4688_2967_13",
+   "L15-1185E-0935N_4742_4450_13",
+   "L15-1203E-1203N_4815_3378_13",
+   "L15-1204E-1202N_4816_3380_13",
+   "L15-1204E-1204N_4819_3372_13",
+   "L15-1210E-1025N_4840_4088_13",
+   "L15-1276E-1107N_5105_3761_13",
+   "L15-1296E-1198N_5184_3399_13",
+   "L15-1298E-1322N_5193_2903_13",
+   "L15-1335E-1166N_5342_3524_13",
+   "L15-1389E-1284N_5557_3054_13",
+   "L15-1438E-1134N_5753_3655_13",
+   "L15-1479E-1101N_5916_3785_13",
+   "L15-1538E-1163N_6154_3539_13",
+   "L15-1615E-1205N_6460_3370_13",
+   "L15-1617E-1207N_6468_3360_13",
+   "L15-1669E-1153N_6678_3579_13",
+   "L15-1669E-1160N_6679_3549_13",
+   "L15-1672E-1207N_6691_3363_13",
+   "L15-1690E-1211N_6763_3346_13",
+   "L15-1691E-1211N_6764_3347_13",
+   "L15-1709E-1112N_6838_3742_13",
+   "L15-1716E-1211N_6864_3345_13",
+   "L15-1848E-0793N_7394_5018_13"
+  ],
+  "val": [
+   "L15-0387E-1276N_1549_3087_13",
+   "L15-0457E-1135N_1831_3648_13",
+   "L15-0571E-1075N_2287_3888_13",
+   "L15-1200E-0847N_4802_4803_13",
+   "L15-1209E-1113N_4838_3737_13",
+   "L15-1289E-1169N_5156_3514_13",
+   "L15-1439E-1134N_5759_3655_13",
+   "L15-1481E-1119N_5927_3715_13",
+   "L15-1615E-1206N_6460_3366_13",
+   "L15-1669E-1160N_6678_3548_13",
+   "L15-1703E-1219N_6813_3313_13",
+   "L15-1748E-1247N_6993_3202_13"
+  ]
+ },
+ "files": [
+  {
+   "aoi": "L15-0331E-1257N_1327_3160_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 1983,
+   "instances_full": 1983
+  },
+  {
+   "aoi": "L15-0331E-1257N_1327_3160_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 2049,
+   "instances_full": 2049
+  },
+  {
+   "aoi": "L15-0357E-1223N_1429_3296_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 4739,
+   "instances_full": 4739
+  },
+  {
+   "aoi": "L15-0357E-1223N_1429_3296_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 4863,
+   "instances_full": 4863
+  },
+  {
+   "aoi": "L15-0358E-1220N_1433_3310_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4231,
+   "instances_full": 4231
+  },
+  {
+   "aoi": "L15-0358E-1220N_1433_3310_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4616,
+   "instances_full": 4616
+  },
+  {
+   "aoi": "L15-0361E-1300N_1446_2989_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4000,
+   "instances_full": 4000
+  },
+  {
+   "aoi": "L15-0361E-1300N_1446_2989_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4451,
+   "instances_full": 4451
+  },
+  {
+   "aoi": "L15-0368E-1245N_1474_3210_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 9782,
+   "instances_full": 9782
+  },
+  {
+   "aoi": "L15-0368E-1245N_1474_3210_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 10026,
+   "instances_full": 10026
+  },
+  {
+   "aoi": "L15-0387E-1276N_1549_3087_13",
+   "split": "val",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1636,
+   "instances_full": 1636
+  },
+  {
+   "aoi": "L15-0387E-1276N_1549_3087_13",
+   "split": "val",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1850,
+   "instances_full": 1850
+  },
+  {
+   "aoi": "L15-0434E-1218N_1736_3318_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 24,
+   "instances_full": 24
+  },
+  {
+   "aoi": "L15-0434E-1218N_1736_3318_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 45,
+   "instances_full": 45
+  },
+  {
+   "aoi": "L15-0457E-1135N_1831_3648_13",
+   "split": "val",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 13655,
+   "instances_full": 13655
+  },
+  {
+   "aoi": "L15-0457E-1135N_1831_3648_13",
+   "split": "val",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 13925,
+   "instances_full": 13925
+  },
+  {
+   "aoi": "L15-0487E-1246N_1950_3207_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 696,
+   "instances_full": 696
+  },
+  {
+   "aoi": "L15-0487E-1246N_1950_3207_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": 0.0066699981689453125,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 779,
+   "instances_full": 779
+  },
+  {
+   "aoi": "L15-0506E-1204N_2027_3374_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2358,
+   "instances_full": 2358
+  },
+  {
+   "aoi": "L15-0506E-1204N_2027_3374_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2446,
+   "instances_full": 2446
+  },
+  {
+   "aoi": "L15-0544E-1228N_2176_3279_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 10622,
+   "instances_full": 10622
+  },
+  {
+   "aoi": "L15-0544E-1228N_2176_3279_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 10674,
+   "instances_full": 10674
+  },
+  {
+   "aoi": "L15-0566E-1185N_2265_3451_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 33,
+   "instances_full": 33
+  },
+  {
+   "aoi": "L15-0566E-1185N_2265_3451_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 368,
+   "instances_full": 368
+  },
+  {
+   "aoi": "L15-0571E-1075N_2287_3888_13",
+   "split": "val",
+   "month": "2018_04",
+   "cloud_fraction": 0.034990148460410556,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 15666,
+   "instances_full": 15666
+  },
+  {
+   "aoi": "L15-0571E-1075N_2287_3888_13",
+   "split": "val",
+   "month": "2019_04",
+   "cloud_fraction": 0.022598400843108504,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 16700,
+   "instances_full": 16700
+  },
+  {
+   "aoi": "L15-0577E-1243N_2309_3217_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4554,
+   "instances_full": 4554
+  },
+  {
+   "aoi": "L15-0577E-1243N_2309_3217_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4649,
+   "instances_full": 4649
+  },
+  {
+   "aoi": "L15-0586E-1127N_2345_3680_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 6804,
+   "instances_full": 6804
+  },
+  {
+   "aoi": "L15-0586E-1127N_2345_3680_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 7310,
+   "instances_full": 7310
+  },
+  {
+   "aoi": "L15-0595E-1278N_2383_3079_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2513,
+   "instances_full": 2513
+  },
+  {
+   "aoi": "L15-0595E-1278N_2383_3079_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2540,
+   "instances_full": 2540
+  },
+  {
+   "aoi": "L15-0614E-0946N_2459_4406_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 15220,
+   "instances_full": 15220
+  },
+  {
+   "aoi": "L15-0614E-0946N_2459_4406_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 16329,
+   "instances_full": 16329
+  },
+  {
+   "aoi": "L15-0632E-0892N_2528_4620_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 2514,
+   "instances_full": 2514
+  },
+  {
+   "aoi": "L15-0632E-0892N_2528_4620_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 2579,
+   "instances_full": 2579
+  },
+  {
+   "aoi": "L15-0683E-1006N_2732_4164_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": 0.0022051411290322583,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 13857,
+   "instances_full": 13857
+  },
+  {
+   "aoi": "L15-0683E-1006N_2732_4164_13",
+   "split": "train",
+   "month": "2019_08",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 14179,
+   "instances_full": 14179
+  },
+  {
+   "aoi": "L15-0760E-0887N_3041_4643_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 9751,
+   "instances_full": 9751
+  },
+  {
+   "aoi": "L15-0760E-0887N_3041_4643_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 9898,
+   "instances_full": 9898
+  },
+  {
+   "aoi": "L15-0924E-1108N_3699_3757_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 10312,
+   "instances_full": 10312
+  },
+  {
+   "aoi": "L15-0924E-1108N_3699_3757_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 10377,
+   "instances_full": 10377
+  },
+  {
+   "aoi": "L15-0977E-1187N_3911_3441_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3441,
+   "instances_full": 3441
+  },
+  {
+   "aoi": "L15-0977E-1187N_3911_3441_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3684,
+   "instances_full": 3684
+  },
+  {
+   "aoi": "L15-1014E-1375N_4056_2688_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1023
+   ],
+   "polygons_read": 3922,
+   "instances_full": 3922
+  },
+  {
+   "aoi": "L15-1014E-1375N_4056_2688_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1023
+   ],
+   "polygons_read": 3985,
+   "instances_full": 3985
+  },
+  {
+   "aoi": "L15-1015E-1062N_4061_3941_13",
+   "split": "train",
+   "month": "2018_04",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3040,
+   "instances_full": 3040
+  },
+  {
+   "aoi": "L15-1015E-1062N_4061_3941_13",
+   "split": "train",
+   "month": "2019_04",
+   "cloud_fraction": 0.020097732543945312,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3267,
+   "instances_full": 3267
+  },
+  {
+   "aoi": "L15-1025E-1366N_4102_2726_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3341,
+   "instances_full": 3341
+  },
+  {
+   "aoi": "L15-1025E-1366N_4102_2726_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3538,
+   "instances_full": 3538
+  },
+  {
+   "aoi": "L15-1049E-1370N_4196_2710_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 705,
+   "instances_full": 705
+  },
+  {
+   "aoi": "L15-1049E-1370N_4196_2710_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 713,
+   "instances_full": 713
+  },
+  {
+   "aoi": "L15-1138E-1216N_4553_3325_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4596,
+   "instances_full": 4596
+  },
+  {
+   "aoi": "L15-1138E-1216N_4553_3325_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 5084,
+   "instances_full": 5084
+  },
+  {
+   "aoi": "L15-1172E-1306N_4688_2967_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2824,
+   "instances_full": 2824
+  },
+  {
+   "aoi": "L15-1172E-1306N_4688_2967_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3024,
+   "instances_full": 3024
+  },
+  {
+   "aoi": "L15-1185E-0935N_4742_4450_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": 0.04540729522705078,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 8124,
+   "instances_full": 8124
+  },
+  {
+   "aoi": "L15-1185E-0935N_4742_4450_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 8594,
+   "instances_full": 8594
+  },
+  {
+   "aoi": "L15-1200E-0847N_4802_4803_13",
+   "split": "val",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 11115,
+   "instances_full": 11115
+  },
+  {
+   "aoi": "L15-1200E-0847N_4802_4803_13",
+   "split": "val",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 11166,
+   "instances_full": 11166
+  },
+  {
+   "aoi": "L15-1203E-1203N_4815_3378_13",
+   "split": "train",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 149,
+   "instances_full": 149
+  },
+  {
+   "aoi": "L15-1203E-1203N_4815_3378_13",
+   "split": "train",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 892,
+   "instances_full": 892
+  },
+  {
+   "aoi": "L15-1204E-1202N_4816_3380_13",
+   "split": "train",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 343,
+   "instances_full": 343
+  },
+  {
+   "aoi": "L15-1204E-1202N_4816_3380_13",
+   "split": "train",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1256,
+   "instances_full": 1256
+  },
+  {
+   "aoi": "L15-1204E-1204N_4819_3372_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1023
+   ],
+   "polygons_read": 1117,
+   "instances_full": 1117
+  },
+  {
+   "aoi": "L15-1204E-1204N_4819_3372_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1023
+   ],
+   "polygons_read": 1278,
+   "instances_full": 1278
+  },
+  {
+   "aoi": "L15-1209E-1113N_4838_3737_13",
+   "split": "val",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 7532,
+   "instances_full": 7532
+  },
+  {
+   "aoi": "L15-1209E-1113N_4838_3737_13",
+   "split": "val",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 7985,
+   "instances_full": 7985
+  },
+  {
+   "aoi": "L15-1210E-1025N_4840_4088_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4427,
+   "instances_full": 4427
+  },
+  {
+   "aoi": "L15-1210E-1025N_4840_4088_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4649,
+   "instances_full": 4649
+  },
+  {
+   "aoi": "L15-1276E-1107N_5105_3761_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2700,
+   "instances_full": 2700
+  },
+  {
+   "aoi": "L15-1276E-1107N_5105_3761_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3085,
+   "instances_full": 3085
+  },
+  {
+   "aoi": "L15-1289E-1169N_5156_3514_13",
+   "split": "val",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 6405,
+   "instances_full": 6405
+  },
+  {
+   "aoi": "L15-1289E-1169N_5156_3514_13",
+   "split": "val",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 6347,
+   "instances_full": 6347
+  },
+  {
+   "aoi": "L15-1296E-1198N_5184_3399_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 960,
+   "instances_full": 960
+  },
+  {
+   "aoi": "L15-1296E-1198N_5184_3399_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2782,
+   "instances_full": 2782
+  },
+  {
+   "aoi": "L15-1298E-1322N_5193_2903_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1570,
+   "instances_full": 1570
+  },
+  {
+   "aoi": "L15-1298E-1322N_5193_2903_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1983,
+   "instances_full": 1983
+  },
+  {
+   "aoi": "L15-1335E-1166N_5342_3524_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 486,
+   "instances_full": 486
+  },
+  {
+   "aoi": "L15-1335E-1166N_5342_3524_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 710,
+   "instances_full": 710
+  },
+  {
+   "aoi": "L15-1389E-1284N_5557_3054_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 863,
+   "instances_full": 863
+  },
+  {
+   "aoi": "L15-1389E-1284N_5557_3054_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 935,
+   "instances_full": 935
+  },
+  {
+   "aoi": "L15-1438E-1134N_5753_3655_13",
+   "split": "train",
+   "month": "2018_05",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 14897,
+   "instances_full": 14897
+  },
+  {
+   "aoi": "L15-1438E-1134N_5753_3655_13",
+   "split": "train",
+   "month": "2019_05",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 14916,
+   "instances_full": 14916
+  },
+  {
+   "aoi": "L15-1439E-1134N_5759_3655_13",
+   "split": "val",
+   "month": "2018_05",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 8248,
+   "instances_full": 8248
+  },
+  {
+   "aoi": "L15-1439E-1134N_5759_3655_13",
+   "split": "val",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 8517,
+   "instances_full": 8517
+  },
+  {
+   "aoi": "L15-1479E-1101N_5916_3785_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1567,
+   "instances_full": 1567
+  },
+  {
+   "aoi": "L15-1479E-1101N_5916_3785_13",
+   "split": "train",
+   "month": "2019_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1672,
+   "instances_full": 1672
+  },
+  {
+   "aoi": "L15-1481E-1119N_5927_3715_13",
+   "split": "val",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 1018,
+   "instances_full": 1018
+  },
+  {
+   "aoi": "L15-1481E-1119N_5927_3715_13",
+   "split": "val",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 1280,
+   "instances_full": 1280
+  },
+  {
+   "aoi": "L15-1538E-1163N_6154_3539_13",
+   "split": "train",
+   "month": "2018_05",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 11363,
+   "instances_full": 11363
+  },
+  {
+   "aoi": "L15-1538E-1163N_6154_3539_13",
+   "split": "train",
+   "month": "2019_05",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 11743,
+   "instances_full": 11743
+  },
+  {
+   "aoi": "L15-1615E-1205N_6460_3370_13",
+   "split": "train",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2805,
+   "instances_full": 2805
+  },
+  {
+   "aoi": "L15-1615E-1205N_6460_3370_13",
+   "split": "train",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2684,
+   "instances_full": 2684
+  },
+  {
+   "aoi": "L15-1615E-1206N_6460_3366_13",
+   "split": "val",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3605,
+   "instances_full": 3605
+  },
+  {
+   "aoi": "L15-1615E-1206N_6460_3366_13",
+   "split": "val",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3146,
+   "instances_full": 3146
+  },
+  {
+   "aoi": "L15-1617E-1207N_6468_3360_13",
+   "split": "train",
+   "month": "2018_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 6118,
+   "instances_full": 6118
+  },
+  {
+   "aoi": "L15-1617E-1207N_6468_3360_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1023
+   ],
+   "polygons_read": 6011,
+   "instances_full": 6011
+  },
+  {
+   "aoi": "L15-1669E-1153N_6678_3579_13",
+   "split": "train",
+   "month": "2018_05",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1183,
+   "instances_full": 1183
+  },
+  {
+   "aoi": "L15-1669E-1153N_6678_3579_13",
+   "split": "train",
+   "month": "2019_08",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1203,
+   "instances_full": 1203
+  },
+  {
+   "aoi": "L15-1669E-1160N_6678_3548_13",
+   "split": "val",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3134,
+   "instances_full": 3134
+  },
+  {
+   "aoi": "L15-1669E-1160N_6678_3548_13",
+   "split": "val",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 3241,
+   "instances_full": 3241
+  },
+  {
+   "aoi": "L15-1669E-1160N_6679_3549_13",
+   "split": "train",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 4988,
+   "instances_full": 4988
+  },
+  {
+   "aoi": "L15-1669E-1160N_6679_3549_13",
+   "split": "train",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 5626,
+   "instances_full": 5626
+  },
+  {
+   "aoi": "L15-1672E-1207N_6691_3363_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 1715,
+   "instances_full": 1715
+  },
+  {
+   "aoi": "L15-1672E-1207N_6691_3363_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1023,
+    1024
+   ],
+   "polygons_read": 1728,
+   "instances_full": 1728
+  },
+  {
+   "aoi": "L15-1690E-1211N_6763_3346_13",
+   "split": "train",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2026,
+   "instances_full": 2026
+  },
+  {
+   "aoi": "L15-1690E-1211N_6763_3346_13",
+   "split": "train",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2048,
+   "instances_full": 2048
+  },
+  {
+   "aoi": "L15-1691E-1211N_6764_3347_13",
+   "split": "train",
+   "month": "2018_02",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2814,
+   "instances_full": 2814
+  },
+  {
+   "aoi": "L15-1691E-1211N_6764_3347_13",
+   "split": "train",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 2791,
+   "instances_full": 2791
+  },
+  {
+   "aoi": "L15-1703E-1219N_6813_3313_13",
+   "split": "val",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 5554,
+   "instances_full": 5554
+  },
+  {
+   "aoi": "L15-1703E-1219N_6813_3313_13",
+   "split": "val",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 5747,
+   "instances_full": 5747
+  },
+  {
+   "aoi": "L15-1709E-1112N_6838_3742_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 7286,
+   "instances_full": 7286
+  },
+  {
+   "aoi": "L15-1709E-1112N_6838_3742_13",
+   "split": "train",
+   "month": "2019_04",
+   "cloud_fraction": 0.013925552368164062,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 7298,
+   "instances_full": 7298
+  },
+  {
+   "aoi": "L15-1716E-1211N_6864_3345_13",
+   "split": "train",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 8633,
+   "instances_full": 8633
+  },
+  {
+   "aoi": "L15-1716E-1211N_6864_3345_13",
+   "split": "train",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 8350,
+   "instances_full": 8350
+  },
+  {
+   "aoi": "L15-1748E-1247N_6993_3202_13",
+   "split": "val",
+   "month": "2018_06",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 421,
+   "instances_full": 421
+  },
+  {
+   "aoi": "L15-1748E-1247N_6993_3202_13",
+   "split": "val",
+   "month": "2019_07",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 512,
+   "instances_full": 512
+  },
+  {
+   "aoi": "L15-1848E-0793N_7394_5018_13",
+   "split": "train",
+   "month": "2018_10",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1096,
+   "instances_full": 1096
+  },
+  {
+   "aoi": "L15-1848E-0793N_7394_5018_13",
+   "split": "train",
+   "month": "2019_03",
+   "cloud_fraction": null,
+   "size": [
+    1024,
+    1024
+   ],
+   "polygons_read": 1227,
+   "instances_full": 1227
+  }
+ ],
+ "image_size": {
+  "1024x1023": 18,
+  "1024x1024": 84,
+  "1023x1024": 14,
+  "1023x1023": 4
+ },
+ "counts": {
+  "full": {
+   "features": 596431,
+   "multipolygons": 0,
+   "multipolygon_parts": 0,
+   "holes_ignored": 320,
+   "dropped_degenerate": 0,
+   "dropped_zero_area_after_clip": 0,
+   "dropped_zero_area_piece": 0,
+   "dropped_clipped_piece_lt3px2": 0,
+   "instances_written": 596431
+  },
+  "tiles512": {
+   "features": 596431,
+   "multipolygons": 0,
+   "multipolygon_parts": 0,
+   "holes_ignored": 320,
+   "dropped_degenerate": 0,
+   "dropped_zero_area_after_clip": 0,
+   "dropped_zero_area_piece": 14,
+   "dropped_clipped_piece_lt3px2": 3534,
+   "instances_written": 597555
+  }
+ },
+ "empty_tiles": 4
+}

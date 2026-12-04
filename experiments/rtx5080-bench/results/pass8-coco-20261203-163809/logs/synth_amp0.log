@@ -1,0 +1,10 @@
+small,640,8    amp0 K=None rounds=30 r_v3=crop | main:7.129/7.143 v3:2.639/2.655
+mixed,640,8    amp0 K=None rounds=30 r_v3=crop | main:10.709/10.730 v3:4.602/4.624
+tiny,640,8     amp0 K=None rounds=30 r_v3=crop | main:64.335/64.373 v3:10.770/10.793
+few,640,8      amp0 K=None rounds=30 r_v3=dense | main:1.195/1.206 v3:1.200/1.216
+medium,640,8   amp0 K=None rounds=30 r_v3=dense | main:1.696/1.716 v3:1.790/1.811
+large,640,8    amp0 K=None rounds=30 r_v3=dense | main:9.274/9.309 v3:9.372/9.431
+huge,640,8     amp0 K=None rounds=30 r_v3=dense | main:1.074/1.083 v3:1.084/1.096
+small,640,16   amp0 K=None rounds=30 r_v3=crop | main:12.281/12.337 v3:3.918/3.980
+large,640,16   amp0 K=None rounds=30 r_v3=dense | main:16.204/16.222 v3:16.298/16.313
+SYNTH {'main': (True, 0, {'dense': 9}), 'v3': (True, 0, {'crop': 4, 'dense': 5})} total_s=8.3

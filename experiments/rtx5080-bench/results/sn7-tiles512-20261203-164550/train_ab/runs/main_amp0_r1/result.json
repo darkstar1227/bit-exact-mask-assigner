@@ -1,0 +1,238 @@
+{
+ "arm": "main",
+ "tree": "main",
+ "amp": 0,
+ "epochs": 5,
+ "imgsz": 512,
+ "batch": 4,
+ "workers": 4,
+ "seed": 0,
+ "fraction": 1.0,
+ "warmup_it": 10,
+ "inject": "",
+ "ultralytics_version": "8.4.225",
+ "tal_sha256": "24b72bb41ff05778257542abd13a1a889550b88c1a85df14bf2b6f2381bcbf6d",
+ "torch": "2.7.1+cu128",
+ "gpu": "NVIDIA GeForce RTX 5080",
+ "train_seconds": 225.24168729782104,
+ "iterations": 480,
+ "timed_iterations": 463,
+ "s_per_it_median": 0.19510809401981533,
+ "s_per_it_mean": 0.273357163902878,
+ "s_per_it_min": 0.04997191298753023,
+ "torch_max_alloc_mib": 13934.56640625,
+ "torch_max_reserved_mib": 15466.0,
+ "torch_max_alloc_end_mib": 13934.56640625,
+ "smi_own_peak_mib": 15882.0,
+ "smi_samples": 422,
+ "other_gpu_processes_seen": [],
+ "gpu_shared": false,
+ "allow_busy": false,
+ "calls_total": 1160,
+ "calls_train_timed": 940,
+ "call_ms_median_train": 16.07356834411621,
+ "call_ms_sum_train_per_it": 36.339026120875744,
+ "call_ms_by_route": {
+  "n/a": {
+   "n": 940,
+   "median": 16.07356834411621,
+   "min": 2.1952319145202637
+  }
+ },
+ "route_log": "",
+ "warmup_outputs_saved": 20,
+ "weights_sha256": {
+  "last.pt": "b3a539c2ce2f66eddfa588c8185174908e35289894a71a9a1ad742a7836c3a8a",
+  "best.pt": "b3a539c2ce2f66eddfa588c8185174908e35289894a71a9a1ad742a7836c3a8a"
+ },
+ "final_metrics": {
+  "metrics/precision(B)": 0.07707953084169973,
+  "metrics/recall(B)": 0.04278874358925834,
+  "metrics/mAP50(B)": 0.016222391846543213,
+  "metrics/mAP50-95(B)": 0.008307114985810039,
+  "metrics/precision(M)": 0.06590346185792514,
+  "metrics/recall(M)": 0.11061486345829942,
+  "metrics/mAP50(M)": 0.02702094080389846,
+  "metrics/mAP50-95(M)": 0.010480650983555617
+ },
+ "results_csv": [
+  {
+   "epoch": "1",
+   "time": "64.6809",
+   "train/box_loss": "5.52985",
+   "train/seg_loss": "4.93996",
+   "train/cls_loss": "3.54583",
+   "train/l1_loss": "0.01093",
+   "train/sem_loss": "4.60478",
+   "metrics/precision(B)": "0.04603",
+   "metrics/recall(B)": "0.02633",
+   "metrics/mAP50(B)": "0.00671",
+   "metrics/mAP50-95(B)": "0.00321",
+   "metrics/precision(M)": "0.09671",
+   "metrics/recall(M)": "0.08657",
+   "metrics/mAP50(M)": "0.02253",
+   "metrics/mAP50-95(M)": "0.01051",
+   "val/box_loss": "5.45461",
+   "val/seg_loss": "4.50281",
+   "val/cls_loss": "2.21749",
+   "val/l1_loss": "0.00661",
+   "val/sem_loss": "0",
+   "lr/pg0": "0.000659722",
+   "lr/pg1": "0.000659722",
+   "lr/pg2": "0.000659722"
+  },
+  {
+   "epoch": "2",
+   "time": "99.6289",
+   "train/box_loss": "5.21679",
+   "train/seg_loss": "4.44482",
+   "train/cls_loss": "2.2387",
+   "train/l1_loss": "0.00731",
+   "train/sem_loss": "3.57589",
+   "metrics/precision(B)": "0.04603",
+   "metrics/recall(B)": "0.03311",
+   "metrics/mAP50(B)": "0.01267",
+   "metrics/mAP50-95(B)": "0.00858",
+   "metrics/precision(M)": "0.04106",
+   "metrics/recall(M)": "0.06618",
+   "metrics/mAP50(M)": "0.01406",
+   "metrics/mAP50-95(M)": "0.00728",
+   "val/box_loss": "5.33422",
+   "val/seg_loss": "4.17828",
+   "val/cls_loss": "1.98958",
+   "val/l1_loss": "0.00598",
+   "val/sem_loss": "0",
+   "lr/pg0": "0.00106376",
+   "lr/pg1": "0.00106376",
+   "lr/pg2": "0.00106376"
+  },
+  {
+   "epoch": "3",
+   "time": "134.244",
+   "train/box_loss": "5.018",
+   "train/seg_loss": "4.22478",
+   "train/cls_loss": "2.11565",
+   "train/l1_loss": "0.00636",
+   "train/sem_loss": "3.32915",
+   "metrics/precision(B)": "0.03814",
+   "metrics/recall(B)": "0.04531",
+   "metrics/mAP50(B)": "0.01499",
+   "metrics/mAP50-95(B)": "0.00752",
+   "metrics/precision(M)": "0.05335",
+   "metrics/recall(M)": "0.09243",
+   "metrics/mAP50(M)": "0.0203",
+   "metrics/mAP50-95(M)": "0.00847",
+   "val/box_loss": "5.2741",
+   "val/seg_loss": "3.99716",
+   "val/cls_loss": "1.95954",
+   "val/l1_loss": "0.00609",
+   "val/sem_loss": "0",
+   "lr/pg0": "0.00120381",
+   "lr/pg1": "0.00120381",
+   "lr/pg2": "0.00120381"
+  },
+  {
+   "epoch": "4",
+   "time": "171.111",
+   "train/box_loss": "4.95861",
+   "train/seg_loss": "4.21853",
+   "train/cls_loss": "2.0492",
+   "train/l1_loss": "0.00596",
+   "train/sem_loss": "3.32035",
+   "metrics/precision(B)": "0.0681",
+   "metrics/recall(B)": "0.04008",
+   "metrics/mAP50(B)": "0.0154",
+   "metrics/mAP50-95(B)": "0.0078",
+   "metrics/precision(M)": "0.08938",
+   "metrics/recall(M)": "0.10643",
+   "metrics/mAP50(M)": "0.02529",
+   "metrics/mAP50-95(M)": "0.00979",
+   "val/box_loss": "5.20845",
+   "val/seg_loss": "3.86512",
+   "val/cls_loss": "1.8859",
+   "val/l1_loss": "0.00553",
+   "val/sem_loss": "0",
+   "lr/pg0": "0.000812",
+   "lr/pg1": "0.000812",
+   "lr/pg2": "0.000812"
+  },
+  {
+   "epoch": "5",
+   "time": "207.993",
+   "train/box_loss": "4.99171",
+   "train/seg_loss": "4.03658",
+   "train/cls_loss": "2.14577",
+   "train/l1_loss": "0.00566",
+   "train/sem_loss": "3.16968",
+   "metrics/precision(B)": "0.0771",
+   "metrics/recall(B)": "0.04278",
+   "metrics/mAP50(B)": "0.01623",
+   "metrics/mAP50-95(B)": "0.00831",
+   "metrics/precision(M)": "0.06606",
+   "metrics/recall(M)": "0.11091",
+   "metrics/mAP50(M)": "0.02709",
+   "metrics/mAP50-95(M)": "0.01049",
+   "val/box_loss": "5.12215",
+   "val/seg_loss": "3.92406",
+   "val/cls_loss": "1.96803",
+   "val/l1_loss": "0.00525",
+   "val/sem_loss": "0",
+   "lr/pg0": "0.000416",
+   "lr/pg1": "0.000416",
+   "lr/pg2": "0.000416"
+  }
+ ],
+ "mem_epochs": [
+  {
+   "epoch": 0,
+   "max_alloc_mib": 6278.40966796875,
+   "max_reserved_mib": 10154.0
+  },
+  {
+   "epoch": 1,
+   "max_alloc_mib": 13934.56640625,
+   "max_reserved_mib": 15338.0
+  },
+  {
+   "epoch": 2,
+   "max_alloc_mib": 13934.56640625,
+   "max_reserved_mib": 15462.0
+  },
+  {
+   "epoch": 3,
+   "max_alloc_mib": 13934.56640625,
+   "max_reserved_mib": 15466.0
+  },
+  {
+   "epoch": 4,
+   "max_alloc_mib": 13934.56640625,
+   "max_reserved_mib": 15466.0
+  }
+ ],
+ "smi_before": {
+  "apps": [],
+  "gpu": {
+   "util_pct": 0.0,
+   "mem_used_mib": 4.0,
+   "temp_c": 49.0,
+   "power_w": 29.62,
+   "sm_mhz": 502.0
+  }
+ },
+ "smi_after": {
+  "apps": [
+   [
+    632944,
+    "python",
+    694.0
+   ]
+  ],
+  "gpu": {
+   "util_pct": 0.0,
+   "mem_used_mib": 716.0,
+   "temp_c": 50.0,
+   "power_w": 37.82,
+   "sm_mhz": 2610.0
+  }
+ }
+}

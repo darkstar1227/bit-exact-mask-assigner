@@ -1,0 +1,15 @@
+{
+ "time": "2026-12-03T16:43:22",
+ "tag": "main_amp1_r2",
+ "idle": true,
+ "shared": false,
+ "other_apps": [],
+ "gpu": {
+  "util_pct": 0.0,
+  "mem_used_mib": 2.0,
+  "temp_c": 49.0,
+  "power_w": 38.14,
+  "sm_mhz": 2610.0
+ },
+ "allow_busy": false
+}

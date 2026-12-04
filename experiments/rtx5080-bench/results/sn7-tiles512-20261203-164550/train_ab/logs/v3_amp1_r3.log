@@ -1,0 +1,669 @@
+Ultralytics 8.4.226 🚀 Python-3.11.18 torch-2.7.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080, 15933MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=4, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=<HOME>/bench5080-pr27495/datasets/sn7/yolo/sn7_tiles512.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=5, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=512, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=<HOME>/bench5080-pr27495/pass5/bench5080/work-sn7-t512/yolo26n-seg.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=v3_amp1_r3, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=100, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=<HOME>/bench5080-pr27495/pass8/bench5080/results/20261203-164550/train_ab/runs, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=<HOME>/bench5080-pr27495/pass8/bench5080/results/20261203-164550/train_ab/runs/v3_amp1_r3, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=segment, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=4, workspace=None
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      6640  ultralytics.nn.modules.block.C3k2            [32, 64, 1, False, 0.25]      
+  3                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+  4                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  5                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  6                  -1  1     87040  ultralytics.nn.modules.block.C3k2            [128, 128, 1, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5, 3, True]        
+ 10                  -1  1    249728  ultralytics.nn.modules.block.C2PSA           [256, 256, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    119808  ultralytics.nn.modules.block.C3k2            [384, 128, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1     34304  ultralytics.nn.modules.block.C3k2            [256, 64, 1, True]            
+ 17                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1     95232  ultralytics.nn.modules.block.C3k2            [192, 128, 1, True]           
+ 20                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1    463104  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1    790431  ultralytics.nn.modules.head.Segment26        [1, 32, 64, 1, True, [64, 128, 256]]
+YOLO26n-seg summary: 309 layers, 3,053,055 parameters, 3,053,055 gradients, 10.3 GFLOPs
+
+Transferred 830/844 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed ✅
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 7015.3±2948.5 MB/s, size: 415.0 KB)
+
+[K[34m[1mtrain: [0mScanning <HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/labels/train.cache... 384 images, 4 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 384/384 123.9Mit/s 0.0s
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0331E-1257N_1327_3160_13__2019_07_r1c1.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0357E-1223N_1429_3296_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0357E-1223N_1429_3296_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2018_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2018_07_r1c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2019_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0368E-1245N_1474_3210_13__2019_07_r1c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0434E-1218N_1736_3318_13__2019_07_r1c1.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0566E-1185N_2265_3451_13__2018_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0566E-1185N_2265_3451_13__2019_06_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2018_06_r1c1.png: 7 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2019_07_r1c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0586E-1127N_2345_3680_13__2019_07_r1c1.png: 8 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0614E-0946N_2459_4406_13__2018_07_r1c0.png: 7 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0614E-0946N_2459_4406_13__2019_07_r1c0.png: 7 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0632E-0892N_2528_4620_13__2018_06_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0632E-0892N_2528_4620_13__2019_07_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r0c0.png: 30 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r0c1.png: 24 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r1c0.png: 57 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2018_07_r1c1.png: 33 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r0c0.png: 30 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r0c1.png: 24 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r1c0.png: 58 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0683E-1006N_2732_4164_13__2019_08_r1c1.png: 34 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2018_06_r0c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r0c1.png: 15 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r1c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0760E-0887N_3041_4643_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2018_06_r0c0.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2018_06_r1c0.png: 6 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2019_07_r0c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2019_07_r1c0.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-0977E-1187N_3911_3441_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1172E-1306N_4688_2967_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2018_02_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r0c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r1c0.png: 9 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1204E-1202N_4816_3380_13__2019_03_r1c1.png: 12 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1276E-1107N_5105_3761_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1276E-1107N_5105_3761_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1389E-1284N_5557_3054_13__2019_07_r0c1.png: 2 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2018_02_r1c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2018_02_r1c1.png: 14 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2019_03_r1c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1615E-1205N_6460_3370_13__2019_03_r1c1.png: 15 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2018_02_r0c1.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2018_02_r1c1.png: 6 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r0c0.png: 304 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r0c1.png: 114 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r1c0.png: 144 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1669E-1160N_6679_3549_13__2019_03_r1c1.png: 92 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2018_06_r0c0.png: 9 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2018_06_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2018_06_r1c0.png: 6 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2019_07_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2019_07_r1c0.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1672E-1207N_6691_3363_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1690E-1211N_6763_3346_13__2019_03_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1690E-1211N_6763_3346_13__2019_03_r0c1.png: 21 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1690E-1211N_6763_3346_13__2019_03_r1c0.png: 14 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1691E-1211N_6764_3347_13__2018_02_r0c0.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1691E-1211N_6764_3347_13__2018_02_r0c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1691E-1211N_6764_3347_13__2019_03_r0c1.png: 5 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1709E-1112N_6838_3742_13__2018_06_r0c1.png: 1 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1709E-1112N_6838_3742_13__2019_04_r0c1.png: 3 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1848E-0793N_7394_5018_13__2018_10_r1c1.png: 4 duplicate labels removed
+[34m[1mtrain: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/train/L15-1848E-0793N_7394_5018_13__2019_03_r1c1.png: 4 duplicate labels removed
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, method='weighted_average', num_output_channels=3), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 6146.9±4157.6 MB/s, size: 401.4 KB)
+
+[K[34m[1mval: [0mScanning <HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/labels/val.cache... 96 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 96/96 31.0Mit/s 0.0s
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-0457E-1135N_1831_3648_13__2018_06_r0c0.png: 1 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1200E-0847N_4802_4803_13__2018_07_r0c0.png: 4 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1200E-0847N_4802_4803_13__2019_07_r0c0.png: 3 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1481E-1119N_5927_3715_13__2018_06_r0c1.png: 7 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1481E-1119N_5927_3715_13__2019_07_r0c1.png: 2 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1615E-1206N_6460_3366_13__2018_02_r1c0.png: 1 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1615E-1206N_6460_3366_13__2019_03_r1c0.png: 1 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1669E-1160N_6678_3548_13__2018_02_r1c1.png: 2 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1669E-1160N_6678_3548_13__2019_03_r1c1.png: 2 duplicate labels removed
+[34m[1mval: [0m<HOME>/bench5080-pr27495/datasets/sn7/yolo/tiles512/images/val/L15-1748E-1247N_6993_3202_13__2019_07_r1c1.png: 1 duplicate labels removed
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.002, momentum=0.9) with parameter groups 134 weight(decay=0.0), 154 weight(decay=0.0005), 154 bias(decay=0.0)
+WARNING ⚠️ Dataset images contain up to 12110 objects (train=12110, val=8265), but max_det=300. This mismatch can cap recall and produce invalid validation metrics. Raising it may increase validation cost but cannot increase model or export capacity, which may cap recall. Setting max_det=12110 to match the observed maximum.
+Using 384 train, 96 val images for fraction=1.0 at imgsz=512
+Using 4 dataloader workers
+Logging results to [1m<HOME>/bench5080-pr27495/pass8/bench5080/results/20261203-164550/train_ab/runs/v3_amp1_r3[0m
+Starting training for 5 epochs...
+Closing dataloader mosaic
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, method='weighted_average', num_output_channels=3), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+
+[K        1/5      2.95G      6.367      5.294      4.448    0.01254      6.335       5509        512: 0% ──────────── 0/96  15.2s
+[K        1/5      2.97G      5.289      5.821      4.715    0.01285      5.714        722        512: 2% ──────────── 2/96 4.8it/s 15.3s<19.7s
+[K        1/5      4.43G      5.607       5.89       4.63    0.01285      5.644       5897        512: 3% ──────────── 3/96 5.8it/s 15.5s<16.1s
+[K        1/5      4.43G      5.381      5.974      4.636    0.01266      5.613       1080        512: 4% ──────────── 4/96 6.2it/s 15.6s<14.7s
+[K        1/5      4.43G      5.465      6.018      4.635    0.01295      5.536       4461        512: 5% ╸─────────── 5/96 5.4it/s 15.9s<16.8s
+[K        1/5      4.43G      5.482      6.029      4.622    0.01328      5.479       1571        512: 6% ╸─────────── 6/96 6.0it/s 16.0s<15.0s
+[K        1/5      4.43G      5.572      6.055      4.629    0.01341      5.533       1404        512: 7% ╸─────────── 7/96 6.5it/s 16.2s<13.6s
+[K        1/5      4.44G      5.476      6.035      4.593    0.01349      5.556       1747        512: 8% ━─────────── 8/96 6.7it/s 16.3s<13.2s
+[K        1/5      4.44G       5.45      6.045      4.586    0.01352      5.592       1264        512: 9% ━─────────── 9/96 5.9it/s 16.5s<14.7s
+[K        1/5      4.44G      5.571      5.994      4.654    0.01356      5.565        718        512: 10% ━─────────── 10/96 5.8it/s 16.7s<14.8s
+[K        1/5      4.44G      5.579      5.966      4.682    0.01364      5.587        819        512: 12% ━─────────── 12/96 7.7it/s 16.9s<10.8s
+[K        1/5      4.44G      5.516      5.959       4.65    0.01348      5.556       1207        512: 13% ━╸────────── 13/96 7.5it/s 17.0s<11.1s
+[K        1/5      4.44G      5.572      5.949      4.617    0.01354      5.545       4506        512: 14% ━╸────────── 14/96 6.9it/s 17.2s<11.9s
+[K        1/5      4.44G       5.54       5.94      4.585    0.01337      5.537       3923        512: 15% ━╸────────── 15/96 7.0it/s 17.4s<11.6s
+[K        1/5      4.44G      5.604      5.884      4.556    0.01347      5.511       6017        512: 16% ━━────────── 16/96 7.0it/s 17.5s<11.4s
+[K        1/5      4.44G      5.673      5.817      4.542    0.01344      5.519       3430        512: 18% ━━────────── 18/96 7.8it/s 17.7s<10.0s
+[K        1/5      4.44G      5.653      5.785      4.519    0.01336      5.502       2103        512: 19% ━━────────── 19/96 7.7it/s 17.8s<10.0s
+[K        1/5      4.44G      5.687      5.756      4.488    0.01341      5.488       2630        512: 20% ━━────────── 20/96 7.1it/s 18.0s<10.6s
+[K        1/5      4.45G      5.697      5.739      4.466    0.01339       5.49       2042        512: 21% ━━╸───────── 21/96 6.5it/s 18.2s<11.5s
+[K        1/5      4.45G        5.7      5.709      4.444     0.0134      5.479       3325        512: 22% ━━╸───────── 22/96 6.2it/s 18.4s<11.9s
+[K        1/5      4.45G      5.711      5.685      4.421    0.01333      5.471       2626        512: 23% ━━╸───────── 23/96 5.9it/s 18.6s<12.3s
+[K        1/5      4.45G      5.699      5.615       4.39    0.01322      5.443       3258        512: 26% ━━━───────── 25/96 6.6it/s 18.8s<10.8s
+[K        1/5      4.45G      5.715      5.596      4.377    0.01326       5.42       2412        512: 27% ━━━───────── 26/96 6.5it/s 19.0s<10.7s
+[K        1/5      4.45G      5.698      5.531       4.35    0.01316      5.394       2317        512: 29% ━━━───────── 28/96 8.2it/s 19.1s<8.3s
+[K        1/5      4.45G      5.738      5.492       4.33    0.01319      5.359       3244        512: 31% ━━━╸──────── 30/96 6.4it/s 20.1s<10.3s
+[K        1/5      4.45G      5.728      5.485      4.317    0.01317       5.36       3130        512: 32% ━━━╸──────── 31/96 5.7it/s 20.3s<11.3s
+[K        1/5      4.45G      5.712      5.476      4.308    0.01313      5.353       2664        512: 33% ━━━━──────── 32/96 5.6it/s 20.5s<11.4s
+[K        1/5      4.45G      5.736      5.474      4.295    0.01318      5.343       3756        512: 34% ━━━━──────── 33/96 5.7it/s 20.7s<11.1s
+[K        1/5      4.45G      5.728      5.459      4.284    0.01308      5.322       2428        512: 35% ━━━━──────── 34/96 5.2it/s 20.9s<12.0s
+[K        1/5      4.45G       5.75      5.438      4.273    0.01307        5.3       3720        512: 36% ━━━━──────── 35/96 4.2it/s 21.5s<14.7s
+[K        1/5      4.45G      5.736      5.431      4.261    0.01302      5.287       2551        512: 37% ━━━━──────── 36/96 5.0it/s 21.6s<12.0s
+[K        1/5      4.45G      5.745      5.411      4.247    0.01297      5.268       2137        512: 38% ━━━━╸─────── 37/96 5.4it/s 21.8s<10.8s
+[K        1/5      4.45G      5.706      5.395      4.236    0.01287      5.252       1257        512: 39% ━━━━╸─────── 38/96 6.2it/s 21.9s<9.4s
+[K        1/5      4.45G      5.709      5.389      4.227    0.01288      5.232       1947        512: 40% ━━━━╸─────── 39/96 5.2it/s 22.2s<11.1s
+[K        1/5      4.45G      5.723      5.365      4.214    0.01285      5.213       3256        512: 41% ━━━━━─────── 40/96 4.4it/s 22.6s<12.6s
+[K        1/5      4.45G       5.71      5.358      4.207    0.01283      5.203       2268        512: 42% ━━━━━─────── 41/96 4.8it/s 22.8s<11.4s
+[K        1/5      4.45G      5.712      5.351      4.195     0.0128      5.182       4543        512: 43% ━━━━━─────── 42/96 4.3it/s 23.1s<12.7s
+[K        1/5      4.45G      5.721       5.34      4.182    0.01278       5.17       1996        512: 44% ━━━━━─────── 43/96 5.8it/s 23.2s<9.1s
+[K        1/5      4.45G      5.729      5.322      4.172    0.01274      5.154       1904        512: 45% ━━━━━─────── 44/96 5.7it/s 23.4s<9.1s
+[K        1/5      5.12G      5.734      5.304      4.165    0.01272      5.139       5269        512: 46% ━━━━━╸────── 45/96 4.9it/s 23.7s<10.3s
+[K        1/5      5.12G      5.736      5.288      4.156    0.01269      5.124       4410        512: 47% ━━━━━╸────── 46/96 3.7it/s 25.0s<13.5s
+[K        1/5      6.01G      5.749      5.271      4.142    0.01267      5.116       6025        512: 48% ━━━━━╸────── 47/96 3.1it/s 25.6s<15.9s
+[K        1/5      6.01G      5.712      5.253      4.121    0.01256      5.087       3048        512: 51% ━━━━━━────── 49/96 5.3it/s 25.8s<8.8s
+[K        1/5      6.01G      5.679      5.248      4.111    0.01244      5.054       4087        512: 53% ━━━━━━────── 51/96 4.4it/s 26.7s<10.3s
+[K        1/5      6.01G      5.688       5.24      4.099    0.01244      5.041       3930        512: 54% ━━━━━━────── 52/96 3.8it/s 27.1s<11.6s
+[K        1/5      6.01G      5.694      5.224      4.088    0.01242      5.025       2623        512: 55% ━━━━━━╸───── 53/96 4.1it/s 27.3s<10.4s
+[K        1/5      6.01G      5.683       5.21      4.078    0.01237      5.007       4122        512: 56% ━━━━━━╸───── 54/96 5.3it/s 27.5s<8.0s
+[K        1/5      6.01G      5.666       5.21      4.065    0.01228      4.995        604        512: 57% ━━━━━━╸───── 55/96 5.0it/s 27.7s<8.2s
+[K        1/5      6.01G      5.653      5.205      4.054    0.01222      4.992       3759        512: 58% ━━━━━━━───── 56/96 4.2it/s 28.1s<9.5s
+[K        1/5      6.01G      5.656      5.199      4.045     0.0122      4.982       2260        512: 59% ━━━━━━━───── 57/96 5.3it/s 28.2s<7.4s
+[K        1/5      6.01G       5.65      5.192      4.035    0.01217      4.972       3188        512: 60% ━━━━━━━───── 58/96 6.0it/s 28.4s<6.3s
+[K        1/5      6.01G       5.64      5.184       4.02    0.01211      4.956       2244        512: 61% ━━━━━━━───── 59/96 6.1it/s 28.5s<6.1s
+[K        1/5      6.01G      5.629      5.179      4.008    0.01205      4.943       1433        512: 62% ━━━━━━━───── 60/96 4.7it/s 29.2s<7.7s
+[K        1/5      6.01G      5.625      5.178      3.997    0.01204      4.937       3209        512: 63% ━━━━━━━╸──── 61/96 4.8it/s 29.4s<7.3s
+[K        1/5      6.01G      5.624      5.169      3.985      0.012      4.922       1436        512: 64% ━━━━━━━╸──── 62/96 4.7it/s 29.6s<7.2s
+[K        1/5      6.01G      5.596      5.156      3.961    0.01192      4.899       4909        512: 66% ━━━━━━━━──── 64/96 3.6it/s 31.4s<8.8s
+[K        1/5      6.01G      5.585      5.149      3.947    0.01187       4.89       4298        512: 67% ━━━━━━━━──── 65/96 4.3it/s 31.5s<7.3s
+[K        1/5      6.01G      5.587      5.138      3.933    0.01184      4.876       4212        512: 68% ━━━━━━━━──── 66/96 4.8it/s 31.7s<6.2s
+[K        1/5      6.01G      5.588      5.135      3.919    0.01177      4.862       1186        512: 69% ━━━━━━━━──── 67/96 6.2it/s 31.8s<4.6s
+[K        1/5      7.27G      5.602      5.124      3.907    0.01177      4.865  1.579e+04        512: 70% ━━━━━━━━──── 68/96 4.5it/s 34.8s<6.3s
+[K        1/5      7.27G      5.584      5.111      3.881    0.01163      4.847       1517        512: 72% ━━━━━━━━╸─── 70/96 5.7it/s 35.0s<4.6s
+[K        1/5      7.27G      5.583      5.102      3.865    0.01159      4.834       1720        512: 73% ━━━━━━━━╸─── 71/96 5.3it/s 35.3s<4.7s
+[K        1/5      7.27G      5.583      5.094      3.852    0.01153      4.818       2388        512: 75% ━━━━━━━━━─── 72/96 4.4it/s 35.7s<5.4s
+[K        1/5      7.27G      5.585      5.082      3.837    0.01149      4.806       2936        512: 76% ━━━━━━━━━─── 73/96 4.8it/s 35.9s<4.8s
+[K        1/5      7.27G      5.579      5.071      3.811    0.01141      4.783       1553        512: 78% ━━━━━━━━━─── 75/96 6.5it/s 36.1s<3.2s
+[K        1/5      7.27G      5.585      5.054      3.795    0.01138      4.768       4186        512: 79% ━━━━━━━━━─── 76/96 4.9it/s 37.0s<4.1s
+[K        1/5      7.27G      5.595      5.041      3.782    0.01135      4.762       1371        512: 80% ━━━━━━━━━╸── 77/96 6.0it/s 37.1s<3.2s
+[K        1/5      7.27G      5.577       5.03      3.759    0.01125       4.74       3902        512: 82% ━━━━━━━━━╸── 79/96 7.2it/s 37.3s<2.4s
+[K        1/5      7.27G      5.583      5.014      3.745    0.01123      4.731       3521        512: 83% ━━━━━━━━━━── 80/96 5.3it/s 38.3s<3.0s
+[K        1/5      7.27G      5.579      5.014      3.731    0.01118      4.722       1582        512: 84% ━━━━━━━━━━── 81/96 6.5it/s 38.4s<2.3s
+[K        1/5      7.27G      5.563       5.03      3.717    0.01113      4.715       1702        512: 85% ━━━━━━━━━━── 82/96 6.5it/s 38.6s<2.2s
+[K        1/5      7.27G      5.556      5.032      3.702    0.01108      4.702       2095        512: 86% ━━━━━━━━━━── 83/96 6.1it/s 38.7s<2.1s
+[K        1/5      7.27G      5.538      5.022      3.694    0.01102      4.689        518        512: 87% ━━━━━━━━━━── 84/96 7.2it/s 38.8s<1.7s
+[K        1/5      7.27G       5.54      5.023      3.684      0.011      4.679       3174        512: 88% ━━━━━━━━━━╸─ 85/96 6.6it/s 39.0s<1.7s
+[K        1/5      7.27G       5.53      5.017       3.67    0.01095      4.669       2484        512: 89% ━━━━━━━━━━╸─ 86/96 6.6it/s 39.2s<1.5s
+[K        1/5      7.27G       5.53      5.011      3.655    0.01091      4.655       3639        512: 90% ━━━━━━━━━━╸─ 87/96 6.6it/s 39.3s<1.4s
+[K        1/5      7.27G      5.523      5.008      3.639    0.01087      4.641       3153        512: 91% ━━━━━━━━━━━─ 88/96 6.5it/s 39.5s<1.2s
+[K        1/5      7.27G      5.521      5.007      3.626    0.01083      4.635       3558        512: 92% ━━━━━━━━━━━─ 89/96 6.1it/s 39.7s<1.1s
+[K        1/5      7.27G      5.518      5.001      3.615     0.0108      4.624        981        512: 93% ━━━━━━━━━━━─ 90/96 5.4it/s 40.0s<1.1s
+[K        1/5      7.27G      5.524      4.995      3.592    0.01076      4.616       6161        512: 95% ━━━━━━━━━━━─ 92/96 4.3it/s 41.2s<0.9s
+[K        1/5      7.27G      5.529      4.989      3.578    0.01073      4.605       4544        512: 96% ━━━━━━━━━━━╸ 93/96 5.7it/s 41.3s<0.5s
+[K        1/5      7.27G      5.521       4.98       3.55    0.01066      4.589       1443        512: 98% ━━━━━━━━━━━╸ 95/96 7.7it/s 41.5s<0.1s
+[K        1/5      7.27G      5.521       4.98       3.55    0.01066      4.589       1443        512: 100% ━━━━━━━━━━━━ 96/96 2.3it/s 41.5s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 11.2s/it 3.4s<2:03
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 10.3s/it 11.9s<1:43WARNING ⚠️ CUDA out of memory in TaskAlignedAssigner with batch_size=8 and max_num_obj=8265; retrying assignment one image at a time on GPU. Model forward batch size is unchanged.
+WARNING ⚠️ CUDA out of memory in TaskAlignedAssigner with batch_size=8 and max_num_obj=8265; retrying assignment one image at a time on GPU. Model forward batch size is unchanged.
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 5.0s/it 14.2s<45.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 2.6s/it 15.4s<20.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 1.0s/it 15.8s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 1.1it/s 16.6s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 1.1it/s 17.5s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 8/12 3.6it/s 17.6s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 3.4it/s 18.0s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 3.5it/s 18.2s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 3.0it/s 18.8s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.6s/it 18.9s
+                   all         96     158523     0.0458     0.0296     0.0119    0.00588      0.113     0.0986     0.0263    0.00891
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+
+[K        2/5      3.29G      5.314      4.982      2.462   0.008596      5.222       4896        512: 0% ──────────── 0/96  0.1s
+[K        2/5      3.74G      5.096      4.741      2.282   0.007843      4.493       3355        512: 1% ──────────── 1/96 1.7it/s 0.3s<55.5s
+[K        2/5      3.74G      5.237      4.747      2.203   0.007541      4.187       1727        512: 2% ──────────── 2/96 3.6it/s 0.4s<26.4s
+[K        2/5      3.74G      5.182      4.647      2.184   0.007335      4.087       1236        512: 3% ──────────── 3/96 5.3it/s 0.5s<17.5s
+[K        2/5      3.74G      5.229      4.703      2.175   0.007288      4.004       1862        512: 4% ──────────── 4/96 5.2it/s 0.7s<17.7s
+[K        2/5      3.74G      5.426      4.682      2.156   0.007341      3.985       3497        512: 6% ╸─────────── 6/96 5.9it/s 1.0s<15.3s
+[K        2/5      3.74G      5.422      4.592      2.144   0.007308      3.943       1858        512: 7% ╸─────────── 7/96 5.4it/s 1.2s<16.6s
+[K        2/5      3.74G      5.506      4.595      2.129   0.007402      3.922       4411        512: 8% ━─────────── 8/96 5.9it/s 1.4s<15.0s
+[K        2/5      3.74G      5.464        4.6      2.132   0.007397      3.933       4262        512: 9% ━─────────── 9/96 6.4it/s 1.5s<13.5s
+[K        2/5      3.74G      5.436      4.585      2.121   0.007387      3.911       3384        512: 10% ━─────────── 10/96 6.6it/s 1.6s<13.0s
+[K        2/5      3.74G      5.374      4.573      2.121   0.007332      3.891        847        512: 11% ━─────────── 11/96 5.7it/s 1.9s<15.0s
+[K        2/5      3.74G      5.343      4.585      2.126   0.007367      3.891       1375        512: 12% ━─────────── 12/96 6.4it/s 2.1s<13.0s
+[K        2/5      3.74G      5.327      4.573      2.115   0.007321      3.829       2135        512: 13% ━╸────────── 13/96 7.0it/s 2.2s<11.9s
+[K        2/5      3.74G      5.321       4.58      2.114    0.00734      3.825       1829        512: 14% ━╸────────── 14/96 7.0it/s 2.3s<11.8s
+[K        2/5      3.74G      5.303      4.569      2.121   0.007288      3.791        992        512: 15% ━╸────────── 15/96 6.0it/s 2.6s<13.5s
+[K        2/5      3.74G      5.283      4.582      2.126   0.007367      3.856       5196        512: 16% ━━────────── 16/96 5.4it/s 2.8s<14.9s
+[K        2/5      3.74G      5.231      4.583       2.14   0.007371      3.841        934        512: 17% ━━────────── 17/96 4.9it/s 3.1s<16.0s
+[K        2/5      3.74G      5.256      4.562      2.125   0.007383      3.823       3273        512: 18% ━━────────── 18/96 5.3it/s 3.3s<14.7s
+[K        2/5      3.74G      5.253       4.56      2.135   0.007416      3.826       1415        512: 19% ━━────────── 19/96 5.6it/s 3.4s<13.8s
+[K        2/5      3.74G      5.251      4.536      2.164   0.007405      3.821        708        512: 20% ━━────────── 20/96 6.6it/s 3.5s<11.5s
+[K        2/5      4.91G      5.256      4.511      2.155   0.007429      3.822       5274        512: 21% ━━╸───────── 21/96 6.3it/s 3.7s<11.9s
+[K        2/5      4.91G      5.228      4.522      2.159   0.007396      3.779       2108        512: 22% ━━╸───────── 22/96 6.1it/s 3.9s<12.1s
+[K        2/5      4.91G      5.215      4.517      2.162   0.007378      3.771       1946        512: 23% ━━╸───────── 23/96 5.8it/s 4.1s<12.5s
+[K        2/5      4.91G      5.229      4.523      2.182   0.007392      3.773       2937        512: 25% ━━━───────── 24/96 5.5it/s 4.3s<13.2s
+[K        2/5      4.91G      5.215      4.534      2.178   0.007357       3.75       1599        512: 26% ━━━───────── 25/96 5.6it/s 4.5s<12.6s
+[K        2/5      4.91G      5.206      4.544      2.173   0.007353      3.741       3633        512: 27% ━━━───────── 26/96 5.6it/s 4.6s<12.4s
+[K        2/5      4.91G      5.206      4.529      2.219   0.007306      3.747        627        512: 28% ━━━───────── 27/96 6.2it/s 4.8s<11.2s
+[K        2/5      4.91G      5.165      4.527      2.239   0.007315      3.721       1628        512: 30% ━━━╸──────── 29/96 4.8it/s 5.9s<13.8s
+[K        2/5      4.91G      5.165      4.539      2.236   0.007321      3.714       2346        512: 31% ━━━╸──────── 30/96 5.4it/s 6.1s<12.2s
+[K        2/5      4.91G      5.156      4.547      2.226   0.007307      3.708       2734        512: 32% ━━━╸──────── 31/96 5.1it/s 6.3s<12.9s
+[K        2/5      4.91G      5.175      4.506      2.239   0.007323      3.702       2074        512: 33% ━━━━──────── 32/96 5.1it/s 6.5s<12.5s
+[K        2/5      4.91G      5.178       4.53      2.235   0.007354      3.704       2656        512: 34% ━━━━──────── 33/96 3.9it/s 7.5s<16.2s
+[K        2/5      4.91G      5.202       4.52      2.237   0.007408      3.696       4755        512: 36% ━━━━──────── 35/96 4.7it/s 7.8s<13.1s
+[K        2/5      4.91G      5.151       4.52      2.252   0.007357      3.695        236        512: 37% ━━━━──────── 36/96 4.7it/s 8.0s<12.8s
+[K        2/5      4.91G      5.164      4.536       2.25   0.007399      3.697       3752        512: 38% ━━━━╸─────── 37/96 3.6it/s 9.1s<16.6s
+[K        2/5      4.91G      5.162       4.51      2.293   0.007436      3.693        835        512: 39% ━━━━╸─────── 38/96 5.3it/s 9.2s<10.8s
+[K        2/5      4.91G      5.181      4.502      2.292   0.007461      3.691       1717        512: 40% ━━━━╸─────── 39/96 4.8it/s 9.5s<11.8s
+[K        2/5      4.91G      5.155      4.475      2.294   0.007427      3.676       1652        512: 41% ━━━━━─────── 40/96 4.6it/s 9.7s<12.3s
+[K        2/5      4.91G      5.169      4.455       2.29   0.007452      3.665       3098        512: 42% ━━━━━─────── 41/96 3.5it/s 10.7s<15.7s
+[K        2/5      4.91G      5.178      4.451       2.28   0.007461      3.662       3497        512: 43% ━━━━━─────── 42/96 4.5it/s 10.9s<12.1s
+[K        2/5      4.91G      5.175      4.454      2.272   0.007461      3.654       3105        512: 44% ━━━━━─────── 43/96 4.4it/s 11.1s<12.1s
+[K        2/5      5.69G      5.177      4.451      2.274   0.007503      3.682       7493        512: 45% ━━━━━─────── 44/96 4.3it/s 11.3s<12.1s
+[K        2/5      5.69G      5.177      4.437      2.271   0.007507      3.671       3564        512: 46% ━━━━━╸────── 45/96 3.6it/s 11.8s<14.0s
+[K        2/5      5.69G      5.175       4.44       2.27    0.00748      3.661       1564        512: 48% ━━━━━╸────── 47/96 6.4it/s 12.0s<7.7s
+[K        2/5      5.69G      5.173      4.446      2.265   0.007472      3.657       3217        512: 50% ━━━━━━────── 48/96 6.4it/s 12.1s<7.5s
+[K        2/5      5.69G      5.165      4.439      2.267   0.007454      3.653       1777        512: 51% ━━━━━━────── 49/96 4.8it/s 13.0s<9.8s
+[K        2/5      5.69G      5.172      4.438      2.262   0.007449      3.645       3668        512: 52% ━━━━━━────── 50/96 4.8it/s 13.2s<9.5s
+[K        2/5      5.69G      5.164      4.447       2.26   0.007428      3.639       1566        512: 53% ━━━━━━────── 51/96 4.9it/s 13.4s<9.2s
+[K        2/5      5.69G      5.164      4.454      2.259   0.007437      3.649       4250        512: 54% ━━━━━━────── 52/96 5.0it/s 13.6s<8.9s
+[K        2/5      5.69G      5.159      4.461      2.279   0.007424      3.651        479        512: 55% ━━━━━━╸───── 53/96 5.2it/s 13.8s<8.3s
+[K        2/5      5.69G      5.164      4.461      2.279   0.007409      3.642        947        512: 56% ━━━━━━╸───── 54/96 5.1it/s 14.0s<8.2s
+[K        2/5      5.69G      5.173      4.457      2.275   0.007421      3.641       5547        512: 57% ━━━━━━╸───── 55/96 4.0it/s 14.7s<10.3s
+[K        2/5      5.69G      5.177      4.456      2.272   0.007401      3.643       1742        512: 58% ━━━━━━━───── 56/96 5.7it/s 14.8s<7.1s
+[K        2/5      5.69G      5.167      4.461      2.268   0.007388      3.638       2499        512: 59% ━━━━━━━───── 57/96 6.1it/s 15.0s<6.4s
+[K        2/5      5.69G      5.163      4.465      2.263   0.007367       3.63       1836        512: 60% ━━━━━━━───── 58/96 5.6it/s 15.2s<6.8s
+[K        2/5      5.69G      5.169      4.471      2.262   0.007383      3.636       3291        512: 61% ━━━━━━━───── 59/96 5.3it/s 15.4s<7.0s
+[K        2/5      5.69G      5.158      4.473       2.26   0.007369      3.626       1143        512: 62% ━━━━━━━───── 60/96 5.0it/s 15.7s<7.3s
+[K        2/5      5.69G      5.145      4.467      2.256   0.007356       3.62       2472        512: 63% ━━━━━━━╸──── 61/96 4.9it/s 15.9s<7.2s
+[K        2/5      5.69G      5.147      4.475      2.257   0.007374      3.625       2970        512: 64% ━━━━━━━╸──── 62/96 6.1it/s 16.0s<5.6s
+[K        2/5      5.69G      5.143      4.474      2.255   0.007368      3.628       3935        512: 65% ━━━━━━━╸──── 63/96 7.2it/s 16.1s<4.6s
+[K        2/5      5.69G      5.148      4.473      2.253   0.007369      3.625       3733        512: 66% ━━━━━━━━──── 64/96 7.2it/s 16.2s<4.4s
+[K        2/5      5.69G       5.15      4.475      2.247   0.007348      3.616       2290        512: 67% ━━━━━━━━──── 65/96 6.1it/s 16.5s<5.1s
+[K        2/5      5.69G      5.155      4.479      2.245   0.007334      3.612       1119        512: 68% ━━━━━━━━──── 66/96 6.3it/s 16.7s<4.8s
+[K        2/5      5.69G      5.165      4.481      2.241   0.007332      3.609       2632        512: 69% ━━━━━━━━──── 67/96 6.1it/s 16.8s<4.7s
+[K        2/5      5.69G      5.157      4.485       2.24   0.007324      3.607       4256        512: 71% ━━━━━━━━╸─── 69/96 4.8it/s 18.0s<5.6s
+[K        2/5      5.69G      5.156      4.486      2.239   0.007329      3.604       1449        512: 72% ━━━━━━━━╸─── 70/96 6.2it/s 18.1s<4.2s
+[K        2/5      5.69G      5.157      4.486      2.238   0.007322      3.605       2242        512: 73% ━━━━━━━━╸─── 71/96 7.1it/s 18.2s<3.5s
+[K        2/5      5.69G      5.155      4.484      2.234   0.007285      3.599       3268        512: 76% ━━━━━━━━━─── 73/96 5.8it/s 18.9s<4.0s
+[K        2/5      5.69G      5.167      4.485      2.232    0.00729        3.6       4820        512: 77% ━━━━━━━━━─── 74/96 5.6it/s 19.1s<3.9s
+[K        2/5      5.69G      5.175      4.484      2.229   0.007289      3.601       6955        512: 78% ━━━━━━━━━─── 75/96 5.7it/s 19.3s<3.7s
+[K        2/5      5.69G      5.173      4.487      2.225   0.007277      3.595       3507        512: 79% ━━━━━━━━━─── 76/96 5.6it/s 19.5s<3.6s
+[K        2/5      5.69G      5.175      4.485      2.216   0.007244      3.578       3713        512: 81% ━━━━━━━━━╸── 78/96 6.4it/s 19.7s<2.8s
+[K        2/5      7.37G      5.196      4.485      2.227   0.007227      3.586       8625        512: 83% ━━━━━━━━━━── 80/96 5.2it/s 20.5s<3.1s
+[K        2/5      7.37G      5.198      4.487      2.227    0.00722      3.589       2785        512: 84% ━━━━━━━━━━── 81/96 4.7it/s 20.8s<3.2s
+[K        2/5      7.37G      5.193      4.485      2.226   0.007215      3.588       2685        512: 85% ━━━━━━━━━━── 82/96 5.7it/s 20.9s<2.5s
+[K        2/5      7.37G      5.195      4.489      2.225   0.007209      3.586       1158        512: 86% ━━━━━━━━━━── 83/96 5.8it/s 21.1s<2.3s
+[K        2/5      7.37G      5.205      4.479      2.222   0.007196      3.587       5920        512: 87% ━━━━━━━━━━── 84/96 4.2it/s 22.9s<2.8s
+[K        2/5      7.37G      5.201      4.482      2.221   0.007175       3.59        875        512: 88% ━━━━━━━━━━╸─ 85/96 4.8it/s 23.0s<2.3s
+[K        2/5      7.37G        5.2      4.485       2.22   0.007169      3.589       2887        512: 89% ━━━━━━━━━━╸─ 86/96 4.6it/s 23.3s<2.2s
+[K        2/5      7.37G        5.2      4.483      2.218   0.007157       3.58       2899        512: 90% ━━━━━━━━━━╸─ 87/96 5.0it/s 23.5s<1.8s
+[K        2/5      7.37G      5.203      4.485      2.219   0.007144      3.572        910        512: 91% ━━━━━━━━━━━─ 88/96 4.8it/s 23.7s<1.7s
+[K        2/5      7.37G      5.194      4.482      2.218   0.007133      3.565       1860        512: 92% ━━━━━━━━━━━─ 89/96 6.1it/s 23.8s<1.2s
+[K        2/5      7.37G      5.203      4.481      2.218   0.007143       3.57       5228        512: 93% ━━━━━━━━━━━─ 90/96 6.2it/s 23.9s<1.0s
+[K        2/5      7.37G      5.203       4.48      2.216   0.007125      3.564       1649        512: 94% ━━━━━━━━━━━─ 91/96 6.6it/s 24.1s<0.8s
+[K        2/5      7.37G      5.198      4.479      2.213   0.007102      3.553       2041        512: 96% ━━━━━━━━━━━╸ 93/96 6.7it/s 24.4s<0.4s
+[K        2/5      7.37G      5.205      4.479      2.212   0.007108      3.557       5576        512: 97% ━━━━━━━━━━━╸ 94/96 5.4it/s 24.8s<0.4s
+[K        2/5      7.37G      5.204      4.474      2.211   0.007101      3.558       4870        512: 98% ━━━━━━━━━━━╸ 95/96 5.0it/s 25.1s<0.2s
+[K        2/5      7.37G      5.204      4.474      2.211   0.007101      3.558       4870        512: 100% ━━━━━━━━━━━━ 96/96 3.8it/s 25.1s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 1.1it/s 0.3s<10.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 1.1s/it 2.3s<10.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 1.3s/it 4.2s<11.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 1.2s/it 5.2s<9.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 1.3it/s 5.7s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 1.3it/s 6.4s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 1.3it/s 7.2s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 2.4it/s 7.6s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 2.9it/s 7.8s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 2.6it/s 8.4s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.4it/s 8.4s
+                   all         96     158523     0.0505     0.0334     0.0131    0.00877     0.0659     0.0811     0.0186    0.00848
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+
+[K        3/5      3.13G      5.221      4.753      2.299   0.007671       4.15       3489        512: 0% ──────────── 0/96  0.2s
+[K        3/5      3.13G      5.087      4.445      2.181   0.006607      3.377       1725        512: 2% ──────────── 2/96 2.3it/s 0.5s<41.2s
+[K        3/5      3.13G      4.942      4.363      2.134   0.006332      3.343       1004        512: 3% ──────────── 3/96 4.2it/s 0.6s<22.1s
+[K        3/5      3.13G      4.983      4.298      2.084   0.006149      3.297       2620        512: 4% ──────────── 4/96 5.2it/s 0.7s<17.8s
+[K        3/5      3.13G      5.027      4.207      2.073   0.006176      3.201       3356        512: 5% ╸─────────── 5/96 6.0it/s 0.8s<15.2s
+[K        3/5      3.13G      5.067      4.206       2.09   0.006313      3.289       4938        512: 6% ╸─────────── 6/96 5.9it/s 1.0s<15.2s
+[K        3/5      3.13G      5.092      4.273      2.123   0.006598        3.5       5492        512: 7% ╸─────────── 7/96 7.0it/s 1.1s<12.7s
+[K        3/5      3.13G      5.113      4.241      2.124   0.006468      3.471       2002        512: 8% ━─────────── 8/96 7.7it/s 1.2s<11.4s
+[K        3/5      3.13G      5.084      4.296      2.108   0.006362      3.435       1727        512: 9% ━─────────── 9/96 6.8it/s 1.4s<12.8s
+[K        3/5      4.17G      5.093      4.283      2.087    0.00632      3.404       5754        512: 10% ━─────────── 10/96 5.8it/s 1.7s<14.9s
+[K        3/5      4.17G       5.07       4.26      2.097    0.00641      3.414       2348        512: 11% ━─────────── 11/96 4.7it/s 2.2s<18.2s
+[K        3/5      4.17G      5.076       4.28      2.105   0.006514      3.439       3298        512: 12% ━─────────── 12/96 4.3it/s 2.5s<19.4s
+[K        3/5      4.17G      5.012      4.293      2.095   0.006514      3.385       1148        512: 13% ━╸────────── 13/96 4.0it/s 2.8s<20.6s
+[K        3/5      4.17G      4.959      4.319      2.095   0.006511      3.369        976        512: 14% ━╸────────── 14/96 4.8it/s 3.0s<17.3s
+[K        3/5      4.17G      4.993      4.323      2.096   0.006552      3.379       4053        512: 15% ━╸────────── 15/96 4.8it/s 3.2s<16.9s
+[K        3/5      4.17G      4.998      4.334      2.091   0.006552      3.354       3519        512: 16% ━━────────── 16/96 4.2it/s 3.5s<19.1s
+[K        3/5      4.17G      5.003      4.337       2.09   0.006536      3.348       4349        512: 17% ━━────────── 17/96 4.4it/s 3.7s<17.9s
+[K        3/5      4.17G      5.012      4.345      2.083   0.006493      3.324       1987        512: 18% ━━────────── 18/96 4.1it/s 4.0s<19.1s
+[K        3/5      4.17G      5.034      4.343      2.072   0.006452      3.297       3927        512: 19% ━━────────── 19/96 3.8it/s 4.4s<20.4s
+[K        3/5      6.86G      5.081      4.325      2.066   0.006479      3.307       8471        512: 20% ━━────────── 20/96 2.9it/s 5.4s<26.0s
+[K        3/5      6.86G      5.069       4.29      2.135   0.006417       3.34        431        512: 21% ━━╸───────── 21/96 3.4it/s 5.6s<22.1s
+[K        3/5      6.86G      5.076      4.282       2.14   0.006394      3.353        804        512: 22% ━━╸───────── 22/96 4.1it/s 5.8s<18.2s
+[K        3/5      6.86G      5.084      4.299      2.136   0.006424      3.352       3083        512: 23% ━━╸───────── 23/96 3.8it/s 6.1s<19.0s
+[K        3/5      6.86G      5.093      4.291      2.131   0.006392       3.36       1079        512: 26% ━━━───────── 25/96 6.3it/s 6.3s<11.3s
+[K        3/5      6.86G      5.076      4.286      2.121   0.006368      3.363       2111        512: 27% ━━━───────── 26/96 6.1it/s 6.4s<11.4s
+[K        3/5      6.86G      5.112      4.279       2.11   0.006391      3.363       6327        512: 28% ━━━───────── 27/96 5.7it/s 6.6s<12.0s
+[K        3/5      6.86G      5.102      4.275      2.094   0.006363      3.363       4869        512: 30% ━━━╸──────── 29/96 7.3it/s 6.8s<9.2s
+[K        3/5      6.86G      5.101      4.261      2.087   0.006353      3.349       2870        512: 31% ━━━╸──────── 30/96 6.2it/s 7.1s<10.7s
+[K        3/5      6.86G      5.118      4.237      2.085   0.006343      3.345       2042        512: 32% ━━━╸──────── 31/96 6.0it/s 7.3s<10.8s
+[K        3/5      6.86G      5.118      4.248      2.085   0.006345      3.343       2057        512: 33% ━━━━──────── 32/96 5.1it/s 7.6s<12.6s
+[K        3/5      6.86G      5.117      4.262      2.081   0.006335      3.332       1874        512: 34% ━━━━──────── 33/96 6.1it/s 7.8s<10.3s
+[K        3/5      6.86G      5.111      4.272      2.079   0.006347       3.35       4876        512: 35% ━━━━──────── 34/96 6.3it/s 7.9s<9.8s
+[K        3/5      6.86G      5.117       4.29      2.078   0.006363      3.374       2514        512: 36% ━━━━──────── 35/96 5.8it/s 8.1s<10.5s
+[K        3/5      6.86G      5.142      4.282      2.077   0.006384      3.371       3343        512: 37% ━━━━──────── 36/96 4.9it/s 8.5s<12.3s
+[K        3/5      6.86G      5.158      4.274      2.071     0.0064      3.375       9500        512: 38% ━━━━╸─────── 37/96 3.6it/s 10.1s<16.3s
+[K        3/5      6.86G      5.147      4.277      2.062   0.006378      3.371       3643        512: 39% ━━━━╸─────── 38/96 4.8it/s 10.2s<12.1s
+[K        3/5      6.86G      5.149      4.274      2.059   0.006375      3.367       2180        512: 40% ━━━━╸─────── 39/96 6.3it/s 10.3s<9.1s
+[K        3/5      6.86G      5.131      4.279      2.057   0.006346      3.349       1470        512: 41% ━━━━━─────── 40/96 6.0it/s 10.5s<9.3s
+[K        3/5      6.86G      5.132      4.287      2.052   0.006341      3.348       3888        512: 42% ━━━━━─────── 41/96 4.5it/s 11.4s<12.1s
+[K        3/5      6.86G      5.124      4.297      2.071   0.006323      3.359        310        512: 43% ━━━━━─────── 42/96 4.3it/s 11.7s<12.5s
+[K        3/5      6.86G      5.135      4.286       2.07   0.006355      3.378       6968        512: 44% ━━━━━─────── 43/96 3.8it/s 12.1s<13.9s
+[K        3/5      6.86G       5.13      4.301      2.068   0.006362      3.396       2729        512: 45% ━━━━━─────── 44/96 3.8it/s 12.3s<13.6s
+[K        3/5      6.86G      5.119      4.298      2.087   0.006391      3.399        345        512: 46% ━━━━━╸────── 45/96 3.5it/s 12.7s<14.6s
+[K        3/5      6.86G      5.104      4.291      2.125   0.006366      3.404        203        512: 47% ━━━━━╸────── 46/96 3.7it/s 12.9s<13.5s
+[K        3/5      6.86G      5.099      4.295      2.123   0.006372      3.415       4178        512: 48% ━━━━━╸────── 47/96 5.0it/s 13.1s<9.9s
+[K        3/5      6.86G      5.105      4.302      2.118    0.00638      3.418       3737        512: 50% ━━━━━━────── 48/96 5.3it/s 13.2s<9.0s
+[K        3/5      6.86G      5.109      4.293      2.117   0.006362      3.418       3104        512: 51% ━━━━━━────── 49/96 5.2it/s 13.4s<9.0s
+[K        3/5      6.86G      5.112      4.284      2.118    0.00636      3.416       1552        512: 52% ━━━━━━────── 50/96 6.5it/s 13.5s<7.1s
+[K        3/5      6.86G      5.104      4.282      2.126    0.00634      3.415       2121        512: 54% ━━━━━━────── 52/96 8.5it/s 13.7s<5.2s
+[K        3/5      6.86G      5.102      4.282      2.117   0.006321      3.411       3190        512: 55% ━━━━━━╸───── 53/96 6.8it/s 14.0s<6.3s
+[K        3/5      6.86G      5.094      4.287      2.112   0.006321      3.425       4197        512: 57% ━━━━━━╸───── 55/96 5.4it/s 15.0s<7.6s
+[K        3/5      6.86G      5.097      4.286       2.11   0.006311      3.416       1147        512: 58% ━━━━━━━───── 56/96 5.5it/s 15.1s<7.2s
+[K        3/5      6.86G        5.1      4.275      2.109   0.006302       3.41       1475        512: 59% ━━━━━━━───── 57/96 5.2it/s 15.4s<7.5s
+[K        3/5      6.86G      5.087      4.281      2.105   0.006286      3.411       3528        512: 60% ━━━━━━━───── 58/96 4.9it/s 15.6s<7.7s
+[K        3/5      6.86G      5.078      4.273      2.101   0.006269      3.406       2154        512: 61% ━━━━━━━───── 59/96 4.1it/s 16.1s<9.1s
+[K        3/5      6.86G      5.061      4.264      2.099   0.006248      3.401       1394        512: 62% ━━━━━━━───── 60/96 4.0it/s 16.3s<9.0s
+[K        3/5      6.86G      5.058      4.255      2.099   0.006233      3.395       2003        512: 63% ━━━━━━━╸──── 61/96 5.0it/s 16.5s<7.0s
+[K        3/5      6.86G      5.063      4.256      2.098    0.00622       3.39       1346        512: 64% ━━━━━━━╸──── 62/96 5.8it/s 16.6s<5.8s
+[K        3/5      6.86G       5.04      4.247      2.097   0.006208      3.388       1204        512: 65% ━━━━━━━╸──── 63/96 4.5it/s 17.3s<7.4s
+[K        3/5      6.86G      5.013      4.236      2.128   0.006195      3.386        201        512: 66% ━━━━━━━━──── 64/96 5.7it/s 17.5s<5.6s
+[K        3/5      6.86G      5.012      4.228      2.126   0.006186      3.378       2172        512: 67% ━━━━━━━━──── 65/96 5.1it/s 17.7s<6.1s
+[K        3/5      6.86G      5.015      4.223      2.123   0.006183      3.372       3022        512: 68% ━━━━━━━━──── 66/96 5.2it/s 17.9s<5.8s
+[K        3/5      6.86G       5.02      4.217       2.12   0.006181      3.363       2603        512: 69% ━━━━━━━━──── 67/96 5.6it/s 18.1s<5.2s
+[K        3/5      6.86G      5.014      4.218      2.113   0.006163      3.357       1903        512: 70% ━━━━━━━━──── 68/96 5.5it/s 18.3s<5.0s
+[K        3/5      6.86G      5.003      4.228      2.108   0.006149       3.35       2166        512: 72% ━━━━━━━━╸─── 70/96 7.3it/s 18.4s<3.5s
+[K        3/5      6.86G      5.003      4.241      2.106   0.006138      3.344       2244        512: 75% ━━━━━━━━━─── 72/96 8.9it/s 18.6s<2.7s
+[K        3/5      6.86G      5.007      4.239        2.1   0.006127      3.342       4844        512: 77% ━━━━━━━━━─── 74/96 7.4it/s 19.1s<3.0s
+[K        3/5      6.86G      4.995      4.242      2.105   0.006107      3.336        521        512: 78% ━━━━━━━━━─── 75/96 7.1it/s 19.3s<2.9s
+[K        3/5      6.86G      4.985       4.24      2.107   0.006086      3.337        596        512: 79% ━━━━━━━━━─── 76/96 6.9it/s 19.4s<2.9s
+[K        3/5      6.86G      4.976      4.241      2.104    0.00606      3.328       1162        512: 81% ━━━━━━━━━╸── 78/96 7.2it/s 19.7s<2.5s
+[K        3/5      6.86G      4.968       4.24      2.107   0.006038      3.327       1698        512: 83% ━━━━━━━━━━── 80/96 8.1it/s 19.9s<2.0s
+[K        3/5      6.86G      4.967      4.244      2.106   0.006029      3.327       1842        512: 84% ━━━━━━━━━━── 81/96 7.9it/s 20.0s<1.9s
+[K        3/5      6.86G      4.958      4.247      2.104   0.006032      3.329       1695        512: 85% ━━━━━━━━━━── 82/96 6.7it/s 20.3s<2.1s
+[K        3/5      6.86G      4.957      4.253        2.1   0.006047      3.343       7693        512: 87% ━━━━━━━━━━── 84/96 6.0it/s 20.7s<2.0s
+[K        3/5      6.86G      4.957      4.248        2.1   0.006033      3.342       1543        512: 88% ━━━━━━━━━━╸─ 85/96 5.8it/s 20.9s<1.9s
+[K        3/5      6.86G      4.964      4.248      2.098   0.006045      3.343       5749        512: 89% ━━━━━━━━━━╸─ 86/96 4.3it/s 22.2s<2.3s
+[K        3/5      6.86G      4.969      4.248      2.095   0.006045      3.346       6796        512: 90% ━━━━━━━━━━╸─ 87/96 4.2it/s 22.5s<2.1s
+[K        3/5      6.86G       4.97      4.248       2.09   0.006029       3.34       1997        512: 92% ━━━━━━━━━━━─ 89/96 5.4it/s 22.7s<1.3s
+[K        3/5      6.86G       4.98      4.251      2.088   0.006042      3.345       4957        512: 93% ━━━━━━━━━━━─ 90/96 4.0it/s 23.9s<1.5s
+[K        3/5      6.86G      4.972       4.25      2.087   0.006037      3.346       1234        512: 94% ━━━━━━━━━━━─ 91/96 4.7it/s 24.0s<1.1s
+[K        3/5      6.86G      4.974      4.248      2.086   0.006032      3.341       1558        512: 95% ━━━━━━━━━━━─ 92/96 5.2it/s 24.2s<0.8s
+[K        3/5      6.86G      4.976      4.246      2.084   0.006032      3.339       4203        512: 96% ━━━━━━━━━━━╸ 93/96 6.1it/s 24.3s<0.5s
+[K        3/5      6.86G      4.973      4.246      2.081   0.006026      3.332       2675        512: 97% ━━━━━━━━━━━╸ 94/96 4.7it/s 25.0s<0.4s
+[K        3/5      6.86G      4.979      4.248      2.079   0.006036      3.333       3066        512: 98% ━━━━━━━━━━━╸ 95/96 4.9it/s 25.2s<0.2s
+[K        3/5      6.86G      4.979      4.248      2.079   0.006036      3.333       3066        512: 100% ━━━━━━━━━━━━ 96/96 3.8it/s 25.2s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 1.1it/s 0.3s<9.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 1.1s/it 2.1s<10.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 1.2s/it 3.8s<10.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 1.2s/it 4.9s<9.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 1.1it/s 5.5s<6.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 1.2it/s 6.3s<5.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 1.1it/s 7.2s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 8/12 3.7it/s 7.3s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 3.5it/s 7.6s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 3.6it/s 7.9s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 3.0it/s 8.5s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.4it/s 8.6s
+                   all         96     158523     0.0548     0.0428     0.0153    0.00839     0.0996      0.137     0.0366     0.0126
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+
+[K        4/5      2.63G       4.95      4.447      1.887   0.006017      3.271       1823        512: 1% ──────────── 1/96 1.3it/s 0.2s<1:16
+[K        4/5      2.63G      4.761      4.399      1.883   0.005766      3.195       2199        512: 2% ──────────── 2/96 3.4it/s 0.4s<27.9s
+[K        4/5      2.63G      4.772      4.392      1.898   0.005941      3.287       2431        512: 3% ──────────── 3/96 5.2it/s 0.5s<18.0s
+[K        4/5      2.63G      4.701      4.413      1.943   0.005837       3.37        703        512: 5% ╸─────────── 5/96 6.7it/s 0.7s<13.6s
+[K        4/5      2.63G      4.729      4.427        2.2    0.00599      3.509        310        512: 6% ╸─────────── 6/96 7.4it/s 0.8s<12.2s
+[K        4/5      2.63G      4.786      4.334      2.232   0.005936      3.535        633        512: 7% ╸─────────── 7/96 7.1it/s 0.9s<12.5s
+[K        4/5      2.63G      4.699      4.329        2.2   0.005865      3.504        701        512: 8% ━─────────── 8/96 6.6it/s 1.1s<13.4s
+[K        4/5      3.05G      4.757      4.286      2.135   0.005778      3.437       1772        512: 10% ━─────────── 10/96 8.2it/s 1.3s<10.5s
+[K        4/5      3.05G      4.756      4.305      2.115   0.005762       3.41       1993        512: 11% ━─────────── 11/96 7.4it/s 1.5s<11.4s
+[K        4/5      3.05G      4.781      4.316      2.099   0.005773      3.385       2109        512: 12% ━─────────── 12/96 7.2it/s 1.6s<11.7s
+[K        4/5      3.05G      4.821      4.298      2.086   0.005778      3.386       2056        512: 13% ━╸────────── 13/96 7.7it/s 1.7s<10.8s
+[K        4/5      4.05G      4.839       4.29      2.062   0.005768      3.329       4162        512: 14% ━╸────────── 14/96 7.7it/s 1.8s<10.6s
+[K        4/5      4.05G      4.854      4.296      2.052    0.00579      3.294       1569        512: 15% ━╸────────── 15/96 7.0it/s 2.0s<11.5s
+[K        4/5      5.31G       4.87      4.286      2.041   0.005802      3.271       6080        512: 16% ━━────────── 16/96 5.8it/s 2.4s<13.8s
+[K        4/5      5.31G      4.885      4.295      2.037    0.00585      3.275       3234        512: 17% ━━────────── 17/96 5.8it/s 2.5s<13.5s
+[K        4/5      5.96G      4.914       4.28      2.019    0.00583       3.28       4437        512: 18% ━━────────── 18/96 5.6it/s 2.7s<13.8s
+[K        4/5      5.96G      4.909      4.296      2.004   0.005807      3.253       2616        512: 19% ━━────────── 19/96 5.4it/s 2.9s<14.4s
+[K        4/5      5.96G      4.936       4.31      2.004   0.005867      3.271       3898        512: 20% ━━────────── 20/96 4.1it/s 3.8s<18.5s
+[K        4/5      5.96G      4.892      4.278      1.994    0.00589      3.208       1596        512: 22% ━━╸───────── 22/96 4.6it/s 4.1s<16.2s
+[K        4/5      6.79G      4.932      4.255       1.99   0.005923      3.217       7934        512: 25% ━━━───────── 24/96 3.4it/s 6.5s<20.9s
+[K        4/5      6.79G      4.936      4.243      1.983   0.005908      3.196       2724        512: 26% ━━━───────── 25/96 4.5it/s 6.7s<15.9s
+[K        4/5      6.79G      4.955      4.232      1.976   0.005908      3.192       3333        512: 27% ━━━───────── 26/96 4.3it/s 6.9s<16.3s
+[K        4/5      6.79G      4.968      4.234      1.978   0.005957      3.214       4644        512: 28% ━━━───────── 27/96 3.6it/s 7.4s<18.9s
+[K        4/5      6.79G      4.956      4.243      1.987   0.005945      3.223        446        512: 29% ━━━───────── 28/96 4.0it/s 7.6s<17.0s
+[K        4/5      6.79G      4.961      4.225       1.98   0.005937       3.21       3919        512: 30% ━━━╸──────── 29/96 4.9it/s 7.8s<13.8s
+[K        4/5      6.79G      4.963      4.223      1.975   0.005944      3.251       5212        512: 31% ━━━╸──────── 30/96 5.5it/s 7.9s<12.1s
+[K        4/5      6.79G      4.971       4.24      1.989   0.005931      3.271        775        512: 32% ━━━╸──────── 31/96 6.0it/s 8.0s<10.8s
+[K        4/5      6.79G      4.974      4.244       1.99   0.005923      3.262       1675        512: 33% ━━━━──────── 32/96 6.0it/s 8.2s<10.6s
+[K        4/5      6.79G      4.972      4.236      1.988   0.005925      3.242       2259        512: 34% ━━━━──────── 33/96 6.0it/s 8.4s<10.5s
+[K        4/5      6.79G       4.99      4.245      1.989   0.005941       3.24       3178        512: 35% ━━━━──────── 34/96 5.0it/s 8.8s<12.5s
+[K        4/5      6.79G      4.976      4.251      1.985   0.005931      3.248       2361        512: 36% ━━━━──────── 35/96 4.7it/s 9.0s<13.0s
+[K        4/5      6.79G      4.975      4.253      1.982   0.005944       3.25       4331        512: 37% ━━━━──────── 36/96 4.5it/s 9.3s<13.2s
+[K        4/5      6.79G      4.975      4.258      1.981   0.005941       3.24       2128        512: 38% ━━━━╸─────── 37/96 4.8it/s 9.4s<12.3s
+[K        4/5      6.79G      4.974      4.258      1.977   0.005938      3.245       1458        512: 39% ━━━━╸─────── 38/96 4.7it/s 9.7s<12.2s
+[K        4/5      6.79G      4.973      4.272      1.978   0.005947      3.239       2003        512: 40% ━━━━╸─────── 39/96 5.5it/s 9.8s<10.3s
+[K        4/5      6.79G       4.97      4.271      1.984   0.005946      3.235        744        512: 41% ━━━━━─────── 40/96 5.9it/s 9.9s<9.5s
+[K        4/5      6.79G      4.987      4.257       1.98   0.005931      3.232       2628        512: 42% ━━━━━─────── 41/96 5.5it/s 10.2s<10.0s
+[K        4/5      6.79G      4.992      4.257      1.975   0.005917      3.223       3245        512: 43% ━━━━━─────── 42/96 5.1it/s 10.4s<10.5s
+[K        4/5      6.79G      4.997      4.258      1.975   0.005901      3.217       1213        512: 44% ━━━━━─────── 43/96 5.5it/s 10.6s<9.6s
+[K        4/5      6.79G      4.986      4.266      1.975   0.005891      3.208       1554        512: 45% ━━━━━─────── 44/96 5.3it/s 10.8s<9.8s
+[K        4/5      6.79G      4.983       4.27       1.97   0.005889      3.193       2921        512: 46% ━━━━━╸────── 45/96 5.7it/s 10.9s<8.9s
+[K        4/5      6.79G      4.981      4.271      1.967   0.005877      3.192       2602        512: 47% ━━━━━╸────── 46/96 5.3it/s 11.1s<9.5s
+[K        4/5      6.79G      4.983      4.267      1.966    0.00588      3.188       3444        512: 48% ━━━━━╸────── 47/96 6.4it/s 11.2s<7.6s
+[K        4/5      6.79G      4.981      4.271      1.968   0.005902      3.201       3640        512: 50% ━━━━━━────── 48/96 6.2it/s 11.4s<7.7s
+[K        4/5      6.79G      4.986      4.254       1.97   0.005908       3.19       3738        512: 52% ━━━━━━────── 50/96 4.9it/s 12.4s<9.3s
+[K        4/5      6.79G       4.98       4.26      1.969   0.005908       3.19       2544        512: 53% ━━━━━━────── 51/96 5.4it/s 12.6s<8.3s
+[K        4/5      6.79G      4.977      4.266      1.969   0.005905      3.187       1502        512: 54% ━━━━━━────── 52/96 6.2it/s 12.7s<7.1s
+[K        4/5      6.79G      4.973      4.276      1.969   0.005893      3.193       1637        512: 55% ━━━━━━╸───── 53/96 6.3it/s 12.9s<6.8s
+[K        4/5      6.79G      4.973      4.275       1.97   0.005917      3.201       4002        512: 56% ━━━━━━╸───── 54/96 4.8it/s 13.6s<8.7s
+[K        4/5      6.79G      4.964      4.276      1.968   0.005928      3.206       3322        512: 58% ━━━━━━━───── 56/96 6.0it/s 13.9s<6.7s
+[K        4/5      6.79G      4.965      4.281       1.97   0.005947      3.211       2117        512: 59% ━━━━━━━───── 57/96 6.5it/s 14.0s<6.0s
+[K        4/5      6.79G      4.968      4.279      1.969   0.005945       3.21       3751        512: 60% ━━━━━━━───── 58/96 5.0it/s 14.7s<7.6s
+[K        4/5      6.79G      4.973      4.282      1.975   0.005991      3.235       3969        512: 61% ━━━━━━━───── 59/96 3.9it/s 15.4s<9.4s
+[K        4/5      6.79G       4.98      4.288      1.981   0.006017      3.256       9320        512: 63% ━━━━━━━╸──── 61/96 3.7it/s 16.0s<9.4s
+[K        4/5      6.79G      4.987      4.285      1.983   0.006025      3.262       4857        512: 64% ━━━━━━━╸──── 62/96 3.4it/s 16.3s<9.9s
+[K        4/5      6.79G      4.984      4.278      1.979   0.006003      3.253       1985        512: 65% ━━━━━━━╸──── 63/96 4.6it/s 16.5s<7.2s
+[K        4/5      6.79G       4.97       4.27      1.979   0.006002      3.248       1764        512: 66% ━━━━━━━━──── 64/96 4.6it/s 16.7s<7.0s
+[K        4/5      6.79G      4.964      4.265      1.986   0.005997      3.242        915        512: 67% ━━━━━━━━──── 65/96 4.7it/s 16.9s<6.7s
+[K        4/5      6.79G       4.96      4.273      1.987   0.005991      3.239       1583        512: 68% ━━━━━━━━──── 66/96 3.8it/s 17.4s<7.8s
+[K        4/5      6.79G      4.959       4.27      1.988    0.00599      3.234       1866        512: 69% ━━━━━━━━──── 67/96 4.9it/s 17.5s<5.9s
+[K        4/5      6.79G      4.967       4.27      1.993   0.005991      3.226       1365        512: 71% ━━━━━━━━╸─── 69/96 6.7it/s 17.7s<4.0s
+[K        4/5      6.79G      4.976      4.257      1.993   0.005993      3.228       2060        512: 72% ━━━━━━━━╸─── 70/96 5.4it/s 18.2s<4.8s
+[K        4/5      6.79G       4.98      4.258       1.99   0.005991      3.224       3107        512: 73% ━━━━━━━━╸─── 71/96 5.8it/s 18.3s<4.3s
+[K        4/5      6.79G      4.985      4.256      1.986   0.005983      3.226       2920        512: 75% ━━━━━━━━━─── 72/96 5.9it/s 18.5s<4.1s
+[K        4/5      7.95G       4.99       4.25      1.983   0.005983      3.227       7903        512: 76% ━━━━━━━━━─── 73/96 4.3it/s 20.0s<5.3s
+[K        4/5      7.95G      4.987      4.251      1.985   0.005969      3.225       1089        512: 77% ━━━━━━━━━─── 74/96 4.7it/s 20.1s<4.6s
+[K        4/5      7.95G      4.987      4.256      1.987   0.005989      3.243       4295        512: 78% ━━━━━━━━━─── 75/96 4.7it/s 20.4s<4.5s
+[K        4/5      7.95G      4.982      4.253      1.986   0.005991      3.247       3540        512: 79% ━━━━━━━━━─── 76/96 5.4it/s 20.5s<3.7s
+[K        4/5      7.95G      4.977       4.25      1.986   0.005993      3.246       1929        512: 80% ━━━━━━━━━╸── 77/96 4.9it/s 20.8s<3.9s
+[K        4/5      7.95G      4.981      4.243      1.989   0.005984      3.242       2245        512: 81% ━━━━━━━━━╸── 78/96 6.1it/s 20.9s<2.9s
+[K        4/5      7.95G      4.984      4.232      1.987   0.005972      3.241       3092        512: 82% ━━━━━━━━━╸── 79/96 6.7it/s 21.0s<2.5s
+[K        4/5      7.95G       4.98      4.228      1.984   0.005964      3.236       2548        512: 83% ━━━━━━━━━━── 80/96 7.3it/s 21.1s<2.2s
+[K        4/5      7.95G      4.989      4.226      1.995   0.005965       3.24       1369        512: 84% ━━━━━━━━━━── 81/96 5.8it/s 21.5s<2.6s
+[K        4/5      7.95G       4.99      4.221      1.998   0.005957      3.239       1313        512: 85% ━━━━━━━━━━── 82/96 5.6it/s 21.7s<2.5s
+[K        4/5      7.95G      4.988      4.222      1.996   0.005963      3.238       2896        512: 86% ━━━━━━━━━━── 83/96 4.4it/s 22.3s<2.9s
+[K        4/5      7.95G      4.991      4.217      1.999   0.005949      3.238       1008        512: 87% ━━━━━━━━━━── 84/96 4.6it/s 22.5s<2.6s
+[K        4/5      7.95G       4.99      4.216      2.005   0.005942      3.242       3043        512: 89% ━━━━━━━━━━╸─ 86/96 5.5it/s 22.8s<1.8s
+[K        4/5      7.95G      4.987      4.215      2.003   0.005935      3.237       2123        512: 90% ━━━━━━━━━━╸─ 87/96 4.8it/s 23.1s<1.9s
+[K        4/5      7.95G      4.981      4.217      2.002   0.005933      3.233       1574        512: 91% ━━━━━━━━━━━─ 88/96 4.9it/s 23.3s<1.6s
+[K        4/5      7.95G      4.988      4.215      2.001   0.005943      3.237       7077        512: 92% ━━━━━━━━━━━─ 89/96 3.6it/s 25.2s<2.0s
+[K        4/5      7.95G      4.987      4.216      2.023   0.005941      3.239        258        512: 93% ━━━━━━━━━━━─ 90/96 5.1it/s 25.4s<1.2s
+[K        4/5      7.95G      4.981      4.211      2.023    0.00595      3.236       1942        512: 94% ━━━━━━━━━━━─ 91/96 5.1it/s 25.5s<1.0s
+[K        4/5      7.95G      4.982      4.214      2.024   0.005964      3.246       3999        512: 96% ━━━━━━━━━━━╸ 93/96 4.1it/s 26.8s<0.7s
+[K        4/5      7.95G      4.986      4.219      2.024   0.005985      3.278       6728        512: 97% ━━━━━━━━━━━╸ 94/96 4.6it/s 27.0s<0.4s
+[K        4/5      7.95G      4.987      4.214      2.022    0.00598      3.274       2074        512: 98% ━━━━━━━━━━━╸ 95/96 4.6it/s 27.2s<0.2s
+[K        4/5      7.95G      4.987      4.214      2.022    0.00598      3.274       2074        512: 100% ━━━━━━━━━━━━ 96/96 3.5it/s 27.2s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 1.2it/s 0.2s<9.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 1.0it/s 1.7s<9.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 1.1s/it 3.5s<9.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 1.1s/it 4.5s<8.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 1.3it/s 5.0s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 1.3it/s 5.7s<4.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 1.2it/s 6.6s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 2.4it/s 7.0s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 3.0it/s 7.2s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 2.7it/s 7.7s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.5it/s 7.8s
+                   all         96     158523     0.0637     0.0409     0.0147    0.00784      0.059     0.0967     0.0196    0.00837
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+
+[K        5/5      2.25G      4.703       4.19      1.886   0.005801      2.759       2441        512: 0% ──────────── 0/96  0.1s
+[K        5/5      2.25G      4.822      4.187      1.861   0.005766      2.893       3734        512: 1% ──────────── 1/96 1.6it/s 0.3s<1:00
+[K        5/5      2.25G      4.893      4.099      1.887   0.005863      2.952       1917        512: 2% ──────────── 2/96 3.6it/s 0.4s<26.0s
+[K        5/5      2.25G      4.832       4.09      1.875    0.00586      2.862       1948        512: 3% ──────────── 3/96 3.9it/s 0.6s<23.9s
+[K        5/5      2.25G      4.897      4.046      1.879   0.005756       2.89       1792        512: 4% ──────────── 4/96 5.1it/s 0.8s<17.9s
+[K        5/5      2.68G      4.813      4.041      1.854   0.005652      2.878       2429        512: 5% ╸─────────── 5/96 5.5it/s 0.9s<16.5s
+[K        5/5      2.68G      4.878      3.954      1.868   0.005507       2.84       1475        512: 7% ╸─────────── 7/96 6.4it/s 1.2s<14.0s
+[K        5/5      3.19G      4.995      3.917      1.882   0.005615      2.914       5126        512: 9% ━─────────── 9/96 7.6it/s 1.4s<11.5s
+[K        5/5      3.19G      4.992      3.935      1.888   0.005606      2.937       2582        512: 10% ━─────────── 10/96 8.3it/s 1.5s<10.4s
+[K        5/5      3.19G      5.009      3.974      2.031   0.005613          3        374        512: 11% ━─────────── 11/96 8.5it/s 1.6s<10.0s
+[K        5/5      3.56G      4.934      4.014      2.011   0.005662      3.079       3445        512: 13% ━╸────────── 13/96 8.6it/s 1.8s<9.6s
+[K        5/5      3.56G      4.924      4.038      1.995   0.005641      3.062       2224        512: 14% ━╸────────── 14/96 8.1it/s 1.9s<10.1s
+[K        5/5      3.56G      4.944      4.055      1.994   0.005582      3.082       1266        512: 15% ━╸────────── 15/96 7.7it/s 2.1s<10.5s
+[K        5/5      3.56G      4.953      4.077      2.005   0.005557        3.1       1003        512: 16% ━━────────── 16/96 7.8it/s 2.2s<10.3s
+[K        5/5      3.56G      4.997      4.092      1.997   0.005593      3.103       4435        512: 17% ━━────────── 17/96 7.7it/s 2.4s<10.3s
+[K        5/5      3.56G      4.976        4.1      1.989   0.005588      3.097       1387        512: 18% ━━────────── 18/96 8.0it/s 2.5s<9.8s
+[K        5/5      3.56G      4.964      4.117      2.001   0.005544      3.078       2151        512: 20% ━━────────── 20/96 8.2it/s 2.7s<9.3s
+[K        5/5      3.56G      4.983        4.1      2.006   0.005564      3.088       1709        512: 21% ━━╸───────── 21/96 7.3it/s 2.9s<10.2s
+[K        5/5      3.56G      4.943      4.073      2.009    0.00556       3.08       1267        512: 22% ━━╸───────── 22/96 7.2it/s 3.0s<10.3s
+[K        5/5      3.56G      4.967       4.09      2.004   0.005587      3.093       3811        512: 23% ━━╸───────── 23/96 6.4it/s 3.3s<11.4s
+[K        5/5      3.56G      4.948      4.067      2.011   0.005627      3.095       1875        512: 25% ━━━───────── 24/96 5.7it/s 3.5s<12.7s
+[K        5/5      3.56G      4.926      4.076      2.006   0.005648      3.093       1970        512: 26% ━━━───────── 25/96 4.7it/s 3.9s<15.1s
+[K        5/5      3.56G      4.928      4.074          2   0.005657      3.092       2484        512: 27% ━━━───────── 26/96 5.2it/s 4.1s<13.5s
+[K        5/5      3.56G      4.922      4.083      2.004   0.005661      3.082       1251        512: 28% ━━━───────── 27/96 4.7it/s 4.4s<14.7s
+[K        5/5      3.56G      4.937      4.087      2.004   0.005684      3.096       3749        512: 29% ━━━───────── 28/96 3.9it/s 4.9s<17.6s
+[K        5/5      3.56G      4.928      4.079      1.997   0.005674      3.097       2663        512: 30% ━━━╸──────── 29/96 4.5it/s 5.0s<14.8s
+[K        5/5      3.56G      4.911      4.067      2.033   0.005656      3.106        295        512: 31% ━━━╸──────── 30/96 4.0it/s 5.4s<16.6s
+[K        5/5      3.56G      4.931      4.063      2.033   0.005689      3.118       2270        512: 32% ━━━╸──────── 31/96 4.3it/s 5.6s<15.0s
+[K        5/5      3.56G      4.943      4.048      2.055    0.00568       3.13       2897        512: 34% ━━━━──────── 33/96 3.5it/s 6.9s<18.0s
+[K        5/5      3.56G      4.944      4.059      2.049   0.005673      3.131       2937        512: 35% ━━━━──────── 34/96 4.1it/s 7.0s<15.0s
+[K        5/5      3.56G      4.923      4.067      2.045   0.005674      3.128       1539        512: 36% ━━━━──────── 35/96 4.9it/s 7.2s<12.4s
+[K        5/5      3.56G      4.931      4.075      2.043   0.005672      3.132       1416        512: 37% ━━━━──────── 36/96 4.3it/s 7.5s<13.9s
+[K        5/5      3.56G      4.944      4.065      2.039   0.005654       3.13       3010        512: 38% ━━━━╸─────── 37/96 3.3it/s 8.8s<18.0s
+[K        5/5      3.56G      4.944      4.063       2.03   0.005637      3.122       2433        512: 39% ━━━━╸─────── 38/96 3.3it/s 9.0s<17.4s
+[K        5/5      3.56G      4.945       4.07      2.028   0.005654       3.13       2459        512: 40% ━━━━╸─────── 39/96 3.6it/s 9.3s<15.7s
+[K        5/5      3.56G      4.953      4.092      2.032   0.005661      3.136       1306        512: 41% ━━━━━─────── 40/96 3.8it/s 9.5s<14.9s
+[K        5/5      3.56G      4.959      4.086      2.026    0.00565      3.125       2461        512: 42% ━━━━━─────── 41/96 3.0it/s 10.3s<18.2s
+[K        5/5      3.56G      4.968      4.084      2.021   0.005653      3.121       3997        512: 43% ━━━━━─────── 42/96 3.2it/s 10.6s<16.9s
+[K        5/5      3.56G      4.972      4.087      2.011   0.005639      3.117       3187        512: 44% ━━━━━─────── 43/96 3.3it/s 10.8s<16.1s
+[K        5/5      4.18G      4.993      4.077      2.007   0.005655      3.115       5590        512: 45% ━━━━━─────── 44/96 4.2it/s 11.0s<12.3s
+[K        5/5      5.29G      5.004      4.086      2.007   0.005694      3.182       8791        512: 46% ━━━━━╸────── 45/96 3.1it/s 13.1s<16.5s
+[K        5/5      5.29G      5.019      4.071      2.001   0.005684      3.179       4331        512: 47% ━━━━━╸────── 46/96 4.4it/s 13.2s<11.3s
+[K        5/5      5.29G      5.025      4.069      1.998   0.005689      3.177       4417        512: 48% ━━━━━╸────── 47/96 5.3it/s 13.3s<9.2s
+[K        5/5      5.29G      5.018      4.085      1.997   0.005699      3.166       1492        512: 50% ━━━━━━────── 48/96 6.3it/s 13.5s<7.7s
+[K        5/5      5.29G      5.009      4.077          2   0.005683      3.163       1240        512: 51% ━━━━━━────── 49/96 5.9it/s 13.6s<7.9s
+[K        5/5      5.29G      5.009       4.07      2.003    0.00567      3.155       1231        512: 53% ━━━━━━────── 51/96 8.4it/s 13.8s<5.4s
+[K        5/5      5.29G      5.006      4.068      1.998   0.005664      3.146       4665        512: 54% ━━━━━━────── 52/96 7.7it/s 13.9s<5.7s
+[K        5/5      5.29G      5.013       4.06      1.995   0.005668      3.141       5825        512: 55% ━━━━━━╸───── 53/96 5.7it/s 15.1s<7.6s
+[K        5/5      5.29G      5.015      4.052          2   0.005661      3.149       1177        512: 56% ━━━━━━╸───── 54/96 6.5it/s 15.2s<6.5s
+[K        5/5      5.29G      5.014      4.041      1.994   0.005652      3.138       5238        512: 57% ━━━━━━╸───── 55/96 5.7it/s 15.4s<7.2s
+[K        5/5      5.29G      5.005      4.038       1.99   0.005649       3.14       3399        512: 58% ━━━━━━━───── 56/96 6.4it/s 15.6s<6.2s
+[K        5/5      5.29G      4.998      4.043       1.99    0.00565      3.142       2424        512: 59% ━━━━━━━───── 57/96 5.1it/s 16.1s<7.7s
+[K        5/5      5.29G      4.994       4.05      1.989   0.005653      3.136       2722        512: 60% ━━━━━━━───── 58/96 4.9it/s 16.3s<7.8s
+[K        5/5      5.29G       4.99      4.047      1.987   0.005643      3.133       1987        512: 61% ━━━━━━━───── 59/96 5.0it/s 16.5s<7.5s
+[K        5/5      5.29G      4.993      4.049      1.986   0.005652      3.135       4372        512: 62% ━━━━━━━───── 60/96 5.6it/s 16.6s<6.4s
+[K        5/5      5.29G      4.988      4.055      1.995   0.005635      3.135        791        512: 63% ━━━━━━━╸──── 61/96 6.5it/s 16.8s<5.3s
+[K        5/5      5.29G       4.98      4.065      1.989   0.005615      3.132       2483        512: 65% ━━━━━━━╸──── 63/96 6.8it/s 17.0s<4.9s
+[K        5/5      5.29G       4.98      4.058      1.985    0.00561      3.127       4430        512: 66% ━━━━━━━━──── 64/96 6.9it/s 17.2s<4.6s
+[K        5/5      5.29G      4.968      4.055      2.036   0.005591      3.138        120        512: 67% ━━━━━━━━──── 65/96 7.4it/s 17.3s<4.2s
+[K        5/5      5.29G      4.964      4.068      2.033   0.005584      3.136       2069        512: 68% ━━━━━━━━──── 66/96 7.2it/s 17.4s<4.2s
+[K        5/5      6.18G       4.97      4.069       2.03    0.00559      3.139       6210        512: 69% ━━━━━━━━──── 67/96 7.0it/s 17.6s<4.1s
+[K        5/5      6.18G      4.975      4.065      2.027   0.005595       3.14       5224        512: 71% ━━━━━━━━╸─── 69/96 5.8it/s 18.2s<4.6s
+[K        5/5      6.18G      4.979      4.061      2.023   0.005591      3.136       5522        512: 72% ━━━━━━━━╸─── 70/96 5.8it/s 18.4s<4.4s
+[K        5/5      6.18G      4.979      4.067      2.022   0.005599      3.145       4240        512: 73% ━━━━━━━━╸─── 71/96 6.6it/s 18.5s<3.8s
+[K        5/5      6.18G      4.981       4.08      2.021   0.005614      3.165       5179        512: 76% ━━━━━━━━━─── 73/96 5.0it/s 20.3s<4.6s
+[K        5/5      6.18G      4.978      4.085      2.019   0.005627      3.166       3845        512: 77% ━━━━━━━━━─── 74/96 5.2it/s 20.5s<4.2s
+[K        5/5      6.18G      4.977      4.082      2.018   0.005615       3.16       2030        512: 78% ━━━━━━━━━─── 75/96 5.5it/s 20.6s<3.8s
+[K        5/5      6.18G      4.979      4.078      2.017   0.005613      3.159       3115        512: 79% ━━━━━━━━━─── 76/96 6.0it/s 20.8s<3.3s
+[K        5/5      7.27G      4.988      4.071      2.014   0.005616      3.158       7816        512: 80% ━━━━━━━━━╸── 77/96 4.4it/s 22.9s<4.4s
+[K        5/5      7.27G       4.99      4.078      2.013   0.005625      3.154       3680        512: 82% ━━━━━━━━━╸── 79/96 6.3it/s 23.1s<2.7s
+[K        5/5      7.27G      4.987      4.088       2.01   0.005617      3.146       2466        512: 83% ━━━━━━━━━━── 80/96 6.5it/s 23.3s<2.5s
+[K        5/5      7.27G      4.986      4.083      2.017   0.005615       3.15       1202        512: 84% ━━━━━━━━━━── 81/96 5.7it/s 23.5s<2.7s
+[K        5/5      7.27G      4.988      4.084      2.034   0.005634      3.153        622        512: 85% ━━━━━━━━━━── 82/96 5.7it/s 23.7s<2.4s
+[K        5/5      7.27G      4.999      4.076      2.129    0.00563      3.165        168        512: 86% ━━━━━━━━━━── 83/96 5.4it/s 23.9s<2.4s
+[K        5/5      7.27G      4.992      4.076      2.125   0.005622      3.159       1961        512: 87% ━━━━━━━━━━── 84/96 4.9it/s 24.2s<2.4s
+[K        5/5      7.27G      4.989       4.07      2.126   0.005613      3.153       2025        512: 88% ━━━━━━━━━━╸─ 85/96 5.4it/s 24.3s<2.0s
+[K        5/5      7.27G      4.985      4.071      2.123   0.005612      3.148       3292        512: 89% ━━━━━━━━━━╸─ 86/96 6.6it/s 24.4s<1.5s
+[K        5/5      7.27G      4.986      4.068      2.119   0.005612       3.15       6970        512: 90% ━━━━━━━━━━╸─ 87/96 6.0it/s 24.7s<1.5s
+[K        5/5      7.27G      4.983      4.073      2.119   0.005621      3.154       3514        512: 91% ━━━━━━━━━━━─ 88/96 5.8it/s 24.8s<1.4s
+[K        5/5      7.27G      4.984      4.061      2.126   0.005614      3.159        856        512: 92% ━━━━━━━━━━━─ 89/96 5.7it/s 25.0s<1.2s
+[K        5/5      7.27G      4.977      4.057      2.124   0.005615      3.158       2870        512: 93% ━━━━━━━━━━━─ 90/96 6.4it/s 25.1s<0.9s
+[K        5/5      7.27G      4.978      4.055      2.123   0.005616       3.16       2320        512: 94% ━━━━━━━━━━━─ 91/96 6.2it/s 25.3s<0.8s
+[K        5/5      7.27G      4.972      4.054      2.121   0.005616      3.158       3607        512: 95% ━━━━━━━━━━━─ 92/96 6.4it/s 25.5s<0.6s
+[K        5/5      7.27G      4.973       4.05      2.119   0.005609      3.153       3524        512: 96% ━━━━━━━━━━━╸ 93/96 6.3it/s 25.6s<0.5s
+[K        5/5      7.27G      4.978      4.059      2.118   0.005625      3.155       4829        512: 97% ━━━━━━━━━━━╸ 94/96 6.4it/s 25.8s<0.3s
+[K        5/5      7.27G      4.976      4.066      2.117   0.005624      3.155       1490        512: 98% ━━━━━━━━━━━╸ 95/96 6.1it/s 26.0s<0.2s
+[K        5/5      7.27G      4.976      4.066      2.117   0.005624      3.155       1490        512: 100% ━━━━━━━━━━━━ 96/96 3.7it/s 26.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 1.4it/s 0.2s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 1.2it/s 2.0s<8.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 1.0s/it 3.8s<9.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 1.0s/it 4.9s<8.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 1.3it/s 5.4s<5.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 1.3it/s 6.2s<4.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 1.2it/s 7.1s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 2.3it/s 7.5s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 2.8it/s 7.7s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 2.5it/s 8.3s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.4it/s 8.3s
+                   all         96     158523     0.0716      0.042     0.0155     0.0086     0.0513     0.0915     0.0206    0.00924
+
+5 epochs completed in 0.055 hours.
+Optimizer stripped from <HOME>/bench5080-pr27495/pass8/bench5080/results/20261203-164550/train_ab/runs/v3_amp1_r3/weights/last.pt, 6.6MB
+Optimizer stripped from <HOME>/bench5080-pr27495/pass8/bench5080/results/20261203-164550/train_ab/runs/v3_amp1_r3/weights/best.pt, 6.6MB
+
+Validating <HOME>/bench5080-pr27495/pass8/bench5080/results/20261203-164550/train_ab/runs/v3_amp1_r3/weights/best.pt...
+Ultralytics 8.4.226 🚀 Python-3.11.18 torch-2.7.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080, 15933MiB)
+YOLO26n-seg summary (fused): 137 layers, 2,703,783 parameters, 0 gradients, 9.1 GFLOPs
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 8% ━─────────── 1/12 1.5it/s 0.2s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 16% ━━────────── 2/12 1.3it/s 1.5s<7.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 3/12 1.1it/s 3.2s<8.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 4/12 1.0it/s 4.4s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 41% ━━━━━─────── 5/12 1.2it/s 4.9s<5.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 6/12 1.2it/s 5.8s<4.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 7/12 1.2it/s 6.6s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 9/12 2.6it/s 6.9s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 10/12 3.3it/s 7.1s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━━─ 11/12 3.0it/s 7.6s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 1.6it/s 7.6s
+                   all         96     158523     0.0549     0.0428     0.0154    0.00839      0.103      0.141     0.0392     0.0133
+Speed: 1.7ms preprocess, 1.5ms inference, 0.0ms loss, 3.1ms postprocess per image
+TRAIN_RESULT {"arm": "v3", "amp": 1, "s_per_it_median": 0.17584771796828136, "torch_max_alloc_mib": 11947.79638671875, "torch_max_reserved_mib": 14380.0, "smi_own_peak_mib": 7860.0, "call_ms_median_train": 8.00051212310791, "gpu_shared": false}
