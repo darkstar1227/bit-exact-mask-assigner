@@ -1,7 +1,7 @@
 # bit-exact-mask-assigner
 
 Code and experiments for the paper "Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing
-a Single Bit" (Justin Lee). The paper is in `paper.pdf`; the arXiv link will be added here.
+a Single Bit" (Hao-Ting Lee). The paper is in `paper.pdf`; the arXiv link will be added here.
 
 `code/pair_overlaps_patch.py` is a single-file, drop-in replacement for
 `ultralytics.utils.tal.SegTaskAlignedAssigner.pair_overlaps` (Ultralytics 8.4.209–8.4.226). Inside its supported
