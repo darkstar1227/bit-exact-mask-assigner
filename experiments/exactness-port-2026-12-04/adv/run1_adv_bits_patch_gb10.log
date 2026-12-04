@@ -1,0 +1,81 @@
+ERROR tiny-dense/randn/float/fp32/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR tiny-dense/randn/float/fp32/high: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR tiny-dense/randn/float/fp32/medium: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR tiny-dense/randn/float/amp/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+tiny-dense/randn done calls=48 mismatches=0 t=2s
+tiny-dense/cancel done calls=96 mismatches=0 t=3s
+rows-120x300/randn done calls=144 mismatches=0 t=4s
+rows-120x300/cancel done calls=192 mismatches=0 t=4s
+rows-G64/randn done calls=240 mismatches=0 t=13s
+rows-G64/cancel done calls=288 mismatches=0 t=22s
+ERROR dense-G80/randn/float/fp32/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR dense-G80/randn/float/fp32/high: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR dense-G80/randn/float/fp32/medium: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR dense-G80/randn/float/amp/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+dense-G80/randn done calls=336 mismatches=0 t=31s
+dense-G80/cancel done calls=384 mismatches=0 t=40s
+crop-160-b8/randn done calls=432 mismatches=0 t=42s
+crop-160-b8/cancel done calls=480 mismatches=0 t=44s
+crop-mixed-G100/randn done calls=528 mismatches=0 t=71s
+crop-mixed-G100/cancel done calls=576 mismatches=0 t=97s
+ERROR k2-below/randn/float/fp32/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR k2-below/randn/float/fp32/high: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR k2-below/randn/float/fp32/medium: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR k2-below/randn/float/amp/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+k2-below/randn done calls=624 mismatches=0 t=99s
+k2-below/cancel done calls=672 mismatches=0 t=102s
+k2-equal/randn done calls=720 mismatches=0 t=104s
+k2-equal/cancel done calls=768 mismatches=0 t=106s
+k2-above/randn done calls=816 mismatches=0 t=108s
+k2-above/cancel done calls=864 mismatches=0 t=110s
+ERROR k2-640-below/randn/float/fp32/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR k2-640-below/randn/float/fp32/high: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR k2-640-below/randn/float/fp32/medium: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR k2-640-below/randn/float/amp/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+k2-640-below/randn done calls=912 mismatches=0 t=111s
+k2-640-below/cancel done calls=960 mismatches=0 t=112s
+k2-640-above/randn done calls=1008 mismatches=0 t=135s
+k2-640-above/cancel done calls=1056 mismatches=0 t=159s
+wide-2100/randn done calls=1104 mismatches=0 t=161s
+wide-2100/cancel done calls=1152 mismatches=0 t=163s
+ERROR rect-2048/randn/float/fp32/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR rect-2048/randn/float/fp32/high: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR rect-2048/randn/float/fp32/medium: TypeError: super(type, obj): obj must be an instance or subtype of type
+ERROR rect-2048/randn/float/amp/highest: TypeError: super(type, obj): obj must be an instance or subtype of type
+rect-2048/randn done calls=1200 mismatches=0 t=182s
+rect-2048/cancel done calls=1248 mismatches=0 t=201s
+chunks-256/randn done calls=1296 mismatches=0 t=325s
+chunks-256/cancel done calls=1344 mismatches=0 t=448s
+chunks-large/randn done calls=1392 mismatches=0 t=733s
+chunks-large/cancel done calls=1440 mismatches=0 t=1030s
+<VENV>/lib/python3.12/site-packages/torch/cuda/__init__.py:1395: UserWarning: Synchronization debug mode is a prototype feature and does not yet detect all synchronizing operations (Triggered internally at /__w/pytorch/pytorch/torch/csrc/cuda/Module.cpp:1080.)
+  torch._C._cuda_set_sync_debug_mode(debug_mode)
+rows-120x300/fp32 {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+rows-120x300/fp32 peak {'main': 19.8, 'patch:auto': 19.8, 'patch:auto:b14': 19.8, 'patch:auto:b23': 19.8, 'patch:auto:i64': 19.8, 'patch:dense': 19.8, 'patch:dense:b14': 19.8, 'patch:dense:b23': 19.8, 'patch:dense:i64': 19.8, 'patch:window': 20.0, 'patch:window:b14': 20.0, 'patch:window:b23': 20.0, 'patch:window:i64': 20.0}
+rows-120x300/amp {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+rows-120x300/amp peak {'main': 18.7, 'patch:auto': 18.7, 'patch:auto:b14': 18.7, 'patch:auto:b23': 18.7, 'patch:auto:i64': 18.7, 'patch:dense': 18.7, 'patch:dense:b14': 18.7, 'patch:dense:b23': 18.7, 'patch:dense:i64': 18.7, 'patch:window': 18.9, 'patch:window:b14': 18.9, 'patch:window:b23': 18.9, 'patch:window:i64': 18.9}
+dense-G80/fp32 {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+dense-G80/fp32 peak {'main': 30.7, 'patch:auto': 30.8, 'patch:auto:b14': 30.8, 'patch:auto:b23': 30.8, 'patch:auto:i64': 30.8, 'patch:dense': 30.8, 'patch:dense:b14': 30.8, 'patch:dense:b23': 30.8, 'patch:dense:i64': 30.8, 'patch:window': 107.0, 'patch:window:b14': 33.3, 'patch:window:b23': 33.5, 'patch:window:i64': 163.9}
+dense-G80/amp {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+dense-G80/amp peak {'main': 26.5, 'patch:auto': 26.5, 'patch:auto:b14': 26.5, 'patch:auto:b23': 26.5, 'patch:auto:i64': 26.5, 'patch:dense': 26.5, 'patch:dense:b14': 26.5, 'patch:dense:b23': 26.5, 'patch:dense:i64': 26.5, 'patch:window': 107.0, 'patch:window:b14': 24.1, 'patch:window:b23': 24.1, 'patch:window:i64': 163.9}
+crop-160-b8/fp32 {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+crop-160-b8/fp32 peak {'main': 226.2, 'patch:auto': 207.6, 'patch:auto:b14': 207.6, 'patch:auto:b23': 207.6, 'patch:auto:i64': 207.7, 'patch:dense': 226.2, 'patch:dense:b14': 226.2, 'patch:dense:b23': 226.2, 'patch:dense:i64': 226.2, 'patch:window': 207.6, 'patch:window:b14': 207.6, 'patch:window:b23': 207.6, 'patch:window:i64': 207.7}
+crop-160-b8/amp {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+crop-160-b8/amp peak {'main': 144.6, 'patch:auto': 130.2, 'patch:auto:b14': 130.2, 'patch:auto:b23': 130.2, 'patch:auto:i64': 130.3, 'patch:dense': 129.9, 'patch:dense:b14': 129.9, 'patch:dense:b23': 129.9, 'patch:dense:i64': 129.9, 'patch:window': 130.2, 'patch:window:b14': 130.2, 'patch:window:b23': 130.2, 'patch:window:i64': 130.3}
+crop-mixed-G100/fp32 {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+crop-mixed-G100/fp32 peak {'main': 248.8, 'patch:auto': 248.9, 'patch:auto:b14': 248.9, 'patch:auto:b23': 248.9, 'patch:auto:i64': 248.9, 'patch:dense': 248.8, 'patch:dense:b14': 248.8, 'patch:dense:b23': 248.8, 'patch:dense:i64': 248.8, 'patch:window': 305.0, 'patch:window:b14': 217.4, 'patch:window:b23': 217.4, 'patch:window:i64': 353.0}
+crop-mixed-G100/amp {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+crop-mixed-G100/amp peak {'main': 173.9, 'patch:auto': 174.0, 'patch:auto:b14': 174.0, 'patch:auto:b23': 174.0, 'patch:auto:i64': 174.0, 'patch:dense': 173.9, 'patch:dense:b14': 173.9, 'patch:dense:b23': 173.9, 'patch:dense:i64': 173.9, 'patch:window': 207.0, 'patch:window:b14': 125.8, 'patch:window:b23': 125.8, 'patch:window:i64': 260.0}
+k2-above/fp32 {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+k2-above/fp32 peak {'main': 161.7, 'patch:auto': 146.0, 'patch:auto:b14': 146.0, 'patch:auto:b23': 146.0, 'patch:auto:i64': 146.1, 'patch:dense': 161.7, 'patch:dense:b14': 161.7, 'patch:dense:b23': 161.7, 'patch:dense:i64': 161.7, 'patch:window': 146.0, 'patch:window:b14': 146.0, 'patch:window:b23': 146.0, 'patch:window:i64': 146.1}
+k2-above/amp {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+k2-above/amp peak {'main': 101.9, 'patch:auto': 89.9, 'patch:auto:b14': 89.9, 'patch:auto:b23': 89.9, 'patch:auto:i64': 90.0, 'patch:dense': 89.5, 'patch:dense:b14': 89.5, 'patch:dense:b23': 89.5, 'patch:dense:i64': 89.5, 'patch:window': 89.9, 'patch:window:b14': 89.9, 'patch:window:b23': 89.9, 'patch:window:i64': 90.0}
+rect-2048/fp32 {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+rect-2048/fp32 peak {'main': 66.0, 'patch:auto': 66.0, 'patch:auto:b14': 66.0, 'patch:auto:b23': 66.0, 'patch:auto:i64': 66.0, 'patch:dense': 66.0, 'patch:dense:b14': 66.0, 'patch:dense:b23': 66.0, 'patch:dense:i64': 66.0, 'patch:window': 153.9, 'patch:window:b14': 70.0, 'patch:window:b23': 70.0, 'patch:window:i64': 286.1}
+rect-2048/amp {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+rect-2048/amp peak {'main': 50.0, 'patch:auto': 50.0, 'patch:auto:b14': 50.0, 'patch:auto:b23': 50.0, 'patch:auto:i64': 50.0, 'patch:dense': 50.0, 'patch:dense:b14': 50.0, 'patch:dense:b23': 50.0, 'patch:dense:i64': 50.0, 'patch:window': 149.1, 'patch:window:b14': 54.0, 'patch:window:b23': 54.0, 'patch:window:i64': 286.1}
+chunks-256/fp32 {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+chunks-256/fp32 peak {'main': 948.8, 'patch:auto': 948.9, 'patch:auto:b14': 948.9, 'patch:auto:b23': 948.9, 'patch:auto:i64': 948.9, 'patch:dense': 948.8, 'patch:dense:b14': 948.8, 'patch:dense:b23': 948.8, 'patch:dense:i64': 948.8, 'patch:window': 624.5, 'patch:window:b14': 572.5, 'patch:window:b23': 573.8, 'patch:window:i64': 736.7}
+chunks-256/amp {'main': ['main', 5], 'patch:auto': [None, 5], 'patch:auto:b14': [None, 5], 'patch:auto:b23': [None, 5], 'patch:auto:i64': [None, 5], 'patch:dense': [None, 5], 'patch:dense:b14': [None, 5], 'patch:dense:b23': [None, 5], 'patch:dense:i64': [None, 5], 'patch:window': [None, 5], 'patch:window:b14': [None, 5], 'patch:window:b23': [None, 5], 'patch:window:i64': [None, 5]}
+chunks-256/amp peak {'main': 709.8, 'patch:auto': 576.9, 'patch:auto:b14': 576.9, 'patch:auto:b23': 576.9, 'patch:auto:i64': 576.9, 'patch:dense': 576.7, 'patch:dense:b14': 576.7, 'patch:dense:b23': 576.7, 'patch:dense:i64': 576.7, 'patch:window': 385.4, 'patch:window:b14': 364.7, 'patch:window:b23': 365.9, 'patch:window:i64': 496.7}
+ADV calls=1440 mismatches=0 errors=20

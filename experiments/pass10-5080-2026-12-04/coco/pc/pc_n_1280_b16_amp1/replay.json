@@ -1,0 +1,296 @@
+[
+ {
+  "file": "call0000.pt",
+  "phase": "train",
+  "topk": 10,
+  "bs": 16,
+  "n_max_boxes": 40,
+  "gt_slots": 40,
+  "grid": [
+   320,
+   320
+  ],
+  "pairs": 202400,
+  "autocast": true,
+  "route": "window",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 0,
+   "rep": 10,
+   "bits_min": 27
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 26.767423629760742,
+   "fix27435": 17.361759185791016,
+   "patch": 6.869952201843262
+  },
+  "median_ms": {
+   "original": 26.808735847473145,
+   "fix27435": 17.37531280517578,
+   "patch": 6.904208183288574
+  },
+  "peak_mib": {
+   "original": 1406.3037109375,
+   "fix27435": 799.4560546875,
+   "patch": 401.28076171875
+  },
+  "smi_before": {
+   "apps": "658205, 3804 MiB",
+   "gpu": "4 %, 49, 42.83 W"
+  },
+  "smi_after": {
+   "apps": "658205, 1700 MiB",
+   "gpu": "96 %, 57, 221.65 W"
+  }
+ },
+ {
+  "file": "call0005.pt",
+  "phase": "train",
+  "topk": 7,
+  "bs": 1,
+  "n_max_boxes": 6,
+  "gt_slots": 40,
+  "grid": [
+   320,
+   320
+  ],
+  "pairs": 10906,
+  "autocast": true,
+  "route": "dense-rowblock",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 1,
+   "rep": 0,
+   "bits_min": 27
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 1.9516799449920654,
+   "fix27435": 1.8506879806518555,
+   "patch": 0.9852799773216248
+  },
+  "median_ms": {
+   "original": 1.9739840030670166,
+   "fix27435": 1.867024004459381,
+   "patch": 0.9913280010223389
+  },
+  "peak_mib": {
+   "original": 128.3203125,
+   "fix27435": 41.701171875,
+   "patch": 35.0537109375
+  },
+  "smi_before": {
+   "apps": "658205, 1700 MiB",
+   "gpu": "28 %, 57, 211.21 W"
+  },
+  "smi_after": {
+   "apps": "658205, 404 MiB",
+   "gpu": "33 %, 54, 181.38 W"
+  }
+ },
+ {
+  "file": "call0010.pt",
+  "phase": "train",
+  "topk": 7,
+  "bs": 1,
+  "n_max_boxes": 8,
+  "gt_slots": 40,
+  "grid": [
+   320,
+   320
+  ],
+  "pairs": 9036,
+  "autocast": true,
+  "route": "dense-rowblock",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 1,
+   "rep": 0,
+   "bits_min": 27
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 2.0844480991363525,
+   "fix27435": 1.853760004043579,
+   "patch": 0.9832959771156311
+  },
+  "median_ms": {
+   "original": 2.0998880863189697,
+   "fix27435": 1.8619679808616638,
+   "patch": 0.9937920272350311
+  },
+  "peak_mib": {
+   "original": 187.75244140625,
+   "fix27435": 57.84521484375,
+   "patch": 46.201171875
+  },
+  "smi_before": {
+   "apps": "658205, 568 MiB",
+   "gpu": "30 %, 52, 181.38 W"
+  },
+  "smi_after": {
+   "apps": "658205, 414 MiB",
+   "gpu": "57 %, 54, 160.34 W"
+  }
+ },
+ {
+  "file": "call0015.pt",
+  "phase": "train",
+  "topk": 7,
+  "bs": 1,
+  "n_max_boxes": 2,
+  "gt_slots": 40,
+  "grid": [
+   320,
+   320
+  ],
+  "pairs": 23430,
+  "autocast": true,
+  "route": "dense-rowblock",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 1,
+   "rep": 0,
+   "bits_min": null
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 1.846560001373291,
+   "fix27435": 1.8424960374832153,
+   "patch": 0.9267839789390564
+  },
+  "median_ms": {
+   "original": 1.8650559782981873,
+   "fix27435": 1.85862398147583,
+   "patch": 0.935263991355896
+  },
+  "peak_mib": {
+   "original": 53.8701171875,
+   "fix27435": 21.2431640625,
+   "patch": 20.74072265625
+  },
+  "smi_before": {
+   "apps": "658205, 450 MiB",
+   "gpu": "2 %, 52, 137.23 W"
+  },
+  "smi_after": {
+   "apps": "658205, 402 MiB",
+   "gpu": "36 %, 52, 131.23 W"
+  }
+ },
+ {
+  "file": "call0020.pt",
+  "phase": "train",
+  "topk": 7,
+  "bs": 8,
+  "n_max_boxes": 29,
+  "gt_slots": 29,
+  "grid": [
+   320,
+   320
+  ],
+  "pairs": 96337,
+  "autocast": true,
+  "route": "window",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 0,
+   "rep": 5,
+   "bits_min": 27
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 15.138815879821777,
+   "fix27435": 9.947456359863281,
+   "patch": 3.4106240272521973
+  },
+  "median_ms": {
+   "original": 15.175008296966553,
+   "fix27435": 9.979536056518555,
+   "patch": 3.444704055786133
+  },
+  "peak_mib": {
+   "original": 1444.64111328125,
+   "fix27435": 697.19091796875,
+   "patch": 330.5029296875
+  },
+  "smi_before": {
+   "apps": "658205, 2572 MiB",
+   "gpu": "15 %, 54, 116.25 W"
+  },
+  "smi_after": {
+   "apps": "658205, 1004 MiB",
+   "gpu": "95 %, 58, 152.28 W"
+  }
+ },
+ {
+  "file": "call0025.pt",
+  "phase": "train",
+  "topk": 10,
+  "bs": 8,
+  "n_max_boxes": 18,
+  "gt_slots": 18,
+  "grid": [
+   320,
+   320
+  ],
+  "pairs": 142510,
+  "autocast": true,
+  "route": "window",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 0,
+   "rep": 7,
+   "bits_min": 27
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 13.271039962768555,
+   "fix27435": 8.569727897644043,
+   "patch": 4.042880058288574
+  },
+  "median_ms": {
+   "original": 13.299839973449707,
+   "fix27435": 8.57807970046997,
+   "patch": 4.064608097076416
+  },
+  "peak_mib": {
+   "original": 1281.1337890625,
+   "fix27435": 650.54736328125,
+   "patch": 356.04443359375
+  },
+  "smi_before": {
+   "apps": "658205, 2664 MiB",
+   "gpu": "45 %, 55, 159.69 W"
+  },
+  "smi_after": {
+   "apps": "658205, 1014 MiB",
+   "gpu": "93 %, 60, 185.79 W"
+  }
+ }
+]

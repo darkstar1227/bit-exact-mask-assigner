@@ -1,0 +1,38 @@
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+pc/call0000.pt                           amp=1 route=window         eq=True syncs original=5 fix27435=5 prev=13 final=5 | aten original=709 fix27435=705 prev=902 final=836
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:15 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:16 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:16 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:16 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:16 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:16 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:16 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+pc/call0003.pt                           amp=1 route=window         eq=True syncs original=5 fix27435=5 prev=14 final=5 | aten original=709 fix27435=705 prev=890 final=836
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:17 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+synth/small_640_b8_amp1                  amp=1 route=window         eq=True syncs original=5 fix27435=5 prev=13 final=5 | aten original=1100 fix27435=1092 prev=1012 final=990
+USDT:2026-12-04 02:16:18 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:18 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:19 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:19 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:19 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:19 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 02:16:19 566868:566868 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 02:16:19 566868:566868 SyncActivityProfilerHandler.cpp:46] profiler_stop
+synth/large_640_b8_amp0                  amp=0 route=dense-plain    eq=True syncs original=5 fix27435=5 prev=6 final=5 | aten original=1452 fix27435=1440 prev=1522 final=1496
+SUMMARY dense-plain amp0 {"cases": 1, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 6, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [6, 6], "final": [5, 5]}, "median_aten": {"original": 1452, "fix27435": 1440, "prev": 1522, "final": 1496}, "median_launches": {"original": 305, "fix27435": 302, "prev": 325, "final": 316}, "max_item": {"original": 2, "fix27435": 2, "prev": 2, "final": 2}, "max_device_syncs": {"original": 1, "fix27435": 1, "prev": 1, "final": 1}}
+SUMMARY window amp1 {"cases": 3, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 13, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [13, 14], "final": [5, 5]}, "median_aten": {"original": 709, "fix27435": 705, "prev": 902, "final": 836}, "median_launches": {"original": 196, "fix27435": 195, "prev": 299, "final": 281}, "max_item": {"original": 2, "fix27435": 2, "prev": 18, "final": 6}, "max_device_syncs": {"original": 1, "fix27435": 1, "prev": 1, "final": 1}}

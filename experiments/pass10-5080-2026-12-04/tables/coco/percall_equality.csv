@@ -1,0 +1,17 @@
+model,imgsz,batch,amp,calls,train_calls,val_calls,autocast_calls,mismatch_27435,mismatch_patch,fallback_calls,nan_calls,routes,max_pairs,max_gt_slots
+yolo26n-seg,640,8,1,72,64,8,72,0,0,0,0,dense-rowblock 1; window 71,71846,40
+yolo26n-seg,640,8,0,72,64,8,0,0,0,0,0,dense-plain 1; window 71,71846,40
+yolo26n-seg,640,16,1,36,32,4,36,0,0,0,0,window 36,135782,40
+yolo26n-seg,640,16,0,36,32,4,0,0,0,0,0,window 36,135782,40
+yolo26n-seg,1280,8,1,72,64,8,72,0,0,0,0,window 72,287450,41
+yolo26n-seg,1280,8,0,72,64,8,0,0,0,0,0,window 72,287450,41
+yolo26n-seg,1280,16,1,89,81,8,89,0,0,0,0,dense-rowblock 12; window 77,287450,46
+yolo26s-seg,640,8,1,72,64,8,72,0,0,0,0,dense-rowblock 1; window 71,71846,40
+yolo26s-seg,640,8,0,72,64,8,0,0,0,0,0,dense-plain 1; window 71,71846,40
+yolo26s-seg,640,16,1,36,32,4,36,0,0,0,0,window 36,135782,40
+yolo26s-seg,640,16,0,36,32,4,0,0,0,0,0,window 36,135782,40
+yolo26m-seg,640,8,1,72,64,8,72,0,0,0,0,dense-rowblock 1; window 71,71846,40
+yolo26m-seg,640,8,0,72,64,8,0,0,0,0,0,dense-plain 1; window 71,71846,40
+yolo26m-seg,640,16,1,36,32,4,36,0,0,0,0,window 36,135782,40
+yolo26m-seg,640,16,0,72,64,8,0,0,0,0,0,dense-plain 1; window 71,71846,46
+yolo26m-seg,1280,8,1,144,128,16,144,0,0,0,0,window 144,164785,63

@@ -1,0 +1,5 @@
+small   b8 640 t27 amp1 bool eq OK | original:9.9ms,1313M fix27435:6.1ms,604M final:3.5ms,423M
+medium  b8 640 t27 amp1 bool eq OK | original:2.2ms,393M fix27435:1.5ms,111M final:1.9ms,110M
+mixed   b8 640 t27 amp1 bool eq OK | original:15.0ms,1286M fix27435:9.0ms,714M final:5.5ms,521M
+huge    b8 640 t27 amp1 bool eq OK | original:1.1ms,66M fix27435:1.1ms,50M final:1.3ms,50M
+tiny    b8 640 t27 amp1 bool eq OK | original:88.8ms,2438M fix27435:56.7ms,1431M final:18.0ms,926M

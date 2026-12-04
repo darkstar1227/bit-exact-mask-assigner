@@ -46,53 +46,63 @@ Outside this domain the original method runs. Ultralytics training calls (FP32 b
 ## Safety check
 
 `enable()` hashes the source of `SegTaskAlignedAssigner.pair_overlaps` and `TaskAlignedAssigner.pair_overlaps`. If either
-differs from the expected upstream source, it logs a warning and leaves the original method in place.
+differs from the accepted upstream sources, it logs a warning and leaves the original method in place.
+
+Accepted sources, checked against every PyPI release from 8.4.205 to 8.4.226 (2026-12-03,
+`experiments/rerun-v3-2026-12-03/results/hashes/`):
+
+| Ultralytics | `SegTaskAlignedAssigner.pair_overlaps` | `tal.py` sha256 | patch |
+|---|---|---|---|
+| 8.4.205–8.4.208 | `86d2dcac…` | `95c142ef…` | off (source differs) |
+| 8.4.209–8.4.223 | `ac67ed1f…` | `f4a1d6ef…` | on |
+| 8.4.224–8.4.226 | `1cc0e9f7…` (one-line fix #27435, same bits) | `24b72bb4…` | on |
+
+`TaskAlignedAssigner.pair_overlaps` (`7fb4d060…`), `ops.crop_mask` and `torch_utils.autocast`, which the patch also
+uses, are identical across 8.4.209–8.4.226. The previous revision of this file (`d0a500d3…`) accepted 8.4.209–8.4.223
+only and silently stayed off on 8.4.224 and later.
 
 ## Tested versions
 
-- Ultralytics 8.4.220 (the `tal.py` file is byte-identical to upstream main 8.4.222), torch 2.14.1+cu130.
-- Hardware: NVIDIA GB10 (CUDA, with and without AMP) and its CPU, synthetic inputs only.
-- Equality (bitwise: same dtype, shape and bytes as the original method, on the same machine): 0 mismatches in 615 runs
-  on cancellation-prone synthetic inputs: 87 on CPU and 522 on CUDA
-  (FP32 and AMP, normal and two forced low memory tiers, 3 seeds, bool and float ground truth, 160², 320², 640² and
-  rectangular grids, `mw` 2048 and 2100, batch 1 to 64, boxes covering or exceeding the grid, NaN/inf boxes, zero
-  pairs, more ground-truth slots than `n_max_boxes`), plus 6 CUDA runs whose ground-truth flat index exceeds `2**31`.
-  Every run is repeated with int64 indices forced. Scripts and raw results: `experiments/exactness/`.
-- Regression tests: `python code/tests/test_edges.py [--device cuda]` (67 cases: the five counterexamples from the
-  2026-12-02 review, plus random cases that force each route with FP16, BF16, FP32 and FP64 boxes). All pass on CPU
-  and CUDA.
-- End-to-end training, COCO, this file: 3-epoch fine-tune of yolo26n-seg on a val2017 split; metrics and every
-  checkpoint tensor identical to the original (`experiments/coco/`).
-- End-to-end training, synthetic, previous revision (sha256 `66e8a0a8…`; for the FP32 boxes and mask scale that the
-  loss passes on CUDA it executes the same operations as this file): `yolo26n-seg.yaml` from scratch, seed 0, deterministic, AMP on, imgsz 640,
-  batch 8, 3 epochs, two synthetic sets (small and large objects) × `overlap_mask` True / False. Original vs patch:
-  `results.csv` (all columns but time), final validation metrics and every model tensor of `last.pt` and `best.pt`
-  identical in all 4 pairs; an original-vs-original rerun is identical too. The raw `.pt` file hashes differ between
-  any two runs, two original runs included, because the checkpoint stores a date and timings. The row-block code ran
-  in the large-object runs.
-- Not yet run on the RTX 3060 Ti / torch 2.6.0+cu124 environment. Before relying on it there, run one short training
-  with and without the patch and compare `last.pt` hashes.
+This revision: sha256 prefix `eb84ad6ce01aa76d`, the algorithm of ultralytics PR #27495 commit `5651bdbf2` ported into
+the patch file.
 
-## Speed (GB10, 2026-12-02, minimum over interleaved rounds)
+- Ultralytics 8.4.220 (`tal.py` byte-identical in 8.4.209–8.4.223) and 8.4.226 (`tal.py` byte-identical in
+  8.4.224–8.4.226).
+- Exactness on an NVIDIA GB10 (torch 2.14.1+cu130), `experiments/exactness-port-2026-12-04/`: bitwise equality with
+  the original method (same dtype, shape and bytes, same machine) in every run:
+  - regression tests `python code/tests/test_edges.py [--device cuda]`: 67 / 67 cases pass on CPU / CUDA;
+  - cancellation-prone synthetic suite: 87 CPU runs (each also with int64 indices forced), 522 CUDA runs (FP32 and AMP,
+    normal and two forced low memory tiers, 3 seeds; all three routes), 6 CUDA runs whose ground-truth flat index
+    exceeds `2**31`; 0 mismatches;
+  - non-bool masks (float, 0/255): 36 CPU and 72 CUDA runs, 0 mismatches (they run upstream's code);
+  - adversarial calls: 1680 calls, 0 mismatches (`adv/`).
+- Timing, memory and training on an RTX 5080 (torch 2.7.1+cu128), `experiments/pass10-5080-2026-12-04/`: every timed
+  call checked bitwise first; COCO val2017 per-call identity on every call of 1-epoch training runs (yolo26n/s/m-seg),
+  0 mismatches; 100-iteration synthetic training and a 3-epoch COCO fine-tune with identical losses, metrics and
+  checkpoint tensors.
+- Host synchronizations per call: 5 on every route, as upstream (`experiments/pass10-5080-2026-12-04/coco/sync_counts.json`).
 
-Milliseconds per call / peak MiB, synthetic inputs, normal memory tier. "#27435" is upstream with its one-line fix.
-Source and the full table: `experiments/synthetic-percall/`.
+## Speed (RTX 5080, 2026-12-03, synthetic inputs)
+
+Milliseconds per call / peak allocation increase (MiB), bool masks, normal memory tier; every timed call was checked
+bitwise first. "Original" is Ultralytics 8.4.220, "#27435" is 8.4.220 with the one-line fix. Selected rows; the full
+table is in the paper and in `experiments/pass10-5080-2026-12-04/tables/`.
 
 | Case | AMP | Original | #27435 | This file |
 |---|---|---|---|---|
-| large boxes, 640, b8 | on | 43.9 / 1420 | 25.5 / 779 | 18.4 / 575 |
-| large boxes, 640, b16 | on | 80.5 / 1461 | 46.6 / 797 | 32.7 / 593 |
-| large boxes, 1280, b8 | on | 155.0 / 1879 | 91.4 / 1016 | 67.6 / 803 |
-| large boxes, 1280, b16 | on | 279.4 / 1942 | 163.8 / 1079 | 128.1 / 931 |
-| small boxes, 640, b8 | on | 33.1 / 1313 | 19.4 / 604 | 6.0 / 423 |
-| mixed, 640, b8 | on | 51.8 / 1286 | 30.1 / 714 | 13.7 / 521 |
-| medium, 640, b64 | on | 42.1 / 1427 | 25.7 / 778 | 18.4 / 645 |
-| large boxes, 640, b8 | off | 48.9 / 1419 | 30.5 / 1030 | 30.6 / 1031 |
-| large boxes, 1280, b16 | off | 314.1 / 1942 | 197.7 / 1378 | 151.2 / 1551 |
-| small boxes, 1280, b16 | off | 250.7 / 1458 | 160.0 / 1021 | 44.3 / 1031 |
-| mixed, 640, b8 | off | 57.9 / 1287 | 36.0 / 943 | 16.8 / 975 |
+| tiny, 640, b8 | on | 88.7 / 2437 | 56.6 / 1431 | 7.0 / 521 |
+| tiny, 640, b8 | off | 96.5 / 2436 | 64.3 / 1832 | 10.8 / 922 |
+| small, 640, b8 | on | 9.9 / 1313 | 6.1 / 604 | 2.0 / 268 |
+| small, 640, b8 | off | 11.0 / 1314 | 7.2 / 757 | 2.7 / 495 |
+| mixed, 640, b8 | on | 15.0 / 1286 | 9.0 / 714 | 3.6 / 324 |
+| large, 640, b8 | on | 12.8 / 1420 | 7.8 / 780 | 5.6 / 553 |
+| large, 640, b8 | off | 14.3 / 1419 | 9.3 / 1031 | 9.4 / 1031 |
+| large, 1280, b16 | on | 80.6 / 1942 | 48.8 / 1079 | 29.4 / 671 |
+| small, 1280, b16 | on | 64.2 / 1458 | 39.3 / 791 | 7.2 / 373 |
+| medium, 640, b64 | on | 12.5 / 1426 | 8.0 / 777 | 5.4 / 656 |
+| huge, 640, b8 | on | 1.1 / 66 | 1.1 / 50 | 1.1 / 50 |
 
-Without AMP, large boxes at 640 run the same dense code as #27435, so the times match.
+Without AMP, large boxes at 640 and calls with few anchor pixels run the same dense code as #27435, so the times match.
 
 ## How bit-identity is kept
 
@@ -106,16 +116,18 @@ counting workspaces (index buffers, row-block products, ground-truth area chunks
 - Results are bit-identical to upstream only as far as the matrix product is: the patch never changes its shape. A
   different GPU, driver or torch build changes upstream's own bits too; compare the patch against the original on the
   same machine.
-- Ground-truth masks must be binary (0/1 float or bool); soft masks would give different intersections. End-to-end
-  training with `overlap_mask=True` and `False` gave identical results (see above).
+- Only bool ground-truth masks take the fast routes; masks of any other dtype (float, 0/255 `uint8`, also 0/1 stored as
+  `uint8` or float) run upstream's own code, because the fast routes match upstream only for 0/1 values and a value
+  test would need a host read. The segmentation loss builds bool masks in every accepted release (`loss.py`
+  lines 699-703, identical in 8.4.209-8.4.226), so training always takes the fast routes. End-to-end training with
+  `overlap_mask=True` and `False` gave identical results (see above).
 - Peak memory for the logits of one chunk equals upstream's (about `1 << 27` elements). The patch does not lower that;
   it removes upstream's extra full-size temporary tensors and the int64 mask sums.
-- Route choice, made once per call: the dense route when `K * mh * mw <= 2**25 + 4 * work` (`K` decoded anchors,
-  `work` crop-window pixels), else the crop-window route. Inside the dense route, a chunk uses the row-block code only
-  when the logits are FP16 (CUDA AMP), `m * mh * mw >= 2**20`, `mw <= 2048` and `mh * mw < 2**24`; otherwise (FP32
-  logits, i.e. CPU or training without AMP, or `mw > 2048`) it runs the plain dense code of 824b0e7. FP32 row blocks
-  were measured slower than the plain dense code, and BF16 is never used there because per-row counts above 256 are
-  not exact in BF16.
+- Route choice, made once per call: the dense route when `K * mh * mw <= 3 * 2**23` (`K` decoded anchors) or when the
+  crop windows cover more than a quarter of the anchor pixels (`K * mh * mw <= 4 * work`), else the crop-window route.
+  Inside the dense route, a chunk uses row blocks only when the logits are FP16 (CUDA AMP), there are at most 64
+  ground-truth slots per image, `m * mh * mw >= 2**20`, `mw <= 2048` and `mh * mw < 2**24`; otherwise it runs
+  upstream's dense code. BF16 is never used there because per-row counts above 256 are not exact in BF16.
 - The crop-window route uses int32 index tensors only when every flat index, including its running offsets, stays
   below `2**31 - 1` minus one grid; otherwise it falls back to int64.
 - Only `SegTaskAlignedAssigner` is patched (not pose, OBB or detection assigners).

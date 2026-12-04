@@ -1,0 +1,67 @@
+{
+ "mode": "capture",
+ "arm": "original",
+ "args": {
+  "mode": "capture",
+  "arm": "original",
+  "iters": 4,
+  "batch": 8,
+  "imgsz": 224,
+  "amp": 1,
+  "patch": "pair_overlaps_patch.py",
+  "dump_dir": "<HOME>/emia-port-2026-12-04/pass10/dry/rfd",
+  "dump_from": 2,
+  "dump_n": 2,
+  "out": "<HOME>/emia-port-2026-12-04/pass10/dry/rf_capture.json"
+ },
+ "tal_sha": "f4a1d6efc1220db304b144da0e8e481e7499935033388923e2eeffffaa93dd09",
+ "pair_overlaps_module": "ultralytics.utils.tal",
+ "weights_sha": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+ "sec_per_it": 1.4974513053894043,
+ "step_s_mean": 1.48240668947498,
+ "step_s_median": 0.06137291248887777,
+ "rows": [
+  {
+   "it": 0,
+   "reserved": 0.4921875,
+   "peak": 0.3957843780517578,
+   "loss": 158.53103637695312,
+   "loss_items": [
+    30.65499496459961,
+    45.94456481933594,
+    27.76445770263672,
+    0.680324912071228,
+    53.4866943359375
+   ]
+  },
+  {
+   "it": 1,
+   "reserved": 0.623046875,
+   "peak": 0.4445180892944336,
+   "loss": 167.1436767578125,
+   "loss_items": [
+    30.946516036987305,
+    45.41783142089844,
+    27.305749893188477,
+    0.6668797135353088,
+    62.806697845458984
+   ]
+  },
+  {
+   "it": 2,
+   "reserved": 0.623046875,
+   "peak": 0.41978883743286133,
+   "loss": 158.09986877441406,
+   "loss_items": [
+    30.822267532348633,
+    44.83081817626953,
+    26.889251708984375,
+    0.6843437552452087,
+    54.873191833496094
+   ]
+  }
+ ],
+ "dumped": 2,
+ "torch": "2.14.1+cu130",
+ "ultralytics": "8.4.220"
+}

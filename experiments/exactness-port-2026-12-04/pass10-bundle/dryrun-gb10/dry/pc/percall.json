@@ -1,0 +1,185 @@
+{
+ "summary": {
+  "model": "yolo26n-seg.pt",
+  "imgsz": 640,
+  "batch": 8,
+  "amp": 1,
+  "calls": 6,
+  "train_calls": 4,
+  "val_calls": 2,
+  "autocast_calls": 6,
+  "mismatch_fix": 0,
+  "mismatch_patch": 0,
+  "fallback_calls": 0,
+  "nan_calls": 0,
+  "routes": {
+   "window": 6
+  },
+  "pairs_max": 35553,
+  "gt_slots_max": 38,
+  "dumped": 2,
+  "seconds": 14.7,
+  "smi_before": {
+   "apps": "3516081, 318 MiB; 474633, 3196 MiB; 31948, 3106 MiB; 562259, 5984 MiB",
+   "gpu": "96 %, 69, 52.71 W"
+  },
+  "smi_after": {
+   "apps": "3516081, 318 MiB; 474633, 3196 MiB; 31948, 3106 MiB; 562259, 11610 MiB; 565219, 737 MiB",
+   "gpu": "93 %, 66, 32.66 W"
+  }
+ },
+ "calls": [
+  {
+   "i": 0,
+   "phase": "train",
+   "topk": 10,
+   "bs": 8,
+   "n_max_boxes": 38,
+   "gt_slots": 38,
+   "anchors": 8400,
+   "grid": [
+    160,
+    160
+   ],
+   "pairs": 19652,
+   "autocast": true,
+   "out_dtype": "torch.float32",
+   "nan": 0,
+   "eq_fix": true,
+   "eq_patch": true,
+   "route": "window",
+   "supported": true,
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27,
+   "dumped": true
+  },
+  {
+   "i": 1,
+   "phase": "train",
+   "topk": 7,
+   "bs": 8,
+   "n_max_boxes": 38,
+   "gt_slots": 38,
+   "anchors": 8400,
+   "grid": [
+    160,
+    160
+   ],
+   "pairs": 19652,
+   "autocast": true,
+   "out_dtype": "torch.float32",
+   "nan": 0,
+   "eq_fix": true,
+   "eq_patch": true,
+   "route": "window",
+   "supported": true,
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27
+  },
+  {
+   "i": 2,
+   "phase": "train",
+   "topk": 10,
+   "bs": 8,
+   "n_max_boxes": 18,
+   "gt_slots": 18,
+   "anchors": 8400,
+   "grid": [
+    160,
+    160
+   ],
+   "pairs": 35553,
+   "autocast": true,
+   "out_dtype": "torch.float32",
+   "nan": 0,
+   "eq_fix": true,
+   "eq_patch": true,
+   "route": "window",
+   "supported": true,
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27
+  },
+  {
+   "i": 3,
+   "phase": "train",
+   "topk": 7,
+   "bs": 8,
+   "n_max_boxes": 18,
+   "gt_slots": 18,
+   "anchors": 8400,
+   "grid": [
+    160,
+    160
+   ],
+   "pairs": 35553,
+   "autocast": true,
+   "out_dtype": "torch.float32",
+   "nan": 0,
+   "eq_fix": true,
+   "eq_patch": true,
+   "route": "window",
+   "supported": true,
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27,
+   "dumped": true
+  },
+  {
+   "i": 4,
+   "phase": "val",
+   "topk": 10,
+   "bs": 8,
+   "n_max_boxes": 19,
+   "gt_slots": 19,
+   "anchors": 9261,
+   "grid": [
+    168,
+    168
+   ],
+   "pairs": 26591,
+   "autocast": true,
+   "out_dtype": "torch.float32",
+   "nan": 0,
+   "eq_fix": true,
+   "eq_patch": true,
+   "route": "window",
+   "supported": true,
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27
+  },
+  {
+   "i": 5,
+   "phase": "val",
+   "topk": 7,
+   "bs": 8,
+   "n_max_boxes": 19,
+   "gt_slots": 19,
+   "anchors": 9261,
+   "grid": [
+    168,
+    168
+   ],
+   "pairs": 26591,
+   "autocast": true,
+   "out_dtype": "torch.float32",
+   "nan": 0,
+   "eq_fix": true,
+   "eq_patch": true,
+   "route": "window",
+   "supported": true,
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27
+  }
+ ]
+}

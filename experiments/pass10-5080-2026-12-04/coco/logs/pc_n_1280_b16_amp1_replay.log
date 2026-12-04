@@ -1,0 +1,6 @@
+call0000.pt window pairs 202400 original: 26.77/26.81ms 1406MiB eq=True fix27435: 17.36/17.38ms 799MiB eq=True patch: 6.87/6.90ms 401MiB eq=True
+call0005.pt dense-rowblock pairs 10906 original: 1.95/1.97ms 128MiB eq=True fix27435: 1.85/1.87ms 42MiB eq=True patch: 0.99/0.99ms 35MiB eq=True
+call0010.pt dense-rowblock pairs 9036 original: 2.08/2.10ms 188MiB eq=True fix27435: 1.85/1.86ms 58MiB eq=True patch: 0.98/0.99ms 46MiB eq=True
+call0015.pt dense-rowblock pairs 23430 original: 1.85/1.87ms 54MiB eq=True fix27435: 1.84/1.86ms 21MiB eq=True patch: 0.93/0.94ms 21MiB eq=True
+call0020.pt window pairs 96337 original: 15.14/15.18ms 1445MiB eq=True fix27435: 9.95/9.98ms 697MiB eq=True patch: 3.41/3.44ms 331MiB eq=True
+call0025.pt window pairs 142510 original: 13.27/13.30ms 1281MiB eq=True fix27435: 8.57/8.58ms 651MiB eq=True patch: 4.04/4.06ms 356MiB eq=True

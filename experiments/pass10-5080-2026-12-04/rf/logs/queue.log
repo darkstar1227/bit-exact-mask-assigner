@@ -1,0 +1,43 @@
+80 {'parameters': 3126280, 'state_dict_elements': 3147710, 'buffer_elements': 21430, 'bn_layers': 134}
+state_dict nc=2 minus nc=1: 455
+RUN original b8 640 amp1 s/it=0.219 step_median=0.062 reserved it0=3.65 it30=5.65 last=6.65 peak max=3.47 loss_last=127.332672 dumped=0
+RUN fix27435 b8 640 amp1 s/it=0.242 step_median=0.055 reserved it0=2.63 it30=3.13 last=3.13 peak max=2.72 loss_last=127.332672 dumped=0
+RUN final b8 640 amp1 s/it=0.227 step_median=0.048 reserved it0=2.37 it30=2.63 last=2.63 peak max=2.38 loss_last=127.332672 dumped=0
+RUN original b16 640 amp1 s/it=0.295 step_median=0.102 reserved it0=5.81 it30=11.72 last=11.72 peak max=5.40 loss_last=248.844955 dumped=0
+RUN fix27435 b16 640 amp1 s/it=0.271 step_median=0.090 reserved it0=4.83 it30=5.83 last=5.83 peak max=4.77 loss_last=248.844955 dumped=0
+RUN final b16 640 amp1 s/it=0.290 step_median=0.077 reserved it0=4.68 it30=5.68 last=5.68 peak max=4.34 loss_last=248.844955 dumped=0
+RUN original b32 640 amp1 s/it=0.442 step_median=0.197 reserved it0=9.71 it30=10.72 last=10.72 peak max=9.31 loss_last=498.049591 dumped=0
+RUN fix27435 b32 640 amp1 s/it=0.434 step_median=0.172 reserved it0=9.35 it30=9.37 last=9.62 peak max=8.72 loss_last=498.049591 dumped=0
+RUN final b32 640 amp1 s/it=0.379 step_median=0.147 reserved it0=8.93 it30=8.94 last=8.94 peak max=8.28 loss_last=498.049591 dumped=0
+RUN final b8 640 amp1 s/it=0.238 step_median=0.048 reserved it0=2.37 it30=2.63 last=2.63 peak max=2.38 loss_last=127.332672 dumped=0
+RUN original b8 640 amp1 s/it=0.248 step_median=0.062 reserved it0=3.65 it30=5.65 last=6.65 peak max=3.47 loss_last=127.332672 dumped=0
+RUN fix27435 b8 640 amp1 s/it=0.209 step_median=0.055 reserved it0=2.63 it30=3.13 last=3.13 peak max=2.72 loss_last=127.332672 dumped=0
+RUN final b16 640 amp1 s/it=0.262 step_median=0.076 reserved it0=4.68 it30=5.68 last=5.68 peak max=4.34 loss_last=248.844955 dumped=0
+RUN original b16 640 amp1 s/it=0.316 step_median=0.103 reserved it0=5.81 it30=11.72 last=11.72 peak max=5.40 loss_last=248.844955 dumped=0
+RUN fix27435 b16 640 amp1 s/it=0.303 step_median=0.090 reserved it0=4.83 it30=5.83 last=5.83 peak max=4.77 loss_last=248.844955 dumped=0
+RUN final b32 640 amp1 s/it=0.387 step_median=0.147 reserved it0=8.93 it30=8.94 last=8.94 peak max=8.28 loss_last=498.049591 dumped=0
+RUN original b32 640 amp1 s/it=0.437 step_median=0.197 reserved it0=9.71 it30=10.72 last=10.72 peak max=9.31 loss_last=498.049591 dumped=0
+RUN fix27435 b32 640 amp1 s/it=0.435 step_median=0.174 reserved it0=9.35 it30=9.37 last=9.62 peak max=8.72 loss_last=498.049591 dumped=0
+RUN fix27435 b8 640 amp1 s/it=0.238 step_median=0.056 reserved it0=2.63 it30=3.13 last=3.13 peak max=2.72 loss_last=127.332672 dumped=0
+RUN final b8 640 amp1 s/it=0.217 step_median=0.048 reserved it0=2.37 it30=2.63 last=2.63 peak max=2.38 loss_last=127.332672 dumped=0
+RUN original b8 640 amp1 s/it=0.215 step_median=0.062 reserved it0=3.65 it30=5.65 last=6.65 peak max=3.47 loss_last=127.332672 dumped=0
+RUN fix27435 b16 640 amp1 s/it=0.306 step_median=0.090 reserved it0=4.83 it30=5.83 last=5.83 peak max=4.77 loss_last=248.844955 dumped=0
+RUN final b16 640 amp1 s/it=0.288 step_median=0.076 reserved it0=4.68 it30=5.68 last=5.68 peak max=4.34 loss_last=248.844955 dumped=0
+RUN original b16 640 amp1 s/it=0.285 step_median=0.102 reserved it0=5.81 it30=11.72 last=11.72 peak max=5.40 loss_last=248.844955 dumped=0
+RUN fix27435 b32 640 amp1 s/it=0.402 step_median=0.172 reserved it0=9.35 it30=9.37 last=9.62 peak max=8.72 loss_last=498.049591 dumped=0
+RUN final b32 640 amp1 s/it=0.412 step_median=0.148 reserved it0=8.93 it30=8.94 last=8.94 peak max=8.28 loss_last=498.049591 dumped=0
+RUN original b32 640 amp1 s/it=0.454 step_median=0.198 reserved it0=9.71 it30=10.72 last=10.72 peak max=9.31 loss_last=498.049591 dumped=0
+== TRAIN_DONE 2026-12-03T18:36:41+00:00
+RUN original b8 224 amp1 s/it=2.987 step_median=0.038 reserved it0=0.41 it30=0.54 last=0.54 peak max=0.42 loss_last=160.787460 dumped=6
+6
+RUN original b8 224 amp0 s/it=2.183 step_median=0.052 reserved it0=0.55 it30=0.70 last=0.70 peak max=0.56 loss_last=123.075706 dumped=6
+6
+RUN original b1 640 amp1 s/it=3.273 step_median=0.032 reserved it0=0.75 it30=1.04 last=1.04 peak max=0.61 loss_last=20.557590 dumped=6
+6
+RUN original b1 640 amp0 s/it=2.424 step_median=0.036 reserved it0=0.77 it30=1.07 last=1.07 peak max=0.77 loss_last=20.539492 dumped=6
+6
+RUN original b8 320 amp1 s/it=2.081 step_median=0.051 reserved it0=0.91 it30=1.31 last=1.31 peak max=0.93 loss_last=164.528137 dumped=6
+6
+RUN original b8 320 amp0 s/it=3.147 step_median=0.061 reserved it0=1.32 it30=1.72 last=1.72 peak max=1.23 loss_last=139.863647 dumped=6
+6
+== ALL_DONE 2026-12-03T18:39:15+00:00

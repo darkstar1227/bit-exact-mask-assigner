@@ -1,0 +1,19 @@
+{
+ "gpu": "NVIDIA GeForce RTX 5080",
+ "compute_capability": "12.0",
+ "gpu_total_memory_gib": 15.6,
+ "driver": "615.71.09",
+ "cuda_driver": "",
+ "cuda_torch": "12.8",
+ "cudnn": 90701,
+ "torch": "2.7.1+cu128",
+ "ultralytics": "8.4.220",
+ "python": "3.11.18",
+ "numpy": "2.4.6",
+ "os": "Ubuntu 26.04.1 LTS",
+ "kernel": "7.0.0-44-generic",
+ "machine": "x86_64",
+ "cpu_count": 28,
+ "ram_gib": 30.4,
+ "note": "GPU shared with other users' jobs during all runs (see smi logs); unified CPU/GPU memory"
+}

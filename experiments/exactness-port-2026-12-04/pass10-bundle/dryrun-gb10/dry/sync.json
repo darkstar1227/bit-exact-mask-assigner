@@ -1,0 +1,287 @@
+{
+ "meta": {
+  "ultralytics": "8.4.220",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GB10",
+  "patch_sha256_16": "eb84ad6ce01aa76d",
+  "prev_sha256_16": "d0a500d3ec1223e2",
+  "fix_tal_sha256_16": "24b72bb41ff05778",
+  "tal_sha256_16": "f4a1d6efc1220db3"
+ },
+ "summary": {
+  "dense-plain amp0": {
+   "cases": 1,
+   "all_equal": true,
+   "median_stream_syncs": {
+    "original": 5,
+    "fix27435": 5,
+    "prev": 6,
+    "final": 5
+   },
+   "range_stream_syncs": {
+    "original": [
+     5,
+     5
+    ],
+    "fix27435": [
+     5,
+     5
+    ],
+    "prev": [
+     6,
+     6
+    ],
+    "final": [
+     5,
+     5
+    ]
+   },
+   "median_aten": {
+    "original": 1452,
+    "fix27435": 1440,
+    "prev": 1522,
+    "final": 1496
+   },
+   "median_launches": {
+    "original": 305,
+    "fix27435": 302,
+    "prev": 325,
+    "final": 316
+   },
+   "max_item": {
+    "original": 2,
+    "fix27435": 2,
+    "prev": 2,
+    "final": 2
+   },
+   "max_device_syncs": {
+    "original": 1,
+    "fix27435": 1,
+    "prev": 1,
+    "final": 1
+   }
+  },
+  "window amp1": {
+   "cases": 3,
+   "all_equal": true,
+   "median_stream_syncs": {
+    "original": 5,
+    "fix27435": 5,
+    "prev": 13,
+    "final": 5
+   },
+   "range_stream_syncs": {
+    "original": [
+     5,
+     5
+    ],
+    "fix27435": [
+     5,
+     5
+    ],
+    "prev": [
+     13,
+     14
+    ],
+    "final": [
+     5,
+     5
+    ]
+   },
+   "median_aten": {
+    "original": 709,
+    "fix27435": 705,
+    "prev": 902,
+    "final": 836
+   },
+   "median_launches": {
+    "original": 196,
+    "fix27435": 195,
+    "prev": 299,
+    "final": 281
+   },
+   "max_item": {
+    "original": 2,
+    "fix27435": 2,
+    "prev": 18,
+    "final": 6
+   },
+   "max_device_syncs": {
+    "original": 1,
+    "fix27435": 1,
+    "prev": 1,
+    "final": 1
+   }
+  }
+ },
+ "rows": [
+  {
+   "case": "pc/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 196,
+     "aten": 709,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 195,
+     "aten": 705,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 299,
+     "aten": 902,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 281,
+     "aten": 836,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc/call0003.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 196,
+     "aten": 709,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 195,
+     "aten": 705,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 239,
+     "aten": 890,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 281,
+     "aten": 836,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "synth/small_640_b8_amp1",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 258,
+     "aten": 1100,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 256,
+     "aten": 1092,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 349,
+     "aten": 1012,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 332,
+     "aten": 990,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "synth/large_640_b8_amp0",
+   "autocast": false,
+   "route": "dense-plain",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 305,
+     "aten": 1452,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 302,
+     "aten": 1440,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 325,
+     "aten": 1522,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 1496,
+     "item": 2
+    }
+   }
+  }
+ ]
+}

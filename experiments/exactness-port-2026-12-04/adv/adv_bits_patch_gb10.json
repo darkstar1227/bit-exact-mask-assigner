@@ -1,0 +1,987 @@
+{
+ "calls": 1680,
+ "mismatches": [],
+ "routes": {},
+ "errors": [],
+ "meta": {
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "heads": [],
+  "patch": {
+   "path": "<HOME>/emia-port-2026-12-04/code/pair_overlaps_patch.py",
+   "sha256": "eb84ad6ce01aa76d2d6298000f5f3e638b29e82b29ba52ff65ae0c7cf7e37fd0"
+  },
+  "gpu": "NVIDIA GB10",
+  "seconds": 1316
+ },
+ "syncs": {
+  "rows-120x300/fp32": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "rows-120x300/amp": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "dense-G80/fp32": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "dense-G80/amp": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "crop-160-b8/fp32": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "crop-160-b8/amp": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "crop-mixed-G100/fp32": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "crop-mixed-G100/amp": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "k2-above/fp32": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "k2-above/amp": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "rect-2048/fp32": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "rect-2048/amp": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "chunks-256/fp32": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  },
+  "chunks-256/amp": {
+   "main": [
+    "main",
+    5
+   ],
+   "patch:auto": [
+    null,
+    5
+   ],
+   "patch:auto:b14": [
+    null,
+    5
+   ],
+   "patch:auto:b23": [
+    null,
+    5
+   ],
+   "patch:auto:i64": [
+    null,
+    5
+   ],
+   "patch:dense": [
+    null,
+    5
+   ],
+   "patch:dense:b14": [
+    null,
+    5
+   ],
+   "patch:dense:b23": [
+    null,
+    5
+   ],
+   "patch:dense:i64": [
+    null,
+    5
+   ],
+   "patch:window": [
+    null,
+    5
+   ],
+   "patch:window:b14": [
+    null,
+    5
+   ],
+   "patch:window:b23": [
+    null,
+    5
+   ],
+   "patch:window:i64": [
+    null,
+    5
+   ]
+  }
+ },
+ "peak_mib": {
+  "rows-120x300/fp32": {
+   "main": 19.8,
+   "patch:auto": 19.8,
+   "patch:auto:b14": 19.8,
+   "patch:auto:b23": 19.8,
+   "patch:auto:i64": 19.8,
+   "patch:dense": 19.8,
+   "patch:dense:b14": 19.8,
+   "patch:dense:b23": 19.8,
+   "patch:dense:i64": 19.8,
+   "patch:window": 20.0,
+   "patch:window:b14": 20.0,
+   "patch:window:b23": 20.0,
+   "patch:window:i64": 20.0
+  },
+  "rows-120x300/amp": {
+   "main": 18.7,
+   "patch:auto": 18.7,
+   "patch:auto:b14": 18.7,
+   "patch:auto:b23": 18.7,
+   "patch:auto:i64": 18.7,
+   "patch:dense": 18.7,
+   "patch:dense:b14": 18.7,
+   "patch:dense:b23": 18.7,
+   "patch:dense:i64": 18.7,
+   "patch:window": 18.9,
+   "patch:window:b14": 18.9,
+   "patch:window:b23": 18.9,
+   "patch:window:i64": 18.9
+  },
+  "dense-G80/fp32": {
+   "main": 30.7,
+   "patch:auto": 30.8,
+   "patch:auto:b14": 30.8,
+   "patch:auto:b23": 30.8,
+   "patch:auto:i64": 30.8,
+   "patch:dense": 30.8,
+   "patch:dense:b14": 30.8,
+   "patch:dense:b23": 30.8,
+   "patch:dense:i64": 30.8,
+   "patch:window": 107.0,
+   "patch:window:b14": 33.3,
+   "patch:window:b23": 33.5,
+   "patch:window:i64": 163.9
+  },
+  "dense-G80/amp": {
+   "main": 26.5,
+   "patch:auto": 26.5,
+   "patch:auto:b14": 26.5,
+   "patch:auto:b23": 26.5,
+   "patch:auto:i64": 26.5,
+   "patch:dense": 26.5,
+   "patch:dense:b14": 26.5,
+   "patch:dense:b23": 26.5,
+   "patch:dense:i64": 26.5,
+   "patch:window": 107.0,
+   "patch:window:b14": 24.1,
+   "patch:window:b23": 24.1,
+   "patch:window:i64": 163.9
+  },
+  "crop-160-b8/fp32": {
+   "main": 226.2,
+   "patch:auto": 207.6,
+   "patch:auto:b14": 207.6,
+   "patch:auto:b23": 207.6,
+   "patch:auto:i64": 207.7,
+   "patch:dense": 226.2,
+   "patch:dense:b14": 226.2,
+   "patch:dense:b23": 226.2,
+   "patch:dense:i64": 226.2,
+   "patch:window": 207.6,
+   "patch:window:b14": 207.6,
+   "patch:window:b23": 207.6,
+   "patch:window:i64": 207.7
+  },
+  "crop-160-b8/amp": {
+   "main": 144.6,
+   "patch:auto": 130.2,
+   "patch:auto:b14": 130.2,
+   "patch:auto:b23": 130.2,
+   "patch:auto:i64": 130.3,
+   "patch:dense": 129.9,
+   "patch:dense:b14": 129.9,
+   "patch:dense:b23": 129.9,
+   "patch:dense:i64": 129.9,
+   "patch:window": 130.2,
+   "patch:window:b14": 130.2,
+   "patch:window:b23": 130.2,
+   "patch:window:i64": 130.3
+  },
+  "crop-mixed-G100/fp32": {
+   "main": 248.8,
+   "patch:auto": 248.9,
+   "patch:auto:b14": 248.9,
+   "patch:auto:b23": 248.9,
+   "patch:auto:i64": 248.9,
+   "patch:dense": 248.8,
+   "patch:dense:b14": 248.8,
+   "patch:dense:b23": 248.8,
+   "patch:dense:i64": 248.8,
+   "patch:window": 305.0,
+   "patch:window:b14": 217.4,
+   "patch:window:b23": 217.4,
+   "patch:window:i64": 353.0
+  },
+  "crop-mixed-G100/amp": {
+   "main": 173.9,
+   "patch:auto": 174.0,
+   "patch:auto:b14": 174.0,
+   "patch:auto:b23": 174.0,
+   "patch:auto:i64": 174.0,
+   "patch:dense": 173.9,
+   "patch:dense:b14": 173.9,
+   "patch:dense:b23": 173.9,
+   "patch:dense:i64": 173.9,
+   "patch:window": 207.0,
+   "patch:window:b14": 125.8,
+   "patch:window:b23": 125.8,
+   "patch:window:i64": 260.0
+  },
+  "k2-above/fp32": {
+   "main": 161.7,
+   "patch:auto": 146.0,
+   "patch:auto:b14": 146.0,
+   "patch:auto:b23": 146.0,
+   "patch:auto:i64": 146.1,
+   "patch:dense": 161.7,
+   "patch:dense:b14": 161.7,
+   "patch:dense:b23": 161.7,
+   "patch:dense:i64": 161.7,
+   "patch:window": 146.0,
+   "patch:window:b14": 146.0,
+   "patch:window:b23": 146.0,
+   "patch:window:i64": 146.1
+  },
+  "k2-above/amp": {
+   "main": 101.9,
+   "patch:auto": 89.9,
+   "patch:auto:b14": 89.9,
+   "patch:auto:b23": 89.9,
+   "patch:auto:i64": 90.0,
+   "patch:dense": 89.5,
+   "patch:dense:b14": 89.5,
+   "patch:dense:b23": 89.5,
+   "patch:dense:i64": 89.5,
+   "patch:window": 89.9,
+   "patch:window:b14": 89.9,
+   "patch:window:b23": 89.9,
+   "patch:window:i64": 90.0
+  },
+  "rect-2048/fp32": {
+   "main": 66.0,
+   "patch:auto": 66.0,
+   "patch:auto:b14": 66.0,
+   "patch:auto:b23": 66.0,
+   "patch:auto:i64": 66.0,
+   "patch:dense": 66.0,
+   "patch:dense:b14": 66.0,
+   "patch:dense:b23": 66.0,
+   "patch:dense:i64": 66.0,
+   "patch:window": 153.9,
+   "patch:window:b14": 70.0,
+   "patch:window:b23": 70.0,
+   "patch:window:i64": 286.1
+  },
+  "rect-2048/amp": {
+   "main": 50.0,
+   "patch:auto": 50.0,
+   "patch:auto:b14": 50.0,
+   "patch:auto:b23": 50.0,
+   "patch:auto:i64": 50.0,
+   "patch:dense": 50.0,
+   "patch:dense:b14": 50.0,
+   "patch:dense:b23": 50.0,
+   "patch:dense:i64": 50.0,
+   "patch:window": 149.1,
+   "patch:window:b14": 54.0,
+   "patch:window:b23": 54.0,
+   "patch:window:i64": 286.1
+  },
+  "chunks-256/fp32": {
+   "main": 948.8,
+   "patch:auto": 948.9,
+   "patch:auto:b14": 948.9,
+   "patch:auto:b23": 948.9,
+   "patch:auto:i64": 948.9,
+   "patch:dense": 948.8,
+   "patch:dense:b14": 948.8,
+   "patch:dense:b23": 948.8,
+   "patch:dense:i64": 948.8,
+   "patch:window": 624.5,
+   "patch:window:b14": 572.5,
+   "patch:window:b23": 573.8,
+   "patch:window:i64": 736.7
+  },
+  "chunks-256/amp": {
+   "main": 709.8,
+   "patch:auto": 576.9,
+   "patch:auto:b14": 576.9,
+   "patch:auto:b23": 576.9,
+   "patch:auto:i64": 576.9,
+   "patch:dense": 576.7,
+   "patch:dense:b14": 576.7,
+   "patch:dense:b23": 576.7,
+   "patch:dense:i64": 576.7,
+   "patch:window": 385.4,
+   "patch:window:b14": 364.7,
+   "patch:window:b23": 365.9,
+   "patch:window:i64": 496.7
+  }
+ }
+}

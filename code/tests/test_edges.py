@@ -173,10 +173,10 @@ def random_cases():
         (torch.float16, torch.float32, torch.bool, 6, 2048),  # FP16 at the largest supported grid side
         (torch.bfloat16, torch.float32, torch.bool, 300, 64),  # BF16 grid side > 256: must fall back
     ]
-    saved = P._DENSE_PX
+    saved = P._FORCE_ROUTE
     try:
-        for route, thr in (("window", -(1 << 62)), ("dense", 1 << 62)):
-            P._DENSE_PX = thr
+        for route in ("window", "dense"):
+            P._FORCE_ROUTE = route
             for k, (bdt, pdt, gdt, H, W) in enumerate(combos):
                 for seed in range(3):
                     obj, args = random_call(
@@ -185,8 +185,8 @@ def random_cases():
                     name = f"random {route}: box {str(bdt)[6:]}, proto {str(pdt)[6:]}, gt {str(gdt)[6:]}, {H}x{W}, seed {seed}"
                     check(name, obj, args)
         # BF16 boxes scaled by a BF16 mask_scale of 0.3: the scaled boxes round in BF16 before cropping
-        for route, thr in (("window", -(1 << 62)), ("dense", 1 << 62)):
-            P._DENSE_PX = thr
+        for route in ("window", "dense"):
+            P._FORCE_ROUTE = route
             for seed in range(3):
                 obj, args = random_call(900 + seed, 3, 4, 60, 64, 64, 8, torch.bfloat16, torch.float32, torch.bool)
                 args = list(args)
@@ -194,13 +194,13 @@ def random_cases():
                 args[6] = torch.full((3, 4), 0.3, dtype=torch.bfloat16)
                 check(f"random {route}: bf16 box, bf16 mask_scale 0.3, seed {seed}", obj, tuple(args))
         # default floating dtype changed to FP64 (the window buffers must not follow it)
-        P._DENSE_PX = -(1 << 62)
+        P._FORCE_ROUTE = "window"
         torch.set_default_dtype(torch.float64)
         obj, args = random_call(7, 2, 3, 40, 40, 56, 8, torch.float32, torch.float32, torch.bool)
         check("random window: default dtype float64", obj, args)
     finally:
         torch.set_default_dtype(torch.float32)
-        P._DENSE_PX = saved
+        P._FORCE_ROUTE = saved
 
 
 if __name__ == "__main__":

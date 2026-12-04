@@ -1,0 +1,2 @@
+call0000.pt window pairs 19652 original: 71.40/75.17ms 1207MiB eq=True fix27435: 36.82/47.42ms 351MiB eq=True patch: 18.75/18.93ms 268MiB eq=True
+call0003.pt window pairs 35553 original: 11.30/11.44ms 691MiB eq=True fix27435: 6.88/7.15ms 199MiB eq=True patch: 5.06/5.19ms 182MiB eq=True

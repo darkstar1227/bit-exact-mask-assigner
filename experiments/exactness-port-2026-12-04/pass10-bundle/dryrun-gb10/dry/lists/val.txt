@@ -1,0 +1,16 @@
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000579900.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000579902.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000579970.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000580197.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000580294.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000580410.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000580418.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000580757.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581062.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581100.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581206.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581317.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581357.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581482.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581615.jpg
+<HOME>/emia-coco-2026-12-01/coco/images/val2017/000000581781.jpg

@@ -1,0 +1,13 @@
+OK dl/val2017.zip
+OK dl/coco2017labels-segments.zip
+OK dl/yolo26n-seg.pt
+OK dl/yolo26s-seg.pt
+OK dl/yolo26m-seg.pt
+ionice: failed to execute unzip: No such file or directory
+ionice: failed to execute unzip: No such file or directory
+ls: cannot access 'coco/images/val2017': No such file or directory
+ls: cannot access 'coco/labels/val2017': No such file or directory
+images 0 labels 0
+FETCH_DONE
+extracted with zipfile: images 5000 labels 4952
+FETCH_DONE_2

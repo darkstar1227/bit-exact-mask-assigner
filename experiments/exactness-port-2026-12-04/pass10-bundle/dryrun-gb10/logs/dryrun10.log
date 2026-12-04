@@ -1,0 +1,31 @@
+== prep 2026-12-04T02:15:03+08:00
+   rc=0 
+== percall 2026-12-04T02:15:03+08:00
+   rc=0 PERCALL {"model": "yolo26n-seg.pt", "imgsz": 640, "batch": 8, "amp": 1, "calls": 6, "train_calls": 4, "val_calls": 2, "autocast_calls": 6, "mismatch_fix": 0, "mismatch_patch": 0, "fallback_calls": 0, "nan_calls": 0, "routes": {"window": 6}, "pairs_max": 35553, "gt_slots_max": 38, "dumped": 2, "secon
+   calls 6 routes {'window': 6} bits_min [27] eq_patch True eq_fix True supported True
+== replay 2026-12-04T02:15:22+08:00
+   rc=0 call0000.pt window pairs 19652 original: 71.40/75.17ms 1207MiB eq=True fix27435: 36.82/47.42ms 351MiB eq=True patch: 18.75/18.93ms 268MiB eq=True
+call0003.pt window pairs 35553 original: 11.30/11.44ms 691MiB eq=True fix27435: 6.88/7.15ms 199MiB eq=True patch: 5.06/5.19ms 182MiB eq=True
+== e2e_patch 2026-12-04T02:15:27+08:00
+   rc=0 ARM patch ultralytics 8.4.220 tal.py sha256 f4a1d6efc1220db304b144da0e8e481e7499935033388923e2eeffffaa93dd09 pair_overlaps from pair_overlaps_patch
+FINAL {"arm": "patch", "final_val": {"box_map50": 0.6417518511195878, "box_map": 0.45524370114104007, "mask_map50": 0.5581326677945878, "mask_map": 0.3717123272428965}, "s_per_it_median": 2.7417005943134427, "reserved_first_mib": 2094.0, "patch_fallback_calls": 0, "reserved_last_mib": 2108.0, "train
+== e2e_fix 2026-12-04T02:15:44+08:00
+   rc=0 ARM fix ultralytics 8.4.220 tal.py sha256 24b72bb41ff05778257542abd13a1a889550b88c1a85df14bf2b6f2381bcbf6d pair_overlaps from ultralytics.utils.tal
+FINAL {"arm": "fix", "final_val": {"box_map50": 0.6417518511195878, "box_map": 0.45524370114104007, "mask_map50": 0.5581326677945878, "mask_map": 0.3717123272428965}, "s_per_it_median": 3.456099315546453, "reserved_first_mib": 2164.0, "patch_fallback_calls": null, "reserved_last_mib": 2178.0, "train
+== syn 2026-12-04T02:15:59+08:00
+   rc=0 small   b8 640 t27 amp1 bool eq OK | original:79.9ms,1313M fix27435:50.5ms,604M final:16.7ms,268M
+large   b8 640 t27 amp1 bool eq OK | original:47.3ms,1420M fix27435:26.7ms,779M final:20.0ms,553M
+== syn_prev 2026-12-04T02:16:05+08:00
+   rc=0 small   b8 640 t27 amp0 bool eq OK | original:93.9ms,1313M fix27435:60.8ms,757M final:40.4ms,804M
+== sync 2026-12-04T02:16:11+08:00
+   rc=0 synth/large_640_b8_amp0                  amp=0 route=dense-plain    eq=True syncs original=5 fix27435=5 prev=6 final=5 | aten original=1452 fix27435=1440 prev=1522 final=1496
+SUMMARY dense-plain amp0 {"cases": 1, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 6, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [6, 6], "final": [5, 5]}, "median_aten": {"original": 1452, "fix27435": 1440, "prev": 1522, "f
+SUMMARY window amp1 {"cases": 3, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 13, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [13, 14], "final": [5, 5]}, "median_aten": {"original": 709, "fix27435": 705, "prev": 902, "final"
+== rf_final 2026-12-04T02:16:20+08:00
+   rc=0 RUN final b8 640 amp1 s/it=1.792 step_median=0.461 reserved it0=2.44 it30=2.68 last=2.68 peak max=2.31 loss_last=162.415375 dumped=0
+== rf_capture 2026-12-04T02:16:30+08:00
+   rc=0 RUN original b8 224 amp1 s/it=1.497 step_median=0.061 reserved it0=0.49 it30=0.62 last=0.62 peak max=0.44 loss_last=158.099869 dumped=2
+== rf_replay 2026-12-04T02:16:39+08:00
+   rc=0 call0000.pt dense-rowblock pairs 16600 original: 3.56/3.75ms 177MiB eq=True fix27435: 2.33/2.41ms 58MiB eq=True patch: 2.07/2.12ms 45MiB eq=True
+call0001.pt dense-rowblock pairs 16600 original: 3.89/10.55ms 142MiB eq=True fix27435: 2.72/5.16ms 47MiB eq=True patch: 2.75/5.94ms 36MiB eq=True
+== DRYRUN10_DONE 2026-12-04T02:16:44+08:00

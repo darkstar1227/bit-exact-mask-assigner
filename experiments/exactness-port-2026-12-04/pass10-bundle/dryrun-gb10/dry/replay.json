@@ -1,0 +1,100 @@
+[
+ {
+  "file": "call0000.pt",
+  "phase": "train",
+  "topk": 10,
+  "bs": 8,
+  "n_max_boxes": 38,
+  "gt_slots": 38,
+  "grid": [
+   160,
+   160
+  ],
+  "pairs": 19652,
+  "autocast": true,
+  "route": "window",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 71.39552307128906,
+   "fix27435": 36.82329559326172,
+   "patch": 18.749631881713867
+  },
+  "median_ms": {
+   "original": 75.17294692993164,
+   "fix27435": 47.424015045166016,
+   "patch": 18.934399604797363
+  },
+  "peak_mib": {
+   "original": 1207.10107421875,
+   "fix27435": 350.97607421875,
+   "patch": 267.52783203125
+  },
+  "smi_before": {
+   "apps": "3516081, 318 MiB; 474633, 3196 MiB; 31948, 3106 MiB; 562259, 11610 MiB; 565843, 1710 MiB",
+   "gpu": "95 %, 67, 46.72 W"
+  },
+  "smi_after": {
+   "apps": "3516081, 318 MiB; 474633, 3196 MiB; 31948, 3106 MiB; 562259, 11610 MiB; 565843, 566 MiB",
+   "gpu": "96 %, 68, 44.32 W"
+  }
+ },
+ {
+  "file": "call0003.pt",
+  "phase": "train",
+  "topk": 7,
+  "bs": 8,
+  "n_max_boxes": 18,
+  "gt_slots": 18,
+  "grid": [
+   160,
+   160
+  ],
+  "pairs": 35553,
+  "autocast": true,
+  "route": "window",
+  "route_counts": {
+   "crop": 0,
+   "bmm": 0,
+   "rep": 2,
+   "bits_min": 27
+  },
+  "equal": {
+   "original": true,
+   "fix27435": true,
+   "patch": true
+  },
+  "min_ms": {
+   "original": 11.298272132873535,
+   "fix27435": 6.880864143371582,
+   "patch": 5.0647358894348145
+  },
+  "median_ms": {
+   "original": 11.439167976379395,
+   "fix27435": 7.152320146560669,
+   "patch": 5.188976049423218
+  },
+  "peak_mib": {
+   "original": 690.91943359375,
+   "fix27435": 199.2314453125,
+   "patch": 181.87890625
+  },
+  "smi_before": {
+   "apps": "3516081, 318 MiB; 474633, 3196 MiB; 31948, 3106 MiB; 562259, 11610 MiB; 565843, 1062 MiB",
+   "gpu": "96 %, 68, 42.37 W"
+  },
+  "smi_after": {
+   "apps": "3516081, 318 MiB; 474633, 3196 MiB; 31948, 3106 MiB; 562259, 11610 MiB; 565843, 490 MiB",
+   "gpu": "96 %, 67, 36.55 W"
+  }
+ }
+]

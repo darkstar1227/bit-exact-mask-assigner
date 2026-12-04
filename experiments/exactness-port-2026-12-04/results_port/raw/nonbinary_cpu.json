@@ -1,0 +1,872 @@
+{
+ "summary": {
+  "ultralytics": "8.4.226",
+  "torch": "2.14.1+cu130",
+  "device": "cpu",
+  "new_sha16": "eb84ad6ce01aa76d",
+  "control_sha16": "f8a4925191846fda",
+  "runs": 36,
+  "new_mismatches": 0,
+  "nonbool_supported_new": 0,
+  "bool_routes_new": [
+   [
+    "dense_160",
+    false,
+    "plain-dense/none"
+   ],
+   [
+    "rowblock_160",
+    false,
+    "plain-dense/none"
+   ],
+   [
+    "window_320",
+    false,
+    "+window"
+   ]
+  ],
+  "control_differs_on": [
+   [
+    "window_320",
+    false,
+    "float_0to1"
+   ],
+   [
+    "window_320",
+    false,
+    "uint8_0_255"
+   ]
+  ],
+  "mem": []
+ },
+ "records": [
+  {
+   "setting": "dense_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "bool",
+   "dtype": "torch.bool",
+   "supported_new": true,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_01",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float16_01",
+   "dtype": "torch.float16",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float32_01",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float_0to1",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_0_255",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "bool",
+   "dtype": "torch.bool",
+   "supported_new": true,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_01",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float16_01",
+   "dtype": "torch.float16",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float32_01",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float_0to1",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "dense_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_0_255",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "bool",
+   "dtype": "torch.bool",
+   "supported_new": true,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_01",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float16_01",
+   "dtype": "torch.float16",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float32_01",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float_0to1",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_0_255",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "bool",
+   "dtype": "torch.bool",
+   "supported_new": true,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_01",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float16_01",
+   "dtype": "torch.float16",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float32_01",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float_0to1",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "rowblock_160",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_0_255",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "plain-dense/none",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 141
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "bool",
+   "dtype": "torch.bool",
+   "supported_new": true,
+   "route_new": "+window",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_01",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float16_01",
+   "dtype": "torch.float16",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float32_01",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float_0to1",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": false,
+    "elements_differ": 603,
+    "bits_differ": 7537,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 0,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_0_255",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": false,
+    "elements_differ": 603,
+    "bits_differ": 6817,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "bool",
+   "dtype": "torch.bool",
+   "supported_new": true,
+   "route_new": "+window",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_01",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float16_01",
+   "dtype": "torch.float16",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float32_01",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "float_0to1",
+   "dtype": "torch.float32",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": false,
+    "elements_differ": 603,
+    "bits_differ": 7469,
+    "elements": 603
+   }
+  },
+  {
+   "setting": "window_320",
+   "seed": 1,
+   "device": "cpu",
+   "amp": false,
+   "masks": "uint8_0_255",
+   "dtype": "torch.uint8",
+   "supported_new": false,
+   "route_new": "plain-dense/none",
+   "route_control": "+window",
+   "new": {
+    "equal": true,
+    "elements_differ": 0,
+    "bits_differ": 0,
+    "elements": 603
+   },
+   "control": {
+    "equal": false,
+    "elements_differ": 603,
+    "bits_differ": 6708,
+    "elements": 603
+   }
+  }
+ ]
+}

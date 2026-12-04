@@ -1,0 +1,4811 @@
+{
+ "meta": {
+  "ultralytics": "8.4.220",
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "patch_sha256_16": "eb84ad6ce01aa76d",
+  "prev_sha256_16": "d0a500d3ec1223e2",
+  "fix_tal_sha256_16": "24b72bb41ff05778",
+  "tal_sha256_16": "f4a1d6efc1220db3"
+ },
+ "summary": {
+  "dense-plain amp0": {
+   "cases": 2,
+   "all_equal": true,
+   "median_stream_syncs": {
+    "original": 5.0,
+    "fix27435": 5.0,
+    "prev": 6.0,
+    "final": 5.0
+   },
+   "range_stream_syncs": {
+    "original": [
+     5,
+     5
+    ],
+    "fix27435": [
+     5,
+     5
+    ],
+    "prev": [
+     6,
+     6
+    ],
+    "final": [
+     5,
+     5
+    ]
+   },
+   "median_aten": {
+    "original": 1161.0,
+    "fix27435": 1153.0,
+    "prev": 1241.0,
+    "final": 1180.0
+   },
+   "median_launches": {
+    "original": 254.0,
+    "fix27435": 252.0,
+    "prev": 275.0,
+    "final": 259.0
+   },
+   "max_item": {
+    "original": 2,
+    "fix27435": 2,
+    "prev": 2,
+    "final": 2
+   },
+   "max_device_syncs": {
+    "original": 1,
+    "fix27435": 1,
+    "prev": 1,
+    "final": 1
+   }
+  },
+  "dense-plain amp1": {
+   "cases": 1,
+   "all_equal": true,
+   "median_stream_syncs": {
+    "original": 5,
+    "fix27435": 5,
+    "prev": 6,
+    "final": 5
+   },
+   "range_stream_syncs": {
+    "original": [
+     5,
+     5
+    ],
+    "fix27435": [
+     5,
+     5
+    ],
+    "prev": [
+     6,
+     6
+    ],
+    "final": [
+     5,
+     5
+    ]
+   },
+   "median_aten": {
+    "original": 760,
+    "fix27435": 756,
+    "prev": 842,
+    "final": 753
+   },
+   "median_launches": {
+    "original": 192,
+    "fix27435": 191,
+    "prev": 214,
+    "final": 191
+   },
+   "max_item": {
+    "original": 2,
+    "fix27435": 2,
+    "prev": 2,
+    "final": 2
+   },
+   "max_device_syncs": {
+    "original": 1,
+    "fix27435": 1,
+    "prev": 1,
+    "final": 1
+   }
+  },
+  "dense-rowblock amp1": {
+   "cases": 5,
+   "all_equal": true,
+   "median_stream_syncs": {
+    "original": 5,
+    "fix27435": 5,
+    "prev": 7,
+    "final": 5
+   },
+   "range_stream_syncs": {
+    "original": [
+     5,
+     5
+    ],
+    "fix27435": [
+     5,
+     5
+    ],
+    "prev": [
+     7,
+     14
+    ],
+    "final": [
+     5,
+     5
+    ]
+   },
+   "median_aten": {
+    "original": 1570,
+    "fix27435": 1566,
+    "prev": 611,
+    "final": 514
+   },
+   "median_launches": {
+    "original": 315,
+    "fix27435": 314,
+    "prev": 192,
+    "final": 168
+   },
+   "max_item": {
+    "original": 2,
+    "fix27435": 2,
+    "prev": 18,
+    "final": 5
+   },
+   "max_device_syncs": {
+    "original": 1,
+    "fix27435": 1,
+    "prev": 1,
+    "final": 1
+   }
+  },
+  "window amp0": {
+   "cases": 45,
+   "all_equal": true,
+   "median_stream_syncs": {
+    "original": 5,
+    "fix27435": 5,
+    "prev": 13,
+    "final": 5
+   },
+   "range_stream_syncs": {
+    "original": [
+     5,
+     5
+    ],
+    "fix27435": [
+     5,
+     5
+    ],
+    "prev": [
+     6,
+     13
+    ],
+    "final": [
+     5,
+     5
+    ]
+   },
+   "median_aten": {
+    "original": 1163,
+    "fix27435": 1155,
+    "prev": 947,
+    "final": 862
+   },
+   "median_launches": {
+    "original": 253,
+    "fix27435": 251,
+    "prev": 317,
+    "final": 318
+   },
+   "max_item": {
+    "original": 2,
+    "fix27435": 2,
+    "prev": 3,
+    "final": 10
+   },
+   "max_device_syncs": {
+    "original": 1,
+    "fix27435": 1,
+    "prev": 1,
+    "final": 1
+   }
+  },
+  "window amp1": {
+   "cases": 55,
+   "all_equal": true,
+   "median_stream_syncs": {
+    "original": 5,
+    "fix27435": 5,
+    "prev": 13,
+    "final": 5
+   },
+   "range_stream_syncs": {
+    "original": [
+     5,
+     5
+    ],
+    "fix27435": [
+     5,
+     5
+    ],
+    "prev": [
+     13,
+     14
+    ],
+    "final": [
+     5,
+     5
+    ]
+   },
+   "median_aten": {
+    "original": 1168,
+    "fix27435": 1160,
+    "prev": 959,
+    "final": 880
+   },
+   "median_launches": {
+    "original": 252,
+    "fix27435": 250,
+    "prev": 334,
+    "final": 329
+   },
+   "max_item": {
+    "original": 2,
+    "fix27435": 2,
+    "prev": 18,
+    "final": 12
+   },
+   "max_device_syncs": {
+    "original": 1,
+    "fix27435": 1,
+    "prev": 1,
+    "final": 1
+   }
+  }
+ },
+ "rows": [
+  {
+   "case": "pc_m_1280_b8_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 440,
+     "aten": 2792,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 438,
+     "aten": 2784,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 308,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_1280_b8_amp1/call0011.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 267,
+     "aten": 1566,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 266,
+     "aten": 1562,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 296,
+     "aten": 867,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_1280_b8_amp1/call0022.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 391,
+     "aten": 2796,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 389,
+     "aten": 2788,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 308,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_1280_b8_amp1/call0033.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 614,
+     "aten": 4018,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 611,
+     "aten": 4006,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 336,
+     "aten": 1046,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 338,
+     "aten": 979,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "pc_m_1280_b8_amp1/call0044.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 845,
+     "aten": 5236,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 841,
+     "aten": 5220,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 374,
+     "aten": 1133,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 408,
+     "aten": 1151,
+     "item": 10
+    }
+   }
+  },
+  {
+   "case": "pc_m_1280_b8_amp1/call0055.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 391,
+     "aten": 2796,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 389,
+     "aten": 2788,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 308,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp0/call0000.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 202,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 201,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 224,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 287,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp0/call0005.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp0/call0010.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp0/call0015.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp0/call0020.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp0/call0025.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp1/call0005.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp1/call0010.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 343,
+     "aten": 952,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 357,
+     "aten": 934,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp1/call0015.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp1/call0020.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b16_amp1/call0025.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 343,
+     "aten": 952,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 357,
+     "aten": 934,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp0/call0000.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 747,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 743,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp0/call0011.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp0/call0022.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 318,
+     "aten": 869,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp0/call0033.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp0/call0044.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 202,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 201,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 862,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 287,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp0/call0055.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 752,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 748,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp1/call0011.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp1/call0022.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp1/call0033.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp1/call0044.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 202,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 201,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 867,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 287,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_m_640_b8_amp1/call0055.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b16_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 871,
+     "aten": 6470,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 866,
+     "aten": 6450,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 433,
+     "aten": 1310,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 536,
+     "aten": 1448,
+     "item": 12
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b16_amp1/call0005.pt",
+   "autocast": true,
+   "route": "dense-rowblock",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 315,
+     "aten": 1570,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 1566,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 7,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 611,
+     "item": 4
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 168,
+     "aten": 514,
+     "item": 3
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b16_amp1/call0010.pt",
+   "autocast": true,
+   "route": "dense-rowblock",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 315,
+     "aten": 1570,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 1566,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 7,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 611,
+     "item": 4
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 168,
+     "aten": 514,
+     "item": 3
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b16_amp1/call0015.pt",
+   "autocast": true,
+   "route": "dense-rowblock",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 315,
+     "aten": 1570,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 1566,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 7,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 611,
+     "item": 4
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 168,
+     "aten": 514,
+     "item": 3
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b16_amp1/call0020.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 524,
+     "aten": 4022,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 521,
+     "aten": 4010,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 354,
+     "aten": 1046,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 378,
+     "aten": 1046,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b16_amp1/call0025.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 524,
+     "aten": 4022,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 521,
+     "aten": 4010,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 384,
+     "aten": 1143,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 436,
+     "aten": 1178,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp0/call0000.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 392,
+     "aten": 2791,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 390,
+     "aten": 2783,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 340,
+     "aten": 936,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp0/call0011.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 392,
+     "aten": 2791,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 390,
+     "aten": 2783,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 340,
+     "aten": 936,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp0/call0022.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 700,
+     "aten": 5243,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 696,
+     "aten": 5227,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 376,
+     "aten": 1128,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 410,
+     "aten": 1146,
+     "item": 10
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp0/call0033.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 392,
+     "aten": 2791,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 390,
+     "aten": 2783,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 340,
+     "aten": 936,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp0/call0044.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 526,
+     "aten": 4017,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 523,
+     "aten": 4005,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 386,
+     "aten": 1138,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 411,
+     "aten": 1108,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp0/call0055.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 517,
+     "aten": 4017,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 514,
+     "aten": 4005,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 338,
+     "aten": 1041,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 371,
+     "aten": 1041,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 391,
+     "aten": 2796,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 389,
+     "aten": 2788,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 339,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp1/call0011.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 391,
+     "aten": 2796,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 389,
+     "aten": 2788,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 339,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp1/call0022.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 698,
+     "aten": 5248,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 694,
+     "aten": 5232,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 374,
+     "aten": 1133,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 408,
+     "aten": 1151,
+     "item": 10
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp1/call0033.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 391,
+     "aten": 2796,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 389,
+     "aten": 2788,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 339,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp1/call0044.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 524,
+     "aten": 4022,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 521,
+     "aten": 4010,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 354,
+     "aten": 1046,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 378,
+     "aten": 1046,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "pc_n_1280_b8_amp1/call0055.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 515,
+     "aten": 4022,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 512,
+     "aten": 4010,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 336,
+     "aten": 1046,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 369,
+     "aten": 1046,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp0/call0000.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 349,
+     "aten": 936,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp0/call0005.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 318,
+     "aten": 869,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp0/call0010.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 344,
+     "aten": 947,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 358,
+     "aten": 929,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp0/call0015.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 318,
+     "aten": 869,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp0/call0020.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 349,
+     "aten": 936,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp0/call0025.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 344,
+     "aten": 947,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 358,
+     "aten": 929,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp1/call0005.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp1/call0010.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 343,
+     "aten": 952,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 357,
+     "aten": 934,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp1/call0015.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp1/call0020.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b16_amp1/call0025.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 343,
+     "aten": 952,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 357,
+     "aten": 934,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp0/call0000.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 747,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 743,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp0/call0011.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp0/call0022.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 318,
+     "aten": 869,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp0/call0033.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp0/call0044.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 202,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 201,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 862,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 287,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp0/call0055.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 752,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 748,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp1/call0011.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp1/call0022.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp1/call0033.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp1/call0044.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 202,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 201,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 867,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 287,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_n_640_b8_amp1/call0055.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp0/call0000.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 349,
+     "aten": 936,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp0/call0005.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 318,
+     "aten": 869,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp0/call0010.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 344,
+     "aten": 947,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 358,
+     "aten": 929,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp0/call0015.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 318,
+     "aten": 869,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp0/call0020.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 349,
+     "aten": 936,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp0/call0025.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 344,
+     "aten": 947,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 327,
+     "aten": 862,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp1/call0005.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp1/call0010.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 343,
+     "aten": 952,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 357,
+     "aten": 934,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp1/call0015.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp1/call0020.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 348,
+     "aten": 941,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b16_amp1/call0025.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 343,
+     "aten": 952,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 326,
+     "aten": 867,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp0/call0000.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 747,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 743,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp0/call0011.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp0/call0022.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 335,
+     "aten": 954,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 318,
+     "aten": 869,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp0/call0033.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp0/call0044.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 202,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 201,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 862,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 287,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp0/call0055.pt",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 215,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 757,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp1/call0000.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 752,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 748,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp1/call0011.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp1/call0022.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 252,
+     "aten": 1168,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 250,
+     "aten": 1160,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 334,
+     "aten": 959,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 874,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp1/call0033.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp1/call0044.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 202,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 201,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 867,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 287,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "pc_s_640_b8_amp1/call0055.pt",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 756,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 752,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 989,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 278,
+     "aten": 762,
+     "item": 4
+    }
+   }
+  },
+  {
+   "case": "synth/small_640_b8_amp1",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 255,
+     "aten": 1181,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1173,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 346,
+     "aten": 965,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 329,
+     "aten": 880,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "synth/mixed_640_b8_amp1",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 303,
+     "aten": 1582,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 300,
+     "aten": 1570,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 368,
+     "aten": 1057,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 392,
+     "aten": 1057,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "synth/large_640_b8_amp1",
+   "autocast": true,
+   "route": "dense-rowblock",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 319,
+     "aten": 1598,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 316,
+     "aten": 1586,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 292,
+     "aten": 1261,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 262,
+     "aten": 978,
+     "item": 5
+    }
+   }
+  },
+  {
+   "case": "synth/medium_640_b8_amp1",
+   "autocast": true,
+   "route": "dense-rowblock",
+   "route_prev": "dense-rowblock",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 193,
+     "aten": 760,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 756,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 14,
+     "device_syncs": 1,
+     "launches": 236,
+     "aten": 993,
+     "item": 18
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 199,
+     "aten": 641,
+     "item": 3
+    }
+   }
+  },
+  {
+   "case": "synth/huge_640_b8_amp1",
+   "autocast": true,
+   "route": "dense-plain",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 192,
+     "aten": 760,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 191,
+     "aten": 756,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 214,
+     "aten": 842,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 191,
+     "aten": 753,
+     "item": 2
+    }
+   }
+  },
+  {
+   "case": "synth/small_1280_b4_amp1",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 852,
+     "aten": 5267,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 848,
+     "aten": 5251,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 381,
+     "aten": 1164,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 384,
+     "aten": 1115,
+     "item": 10
+    }
+   }
+  },
+  {
+   "case": "synth/mixed_1280_b4_amp1",
+   "autocast": true,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 649,
+     "aten": 5249,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 645,
+     "aten": 5233,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 390,
+     "aten": 1151,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 393,
+     "aten": 1102,
+     "item": 10
+    }
+   }
+  },
+  {
+   "case": "synth/small_640_b8_amp0",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 253,
+     "aten": 1163,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 251,
+     "aten": 1155,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 344,
+     "aten": 947,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 327,
+     "aten": 862,
+     "item": 6
+    }
+   }
+  },
+  {
+   "case": "synth/mixed_640_b8_amp0",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 300,
+     "aten": 1555,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 297,
+     "aten": 1543,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 365,
+     "aten": 1030,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 389,
+     "aten": 1030,
+     "item": 8
+    }
+   }
+  },
+  {
+   "case": "synth/large_640_b8_amp0",
+   "autocast": false,
+   "route": "dense-plain",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 317,
+     "aten": 1571,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 314,
+     "aten": 1559,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 337,
+     "aten": 1649,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 328,
+     "aten": 1616,
+     "item": 2
+    }
+   }
+  },
+  {
+   "case": "synth/huge_640_b8_amp0",
+   "autocast": false,
+   "route": "dense-plain",
+   "route_prev": "dense-plain",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 191,
+     "aten": 751,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 190,
+     "aten": 747,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 6,
+     "device_syncs": 1,
+     "launches": 213,
+     "aten": 833,
+     "item": 2
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 190,
+     "aten": 744,
+     "item": 2
+    }
+   }
+  },
+  {
+   "case": "synth/small_1280_b4_amp0",
+   "autocast": false,
+   "route": "window",
+   "route_prev": "window",
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "prev": true,
+    "final": true
+   },
+   "counts": {
+    "original": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 844,
+     "aten": 5231,
+     "item": 2
+    },
+    "fix27435": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 840,
+     "aten": 5215,
+     "item": 2
+    },
+    "prev": {
+     "stream_syncs": 13,
+     "device_syncs": 1,
+     "launches": 373,
+     "aten": 1128,
+     "item": 3
+    },
+    "final": {
+     "stream_syncs": 5,
+     "device_syncs": 1,
+     "launches": 376,
+     "aten": 1079,
+     "item": 10
+    }
+   }
+  }
+ ]
+}

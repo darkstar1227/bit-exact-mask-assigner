@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "ultralytics": "8.4.220",
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "patch_sha256_16": "eb84ad6ce01aa76d",
+  "fix_tal_sha256_16": "24b72bb41ff05778",
+  "tal_sha256_16": "f4a1d6efc1220db3",
+  "rounds": 10
+ },
+ "rows": [
+  {
+   "work": "large",
+   "imgsz": 640,
+   "batch": 16,
+   "tier": 27,
+   "amp": 1,
+   "gt": "bool",
+   "gt_slots": 56,
+   "supported": true,
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "final": true
+   },
+   "ms_min": {
+    "original": 22.806528091430664,
+    "fix27435": 13.585536003112793,
+    "final": 9.312895774841309
+   },
+   "ms_median": {
+    "original": 22.847135543823242,
+    "fix27435": 13.599231719970703,
+    "final": 9.32857608795166
+   },
+   "peak_mib": {
+    "original": 1461.18994140625,
+    "fix27435": 795.7939453125,
+    "final": 580.76416015625
+   }
+  }
+ ]
+}

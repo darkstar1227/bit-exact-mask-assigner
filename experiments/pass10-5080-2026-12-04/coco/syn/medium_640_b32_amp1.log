@@ -1,0 +1,2 @@
+medium  b32 640 t27 amp1 bool eq OK | original:7.5ms,1419M fix27435:4.9ms,422M final:3.4ms,399M
+huge    b32 640 t27 amp1 bool eq OK | original:2.1ms,261M fix27435:1.7ms,198M final:1.7ms,198M

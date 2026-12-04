@@ -1,0 +1,19 @@
+== BASE_START 2026-12-04T02:09:54+08:00 patch eb84ad6ce01aa76d
+== suite_cpu 2026-12-04T02:09:54+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.220", "torch": "2.14.1+cu130", "device": "cpu", "gpu": null, "patch_sha256_16": "eb84ad6ce01aa76d", "runs": 87, "mismatches": 0, "routes": {"plain-dense/none": 69, "+window": 18}, "seconds": 160.9}
+== cancel_cpu 2026-12-04T02:12:36+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.220", "torch": "2.14.1+cu130", "device": "cpu", "gpu": null, "patch_sha256_16": "eb84ad6ce01aa76d", "r5_tal_sha256_16": "555c700eb0336cea", "runs": 15, "final_mismatch": 0, "r5_mismatch": 0, "r5_mismatch_by_tier": {"normal": 0}, "seconds": 10.7}
+== gemm_cpu 2026-12-04T02:12:49+08:00
+   rc=0 
+== suite_cuda 2026-12-04T02:12:50+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.220", "torch": "2.14.1+cu130", "device": "cuda", "gpu": "NVIDIA GB10", "patch_sha256_16": "eb84ad6ce01aa76d", "runs": 522, "mismatches": 0, "routes": {"plain-dense/none": 288, "rowblock": 126, "+window": 108}, "seconds": 168.5}
+== suite_flat 2026-12-04T02:15:41+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.220", "torch": "2.14.1+cu130", "device": "cuda", "gpu": "NVIDIA GB10", "patch_sha256_16": "eb84ad6ce01aa76d", "runs": 6, "mismatches": 0, "routes": {"+window": 6}, "seconds": 51.5}
+== cancel_cuda 2026-12-04T02:16:35+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.220", "torch": "2.14.1+cu130", "device": "cuda", "gpu": "NVIDIA GB10", "patch_sha256_16": "eb84ad6ce01aa76d", "r5_tal_sha256_16": "555c700eb0336cea", "runs": 90, "final_mismatch": 0, "r5_mismatch": 33, "r5_mismatch_by_tier": {"normal": 0, "b23": 15, "b25": 18}, "seconds"
+== gemm_cuda 2026-12-04T02:16:54+08:00
+   rc=0 
+== EXACTNESS_DONE 2026-12-04T02:16:58+08:00
+edges_cpu rc=0 all passed
+edges_cuda rc=0 all passed
+== BASE_DONE 2026-12-04T02:17:12+08:00

@@ -1,0 +1,19 @@
+== MASTER10_START 2026-12-03T18:19:14+00:00 final eb84ad6ce01aa76d prev d0a500d3ec1223e2
+## 2026-12-03T18:19:16+00:00 syn: GPU idle
+syn rc=0
+syn_prev rc=0
+== SYN_ALL_DONE 2026-12-03T18:21:41+00:00
+## 2026-12-03T18:21:41+00:00 rf: GPU idle
+rf rc=0
+== RF_ALL_DONE 2026-12-03T18:39:15+00:00
+## 2026-12-03T18:39:15+00:00 coco: GPU idle
+coco rc=0
+== COCO_ALL_DONE 2026-12-03T19:29:52+00:00
+## 2026-12-03T19:29:52+00:00 sync: GPU idle
+sync rc=0
+SUMMARY dense-plain amp0 {"cases": 2, "all_equal": true, "median_stream_syncs": {"original": 5.0, "fix27435": 5.0, "prev": 6.0, "final": 5.0}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [6, 6], "final": [5, 5]}, "median_aten": {"original": 1161.0, "fix27435": 1153.0, "pre
+SUMMARY dense-plain amp1 {"cases": 1, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 6, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [6, 6], "final": [5, 5]}, "median_aten": {"original": 760, "fix27435": 756, "prev": 842, "fina
+SUMMARY dense-rowblock amp1 {"cases": 5, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 7, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [7, 14], "final": [5, 5]}, "median_aten": {"original": 1570, "fix27435": 1566, "prev": 611,
+SUMMARY window amp0 {"cases": 45, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 13, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [6, 13], "final": [5, 5]}, "median_aten": {"original": 1163, "fix27435": 1155, "prev": 947, "fina
+SUMMARY window amp1 {"cases": 55, "all_equal": true, "median_stream_syncs": {"original": 5, "fix27435": 5, "prev": 13, "final": 5}, "range_stream_syncs": {"original": [5, 5], "fix27435": [5, 5], "prev": [13, 14], "final": [5, 5]}, "median_aten": {"original": 1168, "fix27435": 1160, "prev": 959, "fin
+== MASTER10_DONE 2026-12-03T19:30:37+00:00

@@ -1,0 +1,4 @@
+ultralytics 8.4.220 tal.py sha256 f4a1d6efc1220db3 pair_overlaps from ultralytics.utils.tal
+Overriding model.yaml nc=80 with nc=1
+loaded weights sha256 361fbfabab285c32
+RUN original b1 640 amp0 s/it=2.424 step_median=0.036 reserved it0=0.77 it30=1.07 last=1.07 peak max=0.77 loss_last=20.539492 dumped=6

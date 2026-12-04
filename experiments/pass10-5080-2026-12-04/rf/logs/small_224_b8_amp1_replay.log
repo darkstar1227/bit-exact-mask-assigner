@@ -1,0 +1,6 @@
+call0000.pt dense-rowblock pairs 16600 original: 1.30/1.32ms 171MiB eq=True fix27435: 1.04/1.05ms 57MiB eq=True patch: 1.20/1.22ms 44MiB eq=True
+call0001.pt dense-rowblock pairs 16600 original: 1.18/1.20ms 137MiB eq=True fix27435: 1.00/1.01ms 46MiB eq=True patch: 1.17/1.20ms 36MiB eq=True
+call0002.pt dense-rowblock pairs 21590 original: 1.21/1.22ms 158MiB eq=True fix27435: 0.97/0.99ms 51MiB eq=True patch: 1.15/1.17ms 39MiB eq=True
+call0003.pt dense-rowblock pairs 21590 original: 1.11/1.13ms 129MiB eq=True fix27435: 0.95/0.97ms 42MiB eq=True patch: 1.15/1.17ms 32MiB eq=True
+call0004.pt dense-rowblock pairs 25551 original: 1.31/1.32ms 178MiB eq=True fix27435: 1.03/1.04ms 58MiB eq=True patch: 1.17/1.18ms 44MiB eq=True
+call0005.pt dense-rowblock pairs 25551 original: 1.16/1.19ms 137MiB eq=True fix27435: 0.98/1.00ms 45MiB eq=True patch: 1.17/1.19ms 35MiB eq=True

@@ -1,0 +1,6 @@
+call0000.pt window pairs 5113 original: 2.41/2.42ms 415MiB eq=True fix27435: 1.70/1.71ms 189MiB eq=True patch: 1.43/1.44ms 163MiB eq=True
+call0001.pt window pairs 5113 original: 1.87/1.89ms 295MiB eq=True fix27435: 1.35/1.36ms 135MiB eq=True patch: 1.42/1.43ms 118MiB eq=True
+call0002.pt dense-plain pairs 813 original: 1.11/1.13ms 89MiB eq=True fix27435: 1.08/1.09ms 40MiB eq=True patch: 1.09/1.10ms 40MiB eq=True
+call0003.pt dense-plain pairs 813 original: 1.08/1.09ms 63MiB eq=True fix27435: 1.08/1.09ms 28MiB eq=True patch: 1.09/1.10ms 29MiB eq=True
+call0004.pt dense-plain pairs 1906 original: 1.31/1.33ms 165MiB eq=True fix27435: 1.09/1.11ms 76MiB eq=True patch: 1.10/1.12ms 76MiB eq=True
+call0005.pt dense-plain pairs 1906 original: 1.21/1.22ms 121MiB eq=True fix27435: 1.09/1.10ms 56MiB eq=True patch: 1.10/1.11ms 56MiB eq=True

@@ -1,0 +1,12 @@
+== PORT_START 2026-12-04T01:58:39+08:00 patch eb84ad6ce01aa76d
+== suite_cpu 2026-12-04T01:58:39+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.226", "torch": "2.14.1+cu130", "device": "cpu", "gpu": null, "patch_sha256_16": "eb84ad6ce01aa76d", "runs": 87, "mismatches": 0, "routes": {"plain-dense/none": 69, "+window": 18}, "seconds": 152.4}
+== nonbinary_cpu 2026-12-04T02:01:13+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.226", "torch": "2.14.1+cu130", "device": "cpu", "new_sha16": "eb84ad6ce01aa76d", "control_sha16": "f8a4925191846fda", "runs": 36, "new_mismatches": 0, "nonbool_supported_new": 0, "bool_routes_new": [["dense_160", false, "plain-dense/none"], ["rowblock_160", false, "plain
+== suite_cuda 2026-12-04T02:01:47+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.226", "torch": "2.14.1+cu130", "device": "cuda", "gpu": "NVIDIA GB10", "patch_sha256_16": "eb84ad6ce01aa76d", "runs": 522, "mismatches": 0, "routes": {"plain-dense/none": 288, "rowblock": 126, "+window": 108}, "seconds": 153.6}
+== suite_flat 2026-12-04T02:04:22+08:00
+   rc=0 SUMMARY {"ultralytics": "8.4.226", "torch": "2.14.1+cu130", "device": "cuda", "gpu": "NVIDIA GB10", "patch_sha256_16": "eb84ad6ce01aa76d", "runs": 6, "mismatches": 0, "routes": {"+window": 6}, "seconds": 50.4}
+== nonbinary_cuda 2026-12-04T02:05:14+08:00
+   rc=1 
+== PORT_DONE 2026-12-04T02:05:24+08:00

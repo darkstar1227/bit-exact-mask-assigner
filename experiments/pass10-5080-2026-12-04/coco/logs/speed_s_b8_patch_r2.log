@@ -1,0 +1,137 @@
+pair_overlaps_patch: enabled (SegTaskAlignedAssigner.pair_overlaps, bit-identical to upstream)
+ARM patch ultralytics 8.4.220 tal.py sha256 f4a1d6efc1220db304b144da0e8e481e7499935033388923e2eeffffaa93dd09 pair_overlaps from pair_overlaps_patch
+Ultralytics 8.4.220 🚀 Python-3.11.18 torch-2.7.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080, 15933MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=8, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=0, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=lists/percall.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=1, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolo26s-seg.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=speed_s_b8_patch_r2, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=100, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=<HOME>/bench5080-pr27495/pass10/coco/speed, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=<HOME>/bench5080-pr27495/pass10/coco/speed/speed_s_b8_patch_r2, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=segment, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  3                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  4                  -1  1    103360  ultralytics.nn.modules.block.C3k2            [128, 256, 1, False, 0.25]    
+  5                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  6                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  1    990976  ultralytics.nn.modules.block.C2PSA           [512, 512, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    477184  ultralytics.nn.modules.block.C3k2            [768, 256, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1    136192  ultralytics.nn.modules.block.C3k2            [512, 128, 1, True]           
+ 17                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 20                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1843712  ultralytics.nn.modules.block.C3k2            [768, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1   2489800  ultralytics.nn.modules.head.Segment26        [80, 32, 128, 1, True, [128, 256, 512]]
+YOLO26s-seg summary: 309 layers, 11,505,800 parameters, 11,505,800 gradients, 37.7 GFLOPs
+
+Transferred 844/844 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed ✅
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 9523.7±1227.1 MB/s, size: 191.4 KB)
+[K[34m[1mtrain: [0mScanning <HOME>/bench5080-pr27495/datasets/coco-val2017/coco/labels/val2017... 141 images, 0 backgrounds, 0 corrupt: 55% ━━━━━━╸───── 141/256 419.1it/s 0.1s<0.3s[K[34m[1mtrain: [0mScanning <HOME>/bench5080-pr27495/datasets/coco-val2017/coco/labels/val2017... 243 images, 0 backgrounds, 0 corrupt: 94% ━━━━━━━━━━━─ 243/256 590.1it/s 0.2s<0.0s[K[34m[1mtrain: [0mScanning <HOME>/bench5080-pr27495/datasets/coco-val2017/coco/labels/val2017... 255 images, 1 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 256/256 1.2Kit/s 0.2s
+[34m[1mtrain: [0mNew cache created: <HOME>/bench5080-pr27495/datasets/coco-val2017/coco/labels/val2017.cache
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, method='weighted_average', num_output_channels=3), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 5108.0±2788.7 MB/s, size: 101.3 KB)
+[K[34m[1mval: [0mScanning <HOME>/bench5080-pr27495/datasets/coco-val2017/coco/labels/val2017... 64 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 64/64 1.9Kit/s 0.0s
+[34m[1mval: [0mNew cache created: <HOME>/bench5080-pr27495/datasets/coco-val2017/coco/labels/val2017.cache
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.000119, momentum=0.9) with parameter groups 134 weight(decay=0.0), 154 weight(decay=0.0005), 154 bias(decay=0.0)
+Using 256 train, 64 val images for fraction=1.0 at imgsz=640
+Using 0 dataloader workers
+Logging results to [1m<HOME>/bench5080-pr27495/pass10/coco/speed/speed_s_b8_patch_r2[0m
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+[K        1/1      3.27G      1.067      1.925      1.908   0.009758     0.3094         69        640: 0% ──────────── 0/32  14.0s[K        1/1      3.54G      1.229      2.023      1.719    0.00777     0.3693         94        640: 3% ──────────── 1/32 2.5it/s 14.1s<12.6s[K        1/1      3.54G      1.263      2.092      1.598    0.00758     0.3317         91        640: 6% ╸─────────── 2/32 4.3it/s 14.2s<6.9s[K        1/1      3.54G        1.2      2.101      1.586   0.007541     0.3293         76        640: 9% ━─────────── 3/32 5.6it/s 14.3s<5.2s[K        1/1      3.54G      1.191      2.102      1.602   0.007486     0.3474         95        640: 12% ━─────────── 4/32 6.5it/s 14.5s<4.3s[K        1/1      3.54G      1.225        2.1      1.591   0.007433     0.3398         82        640: 15% ━╸────────── 5/32 6.5it/s 14.6s<4.2s[K        1/1      3.54G      1.196      2.076      1.583   0.007603     0.3563         84        640: 18% ━━────────── 6/32 7.1it/s 14.7s<3.7s[K        1/1      3.79G      1.208      2.066      1.553   0.007564     0.3458         81        640: 21% ━━╸───────── 7/32 7.0it/s 14.9s<3.6s[K        1/1      3.81G      1.205      2.094      1.543   0.007675     0.3447         91        640: 25% ━━━───────── 8/32 7.4it/s 15.0s<3.3s[K        1/1      3.84G       1.22      2.152      1.537    0.00759     0.3446        113        640: 28% ━━━───────── 9/32 7.2it/s 15.1s<3.2s[K        1/1      3.84G       1.23      2.163      1.521   0.007492     0.3466        137        640: 31% ━━━╸──────── 10/32 7.5it/s 15.3s<2.9s[K        1/1      4.09G      1.236      2.183      1.525   0.007528     0.3483        114        640: 34% ━━━━──────── 11/32 7.8it/s 15.4s<2.7s[K        1/1      4.09G      1.241      2.211      1.521   0.007563     0.3447         86        640: 37% ━━━━──────── 12/32 8.0it/s 15.5s<2.5s[K        1/1      4.09G      1.242      2.231      1.524   0.007505     0.3551        110        640: 40% ━━━━╸─────── 13/32 8.1it/s 15.6s<2.4s[K        1/1      4.09G      1.246      2.225      1.536   0.007678     0.3656         94        640: 43% ━━━━━─────── 14/32 8.1it/s 15.8s<2.2s[K        1/1      4.09G      1.229       2.21      1.516   0.007569     0.3676        111        640: 46% ━━━━━╸────── 15/32 8.2it/s 15.9s<2.1s[K        1/1      4.09G      1.229      2.186        1.5   0.007715     0.3693         84        640: 50% ━━━━━━────── 16/32 8.3it/s 16.0s<1.9s[K        1/1      4.09G      1.219      2.194      1.509   0.007748     0.3702         76        640: 53% ━━━━━━────── 17/32 8.5it/s 16.1s<1.8s[K        1/1      4.09G       1.22      2.211      1.512   0.007732     0.3701        111        640: 56% ━━━━━━╸───── 18/32 8.5it/s 16.2s<1.7s[K        1/1      4.09G      1.225      2.216      1.505   0.007823     0.3707        100        640: 59% ━━━━━━━───── 19/32 8.5it/s 16.3s<1.5s[K        1/1      4.09G       1.23      2.236      1.505   0.008141     0.3719         54        640: 62% ━━━━━━━───── 20/32 8.6it/s 16.4s<1.4s[K        1/1      4.09G      1.231      2.243       1.49   0.008095     0.3688         78        640: 65% ━━━━━━━╸──── 21/32 8.6it/s 16.6s<1.3s[K        1/1      4.09G      1.229      2.238      1.496   0.008106     0.3694        100        640: 68% ━━━━━━━━──── 22/32 8.5it/s 16.7s<1.2s[K        1/1      4.09G      1.219      2.218      1.484   0.008202     0.3692         57        640: 71% ━━━━━━━━╸─── 23/32 8.5it/s 16.8s<1.1s[K        1/1      4.09G      1.227      2.235      1.485   0.008192     0.3708        128        640: 75% ━━━━━━━━━─── 24/32 8.4it/s 16.9s<1.0s[K        1/1      4.09G      1.233      2.228      1.485   0.008149     0.3679         96        640: 78% ━━━━━━━━━─── 25/32 8.4it/s 17.0s<0.8s[K        1/1      4.09G      1.221      2.228      1.474   0.008129     0.3718         76        640: 81% ━━━━━━━━━╸── 26/32 8.4it/s 17.2s<0.7s[K        1/1      4.09G      1.221      2.241      1.473   0.008079     0.3717         96        640: 84% ━━━━━━━━━━── 27/32 8.2it/s 17.3s<0.6s[K        1/1      4.09G      1.218      2.243      1.465   0.008044     0.3728         90        640: 87% ━━━━━━━━━━── 28/32 7.9it/s 17.4s<0.5s[K        1/1      4.09G      1.211      2.225      1.457   0.007959     0.3705         98        640: 90% ━━━━━━━━━━╸─ 29/32 8.0it/s 17.6s<0.4s[K        1/1      4.09G      1.211      2.216      1.454   0.007912       0.37        105        640: 93% ━━━━━━━━━━━─ 30/32 7.9it/s 17.7s<0.3s[K        1/1      4.09G      1.211      2.208      1.443   0.007879     0.3707        106        640: 96% ━━━━━━━━━━━╸ 31/32 7.9it/s 17.8s<0.1s[K        1/1      4.09G      1.211      2.208      1.443   0.007879     0.3707        106        640: 100% ━━━━━━━━━━━━ 32/32 1.8it/s 17.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 1/4 1.8it/s 0.2s<1.6s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 2/4 3.2it/s 0.3s<0.6s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 3/4 3.9it/s 0.5s<0.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 4/4 6.1it/s 0.7s
+                   all         64        545      0.678      0.559      0.704       0.53      0.666      0.544      0.668      0.462
+
+1 epochs completed in 0.005 hours.
+Optimizer stripped from <HOME>/bench5080-pr27495/pass10/coco/speed/speed_s_b8_patch_r2/weights/last.pt, 23.5MB
+Optimizer stripped from <HOME>/bench5080-pr27495/pass10/coco/speed/speed_s_b8_patch_r2/weights/best.pt, 23.5MB
+
+Validating <HOME>/bench5080-pr27495/pass10/coco/speed/speed_s_b8_patch_r2/weights/best.pt...
+Ultralytics 8.4.220 🚀 Python-3.11.18 torch-2.7.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080, 15933MiB)
+YOLO26s-seg summary (fused): 136 layers, 10,396,300 parameters, 0 gradients, 34.5 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 1/4 2.1it/s 0.1s<1.4s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 2/4 3.7it/s 0.3s<0.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 3/4 4.7it/s 0.4s<0.2s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 4/4 7.1it/s 0.6s
+                   all         64        545      0.674      0.553      0.702       0.53      0.667      0.544      0.668      0.462
+Speed: 0.1ms preprocess, 3.8ms inference, 0.0ms loss, 0.5ms postprocess per image
+Ultralytics 8.4.220 🚀 Python-3.11.18 torch-2.7.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080, 15933MiB)
+YOLO26s-seg summary (fused): 136 layers, 10,396,300 parameters, 0 gradients, 34.5 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 6544.4±2113.4 MB/s, size: 123.7 KB)
+[K[34m[1mval: [0mScanning <HOME>/bench5080-pr27495/datasets/coco-val2017/coco/labels/val2017.cache... 64 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 64/64 33.6Mit/s 0.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 2/8 5.5it/s 0.1s<1.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 4/8 8.7it/s 0.2s<0.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 6/8 11.1it/s 0.4s<0.2s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 8/8 16.7it/s 0.5s
+                   all         64        545      0.666      0.555        0.7      0.528      0.657      0.545      0.664      0.457
+                person         40        164      0.862      0.738      0.846      0.614      0.841       0.72      0.814      0.512
+               bicycle          2          4          0          0          0          0          0          0          0          0
+                   car          7         28      0.728      0.382      0.547      0.373      0.728      0.382       0.52      0.233
+            motorcycle          3          4      0.557       0.25      0.422      0.251      0.557       0.25      0.422      0.263
+              airplane          1          1      0.692          1          1        0.9      0.692          1          1        0.9
+                   bus          3          4      0.843       0.75      0.876      0.779      0.843       0.75      0.876       0.72
+                 train          1          1          1          0          1        0.9          1          0          1        0.8
+                 truck          4          6      0.575        0.5      0.711      0.555      0.575        0.5      0.672      0.539
+                  boat          2         15      0.709      0.467      0.608      0.332      0.709      0.467      0.578      0.261
+         traffic light          1          3      0.814      0.333      0.571      0.377      0.814      0.333      0.571      0.432
+          fire hydrant          1          1      0.512          1          1        0.6      0.512          1          1        0.9
+                 bench          1          1          1          0     0.0385    0.00385          1          0        0.2       0.08
+                  bird          2          2      0.671        0.5      0.835      0.619      0.671        0.5      0.835      0.486
+                   cat          3          3      0.559      0.667      0.663      0.598      0.838          1          1      0.666
+                   dog          2          3      0.429      0.333      0.467       0.37      0.429      0.333      0.467      0.378
+                 horse          1          2          1      0.935          1      0.697          1      0.935          1      0.652
+                 sheep          1          6      0.148     0.0494      0.379      0.185          0          0      0.168     0.0505
+                   cow          1          2      0.846          1          1       0.85      0.846          1          1       0.75
+              elephant          1          6      0.661      0.667      0.807      0.593      0.661      0.667      0.769      0.578
+                 zebra          1          2      0.808          1          1      0.801      0.808          1          1       0.65
+              backpack          5          6      0.864      0.167      0.226     0.0626      0.864      0.167      0.214      0.074
+              umbrella          1          1      0.326          1          1          1      0.326          1          1        0.9
+               handbag          2          2          1          0          1      0.382          1          0          1      0.725
+                   tie          2          4      0.414       0.25      0.319      0.218      0.414       0.25      0.319      0.217
+               frisbee          1          1      0.714          1          1        0.9      0.714          1          1        0.7
+                  skis          4         16      0.896      0.438      0.703      0.393      0.512       0.25      0.325     0.0962
+             snowboard          1          2          1          0      0.333      0.167          1          0          0          0
+           sports ball          3          3      0.843          1          1      0.911      0.843          1          1      0.788
+                  kite          2         14      0.797      0.857      0.864      0.681      0.731      0.786      0.783      0.342
+          baseball bat          1          2      0.686        0.5      0.752      0.451      0.686        0.5      0.505      0.227
+        baseball glove          1          1      0.694          1          1        0.2      0.694          1          1        0.3
+         tennis racket          2          2      0.638        0.5      0.835      0.736          1      0.862          1      0.767
+                bottle          6         34      0.618      0.588      0.644      0.432      0.618      0.588      0.587      0.354
+                   cup          7         14      0.814        0.5       0.62      0.428      0.814        0.5      0.566      0.383
+                  fork          2          2      0.624        0.5      0.563      0.517      0.624        0.5      0.505      0.303
+                 knife          2          3          0          0      0.176      0.129          0          0      0.176     0.0769
+                 spoon          2          2       0.46        0.5      0.335      0.293       0.46        0.5      0.335      0.235
+                  bowl          4          6      0.483      0.333        0.5      0.375      0.483      0.333      0.481      0.309
+                banana          4         12      0.517      0.358        0.6      0.468      0.517      0.358      0.622      0.451
+              sandwich          3          5      0.674      0.832      0.864       0.78      0.674      0.832      0.864      0.739
+                orange          1          1      0.395          1          1        0.9      0.395          1          1        0.8
+              broccoli          1         13          0          0      0.198     0.0927          0          0      0.164     0.0734
+                carrot          3         18      0.779      0.222      0.377      0.185      0.779      0.222      0.382      0.144
+               hot dog          2          7          1      0.241      0.733      0.554          1      0.241      0.733      0.387
+                 donut          1          1      0.866          1          1        0.9      0.866          1          1        0.9
+                  cake          1          1      0.569          1          1        0.7      0.569          1          1        0.8
+                 chair          7         21      0.676      0.596       0.67      0.532       0.73      0.643      0.659      0.367
+                 couch          7          9        0.4      0.333      0.553      0.429      0.667      0.556       0.69      0.386
+          potted plant          4          5          1      0.397       0.86      0.561          1      0.397      0.761      0.315
+                   bed          5          5      0.902        0.8      0.967      0.726      0.902        0.8      0.943      0.606
+          dining table          6          6      0.312      0.333      0.258      0.192      0.312      0.333       0.21      0.105
+                    tv          5          7      0.871      0.964      0.964      0.633      0.741      0.821      0.822      0.614
+                laptop          3          4      0.673       0.75      0.776      0.674      0.673       0.75      0.776      0.318
+                 mouse          1          1      0.614          1          1          1      0.614          1          1        0.9
+                remote          6         21      0.458      0.241       0.46      0.273      0.458      0.241       0.42      0.124
+              keyboard          1          2          1      0.946          1      0.641      0.554        0.5      0.629      0.604
+            cell phone          3          3      0.543      0.667      0.808      0.698      0.814          1          1       0.67
+             microwave          2          2      0.582          1      0.667        0.5      0.582          1      0.667        0.5
+                  oven          1          1      0.622          1          1        0.8          0          0          0          0
+                  sink          2          2      0.732          1          1      0.901      0.732          1          1       0.95
+                  book          2         14          1          0      0.135      0.066          1          0      0.112     0.0365
+                 clock          5          6      0.765      0.667      0.851      0.724      0.765      0.667      0.851      0.625
+                  vase          1          2       0.42        0.5      0.394      0.203       0.42        0.5      0.394      0.219
+            teddy bear          1          1          1          0          1        0.9          1          0          1        0.9
+            toothbrush          1          2      0.649        0.5      0.752      0.602      0.649        0.5      0.752      0.502
+Speed: 0.1ms preprocess, 2.9ms inference, 0.0ms loss, 0.5ms postprocess per image
+FINAL {"arm": "patch", "final_val": {"box_map50": 0.7004552302191779, "box_map": 0.527832781113747, "mask_map50": 0.6637389655521836, "mask_map": 0.4567192899744861}, "s_per_it_median": 0.051717741996981204, "reserved_first_mib": 3350.0, "patch_fallback_calls": 0, "reserved_last_mib": 4186.0, "train_seconds": 23.792972564697266}

@@ -1,0 +1,6 @@
+call0000.pt window pairs 50596 original: 9.93/9.95ms 1396MiB eq=True fix27435: 6.81/6.83ms 642MiB eq=True patch: 3.35/3.43ms 566MiB eq=True
+call0005.pt window pairs 63299 original: 7.89/7.91ms 1397MiB eq=True fix27435: 5.37/5.39ms 636MiB eq=True patch: 2.93/2.96ms 593MiB eq=True
+call0010.pt window pairs 63226 original: 11.39/11.42ms 1279MiB eq=True fix27435: 7.44/7.46ms 807MiB eq=True patch: 3.64/3.68ms 534MiB eq=True
+call0015.pt window pairs 69584 original: 8.76/8.78ms 1429MiB eq=True fix27435: 5.80/5.81ms 655MiB eq=True patch: 3.09/3.13ms 581MiB eq=True
+call0020.pt window pairs 74749 original: 8.56/8.59ms 1344MiB eq=True fix27435: 5.64/5.66ms 617MiB eq=True patch: 3.44/3.51ms 558MiB eq=True
+call0025.pt window pairs 70982 original: 8.53/8.57ms 1424MiB eq=True fix27435: 5.71/5.74ms 650MiB eq=True patch: 3.12/3.19ms 590MiB eq=True

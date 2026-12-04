@@ -1,0 +1,7 @@
+setting,imgsz,grid,batch,amp,routes,pairs_mean,n_calls,equal_all,original_ms,original_peak_mib,fix27435_ms,fix27435_peak_mib,final_ms,final_peak_mib,final_over_fix_time,final_over_fix_percall_median,final_over_fix_percall_min,final_over_fix_percall_max,final_over_original_time,final_over_fix_peak,final_over_original_peak
+small_224_b8_amp1,224,56x56,8,1,dense-rowblock,21247,6,True,1.213,151.8,0.996,49.8,1.17,38.1,1.175,1.179,1.137,1.21,0.965,0.765,0.251
+small_224_b8_amp0,224,56x56,8,0,dense-plain,21247,6,True,1.276,156.7,1.051,71.7,1.061,71.7,1.01,1.009,1.006,1.013,0.832,1.0,0.458
+small_640_b1_amp1,640,160x160,1,1,dense-rowblock;window,2611,6,True,1.448,191.4,1.184,55.2,1.1,41.9,0.929,0.886,0.824,1.145,0.76,0.759,0.219
+small_640_b1_amp0,640,160x160,1,0,dense-plain;window,2611,6,True,1.499,191.2,1.232,87.3,1.202,80.3,0.976,1.008,0.84,1.048,0.802,0.92,0.42
+small_320_b8_amp1,320,80x80,8,1,dense-rowblock;window,21234,6,True,2.379,432.4,1.667,131.2,1.678,112.7,1.007,0.978,0.936,1.135,0.705,0.859,0.261
+small_320_b8_amp0,320,80x80,8,0,dense-plain;window,21234,6,True,2.67,437.5,1.946,199.4,1.921,201.7,0.987,1.005,0.866,1.043,0.719,1.012,0.461

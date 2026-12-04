@@ -1,0 +1,8 @@
+pair_overlaps_patch: enabled (SegTaskAlignedAssigner.pair_overlaps, bit-identical to upstream)
+ultralytics 8.4.220 tal.py sha256 f4a1d6efc1220db3 pair_overlaps from pair_overlaps_patch
+Overriding model.yaml nc=80 with nc=1
+loaded weights sha256 361fbfabab285c32
+<HOME>/emia-port-2026-12-04/pass10/rf/probe.py:139: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  loss=float(loss.sum()), loss_items=[float(x) for x in loss.detach().float().reshape(-1)]))
+RUN final b8 640 amp1 s/it=1.792 step_median=0.461 reserved it0=2.44 it30=2.68 last=2.68 peak max=2.31 loss_last=162.415375 dumped=0

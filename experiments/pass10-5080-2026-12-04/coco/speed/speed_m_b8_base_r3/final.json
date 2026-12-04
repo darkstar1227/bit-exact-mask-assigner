@@ -1,0 +1,55 @@
+{
+ "arm": "base",
+ "model": "yolo26m-seg.pt",
+ "epochs": 1,
+ "imgsz": 640,
+ "batch": 8,
+ "overlap": 1,
+ "close_mosaic": 0,
+ "tal_sha256": "f4a1d6efc1220db304b144da0e8e481e7499935033388923e2eeffffaa93dd09",
+ "pair_overlaps_module": "ultralytics.utils.tal",
+ "patch_calls": null,
+ "patch_fallback_calls": null,
+ "final_val": {
+  "box_map50": 0.7128717394417576,
+  "box_map": 0.5353392229516837,
+  "mask_map50": 0.6938212051894963,
+  "mask_map": 0.46330489127660535
+ },
+ "train_seconds": 25.555598974227905,
+ "iterations": 32,
+ "batch_sizes": [
+  8
+ ],
+ "s_per_it_median": 0.09122778696473688,
+ "s_per_it_mean": 0.5258287248379929,
+ "reserved_first_mib": 6854.0,
+ "reserved_last_mib": 10980.0,
+ "reserved_max_mib": 10980.0,
+ "max_alloc_last_mib": 7418.3916015625,
+ "hashes": {
+  "last.pt": {
+   "model_state_dict": [
+    "01543ef8323da4b588cbd625790016cc10bcb9bef07dd214c21479e88ea6ee97",
+    27173592
+   ],
+   "other_tensors": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    0
+   ],
+   "epoch": -1
+  },
+  "best.pt": {
+   "model_state_dict": [
+    "01543ef8323da4b588cbd625790016cc10bcb9bef07dd214c21479e88ea6ee97",
+    27173592
+   ],
+   "other_tensors": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    0
+   ],
+   "epoch": -1
+  }
+ },
+ "torch": "2.7.1+cu128"
+}

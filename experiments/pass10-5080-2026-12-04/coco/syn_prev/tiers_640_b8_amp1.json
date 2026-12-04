@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "ultralytics": "8.4.220",
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "patch_sha256_16": "d0a500d3ec1223e2",
+  "fix_tal_sha256_16": "24b72bb41ff05778",
+  "tal_sha256_16": "f4a1d6efc1220db3",
+  "rounds": 8
+ },
+ "rows": [
+  {
+   "work": "large",
+   "imgsz": 640,
+   "batch": 8,
+   "tier": 25,
+   "amp": 1,
+   "gt": "bool",
+   "gt_slots": 56,
+   "supported": true,
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "final": true
+   },
+   "ms_min": {
+    "original": 12.824480056762695,
+    "fix27435": 7.810207843780518,
+    "final": 5.920383930206299
+   },
+   "ms_median": {
+    "original": 12.882399559020996,
+    "fix27435": 7.826144218444824,
+    "final": 5.957119941711426
+   },
+   "peak_mib": {
+    "original": 1419.78076171875,
+    "fix27435": 779.55908203125,
+    "final": 551.52099609375
+   }
+  },
+  {
+   "work": "large",
+   "imgsz": 640,
+   "batch": 8,
+   "tier": 23,
+   "amp": 1,
+   "gt": "bool",
+   "gt_slots": 56,
+   "supported": true,
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "final": true
+   },
+   "ms_min": {
+    "original": 12.8372163772583,
+    "fix27435": 7.81056022644043,
+    "final": 6.697951793670654
+   },
+   "ms_median": {
+    "original": 12.866656303405762,
+    "fix27435": 7.860383987426758,
+    "final": 6.729504108428955
+   },
+   "peak_mib": {
+    "original": 1419.78076171875,
+    "fix27435": 779.55908203125,
+    "final": 546.76953125
+   }
+  },
+  {
+   "work": "huge",
+   "imgsz": 640,
+   "batch": 8,
+   "tier": 25,
+   "amp": 1,
+   "gt": "bool",
+   "gt_slots": 1,
+   "supported": true,
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "final": true
+   },
+   "ms_min": {
+    "original": 1.1300480365753174,
+    "fix27435": 1.1198079586029053,
+    "final": 1.2806400060653687
+   },
+   "ms_median": {
+    "original": 1.1386239528656006,
+    "fix27435": 1.1350719928741455,
+    "final": 1.293023943901062
+   },
+   "peak_mib": {
+    "original": 65.58642578125,
+    "fix27435": 49.97265625,
+    "final": 49.982421875
+   }
+  },
+  {
+   "work": "huge",
+   "imgsz": 640,
+   "batch": 8,
+   "tier": 23,
+   "amp": 1,
+   "gt": "bool",
+   "gt_slots": 1,
+   "supported": true,
+   "equal": {
+    "original": true,
+    "fix27435": true,
+    "final": true
+   },
+   "ms_min": {
+    "original": 1.1234240531921387,
+    "fix27435": 1.1135679483413696,
+    "final": 1.278656005859375
+   },
+   "ms_median": {
+    "original": 1.1371840238571167,
+    "fix27435": 1.1274559497833252,
+    "final": 1.2879999876022339
+   },
+   "peak_mib": {
+    "original": 65.58642578125,
+    "fix27435": 49.97265625,
+    "final": 49.982421875
+   }
+  }
+ ]
+}

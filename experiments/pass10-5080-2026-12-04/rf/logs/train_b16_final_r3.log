@@ -1,0 +1,5 @@
+pair_overlaps_patch: enabled (SegTaskAlignedAssigner.pair_overlaps, bit-identical to upstream)
+ultralytics 8.4.220 tal.py sha256 f4a1d6efc1220db3 pair_overlaps from pair_overlaps_patch
+Overriding model.yaml nc=80 with nc=1
+loaded weights sha256 361fbfabab285c32
+RUN final b16 640 amp1 s/it=0.288 step_median=0.076 reserved it0=4.68 it30=5.68 last=5.68 peak max=4.34 loss_last=248.844955 dumped=0

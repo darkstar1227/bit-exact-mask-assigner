@@ -1,0 +1,2 @@
+call0000.pt dense-rowblock pairs 16600 original: 3.56/3.75ms 177MiB eq=True fix27435: 2.33/2.41ms 58MiB eq=True patch: 2.07/2.12ms 45MiB eq=True
+call0001.pt dense-rowblock pairs 16600 original: 3.89/10.55ms 142MiB eq=True fix27435: 2.72/5.16ms 47MiB eq=True patch: 2.75/5.94ms 36MiB eq=True
